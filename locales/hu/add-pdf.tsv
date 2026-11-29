@@ -68,16 +68,16 @@
 	A link	Egy hivatkozás
 	A link or special file, which isn't followed	A link or special file, which isn't followed
 	A local model is not a frontier cloud model: it can be wrong, and a long answer takes its time on CPU. Check anything critical, and mind a model's size against this machine before downloading it.	A helyi modell nem élvonalbeli felhőmodell: tévedhet, és egy hosszú válasz a processzoron időbe telik. Minden kritikus dolgot ellenőrizzen, és a letöltés előtt mérlegelje a modell méretét e géphez képest.
-	A logo or name at the left of the tabs, where a title bar would show one: ADD PDF's own, or your company's.	Egy logó vagy név a lapoktól balra, ahol a címsor mutatná: a ADD PDF sajátja vagy a cégedé.
+	A logo or name at the left of the tabs, where a title bar would show one: ADD PDF's own, or your company's.	Egy logó vagy név a lapoktól balra, ahol a címsor mutatná: az ADD PDF sajátja vagy a cégedé.
 	A page count stops the feeder after that many sheets. Cancel ends the transfer early; pages already received stay in the document.	Az oldalszám ennyi lap után leállítja az adagolót. A megszakítás korábban véget vet az átvitelnek; a már megkapott oldalak a dokumentumban maradnak.
 	A password-protected file is only checked to reopen when saved; its bytes are not searched again for the removed text.	Jelszóval védett fájlnál mentéskor csak az ellenőrződik, hogy újra megnyitható-e; a bájtjaiban nem keresi újra az eltávolított szöveget.
 	A picture covers page {pages} (a scan?), so the background won't show there.	Egy kép fedi le ezt az oldalt: {pages} (szkennelt?), így ott nem látszik a háttér.
 	A placed signature is a comment until it is locked: anyone with a PDF editor can move or remove it. Locking makes your Fill & Sign text, marks and signatures part of the page.	Az elhelyezett aláírás megjegyzés, amíg nincs rögzítve: bárki egy PDF-szerkesztővel áthelyezheti vagy eltávolíthatja. A rögzítés a Kitöltés és aláírás szövegét, jeleit és aláírásait az oldal részévé teszi.
-	A PNG or SVG file. It is read from this place each time ADD PDF starts.	Egy PNG vagy SVG fájl. A ADD PDF minden indításakor erről a helyről olvassa be.
+	A PNG or SVG file. It is read from this place each time ADD PDF starts.	Egy PNG vagy SVG fájl. Az ADD PDF minden indításakor erről a helyről olvassa be.
 	A script	Egy szkript
 	A selected field has no widget on any page, so the fields can't be edited together.	Az egyik kijelölt mezőnek egyik oldalon sincs widgetje, ezért a mezők nem szerkeszthetők együtt.
 	A setting isn't valid	Egy beállítás érvénytelen
-	A signature that is part of a page's content, like a scanned page, is not a field or an annotation, so it can't be removed on its own, and ADD PDF doesn't erase parts of a page to hide it. To take it out, redact that area (Redact), or delete the picture with Edit PDF when the signature is an image of its own.	Az oldal tartalmának részét képező aláírás – például egy beszkennelt oldalon – nem mező és nem megjegyzés, ezért nem távolítható el önmagában, és a ADD PDF nem töröl részeket az oldalból az elrejtéséhez. Az eltávolításhoz takarja ki az adott területet (Kitakarás), vagy ha az aláírás külön kép, törölje a képet a „PDF szerkesztése” eszközzel.
+	A signature that is part of a page's content, like a scanned page, is not a field or an annotation, so it can't be removed on its own, and ADD PDF doesn't erase parts of a page to hide it. To take it out, redact that area (Redact), or delete the picture with Edit PDF when the signature is an image of its own.	Az oldal tartalmának részét képező aláírás – például egy beszkennelt oldalon – nem mező és nem megjegyzés, ezért nem távolítható el önmagában, és az ADD PDF nem töröl részeket az oldalból az elrejtéséhez. Az eltávolításhoz takarja ki az adott területet (Kitakarás), vagy ha az aláírás külön kép, törölje a képet a „PDF szerkesztése” eszközzel.
 	A stream refers to an external file	Egy adatfolyam külső fájlra hivatkozik
 	A stream uses LZW compression	Egy adatfolyam LZW-tömörítést használ
 	A summary describes the table's purpose and layout. Add a Summary attribute to each table.	Az összefoglaló leírja a táblázat célját és elrendezését. Adj minden táblázathoz Summary attribútumot.
@@ -285,7 +285,7 @@
 	Applied 1 redaction mark. Save to remove the content from the file.	1 kitakarásjelölést alkalmaztunk. Ments, hogy a tartalom kikerüljön a fájlból.
 	Applied immediately and saved for next time. Keep the font file in its current location.	Azonnal alkalmazva és mentve. Hagyja a betűtípusfájlt a jelenlegi helyén.
 	Applied {n} redaction marks. Save to remove the content from the file.	{n} kitakarásjelölést alkalmaztunk. Ments, hogy a tartalom kikerüljön a fájlból.
-	Applies the next time ADD PDF starts. Choose OpenGL if the window flickers on a display with G-SYNC, FreeSync or another variable refresh rate.	A ADD PDF következő indításakor lép érvénybe. Válassza az OpenGL-t, ha az ablak villog egy G-SYNC, FreeSync vagy más változó frissítési gyakoriságú kijelzőn.
+	Applies the next time ADD PDF starts. Choose OpenGL if the window flickers on a display with G-SYNC, FreeSync or another variable refresh rate.	Az ADD PDF következő indításakor lép érvénybe. Válassza az OpenGL-t, ha az ablak villog egy G-SYNC, FreeSync vagy más változó frissítési gyakoriságú kijelzőn.
 	Applies to 1 page	1 oldalra vonatkozik
 	Applies to {n} pages	{n} oldalra vonatkozik
 	Apply PDF standards	PDF-szabványok alkalmazása
@@ -308,7 +308,7 @@
 	Ask anything	Kérdezzen bármit
 	Ask before a document opens in Full Screen mode	Rákérdezés, mielőtt egy dokumentum teljes képernyős módban nyílik meg
 	Ask in any language	Kérdezzen bármely nyelven
-	Ask to make ADD PDF the default PDF app	Kérdezzen rá a ADD PDF alapértelmezett PDF-alkalmazásként való beállítására
+	Ask to make ADD PDF the default PDF app	Kérdezzen rá az ADD PDF alapértelmezett PDF-alkalmazásként való beállítására
 	Ask to scan more pages	Rákérdezés további oldalak beolvasására
 	Ask whether to recognize the current page or all pages when editing a scan.	Beolvasott dokumentum szerkesztésekor kérdezzen rá, hogy az aktuális vagy az összes oldalt ismerje-e fel.
 	Asking the printer…	A nyomtató lekérdezése…
@@ -534,7 +534,7 @@
 	Choose individual tools	Egyes eszközök kiválasztása
 	Choose new keys for {command}	Válasszon új billentyűket ehhez: {command}
 	Choose paper by PDF page size	Papír kiválasztása a PDF-oldal mérete szerint
-	Choose ADD PDF for .pdf files in Windows Settings.	Válassza a ADD PDF alkalmazást a .pdf fájlokhoz a Windows Gépházban.
+	Choose ADD PDF for .pdf files in Windows Settings.	Válassza az ADD PDF alkalmazást a .pdf fájlokhoz a Windows Gépházban.
 	Choose photo…	Fénykép kiválasztása…
 	Choose raw file…	Nyers fájl választása…
 	Choose reference…	Referencia választása…
@@ -1613,7 +1613,7 @@ key	Home	Home
 	Make accessible	Akadálymentesítés
 	Make Current Properties Default	A jelenlegi tulajdonságok legyenek az alapértelmezettek
 	Make default paper size	Legyen ez az alapértelmezett papírméret
-	Make ADD PDF your default PDF app?	Legyen a ADD PDF az alapértelmezett PDF-alkalmazás?
+	Make ADD PDF your default PDF app?	Legyen az ADD PDF az alapértelmezett PDF-alkalmazás?
 	Make Properties Default	A tulajdonságok legyenek az alapértelmezettek
 	Make properties default	Tulajdonságok beállítása alapértelmezettként
 	Make scans searchable, then make them smaller.	Tedd kereshetővé a beolvasott oldalakat, majd kicsinyítsd őket.
@@ -1820,7 +1820,7 @@ key	Home	Home
 	No PDFs, images or text files found in {folder}	Nem található PDF, kép vagy szövegfájl itt: {folder}
 	No photo chosen	Nincs kiválasztott fénykép
 	No plugins installed	Nincs telepített bővítmény
-	No plugins installed yet. Install a .wasm plug-in to extend ADD PDF.	Még nincs telepített bővítmény. Telepítsen egy .wasm bővítményt a ADD PDF kibővítéséhez.
+	No plugins installed yet. Install a .wasm plug-in to extend ADD PDF.	Még nincs telepített bővítmény. Telepítsen egy .wasm bővítményt az ADD PDF kibővítéséhez.
 	No plugins installed. A plugin is a single .wasm file; install one above.	Nincs telepített bővítmény. A bővítmény egyetlen .wasm fájl; telepítsen egyet fent.
 	No preview	Nincs előnézet
 	No printers were found. Check that the printer is installed and the print spooler is running, then open Print again.	Nem található nyomtató. Ellenőrizze, hogy a nyomtató telepítve van-e, és fut-e a nyomtatási sorkezelő, majd nyissa meg újra a Nyomtatást.
@@ -1929,7 +1929,7 @@ animation effects	On	Be
 	Only the page content changes: links, comments, form fields and bookmarks on the original pages stay.	Csak az oldaltartalom változik: az eredeti oldalak hivatkozásai, megjegyzései, űrlapmezői és könyvjelzői megmaradnak.
 	Only the recipients can open the document, each with the private key of their own certificate.	Csak a címzettek nyithatják meg a dokumentumot, mindegyikük a saját tanúsítványa titkos kulcsával.
 	Open a document first	Előbb nyiss meg egy dokumentumot
-	Open a new message without it, and ADD PDF will show {name} in its folder so you can attach it yourself.	Nyiss egy új üzenetet nélküle, és a ADD PDF megmutatja a(z) {name} fájlt a mappájában, hogy magad csatolhasd.
+	Open a new message without it, and ADD PDF will show {name} in its folder so you can attach it yourself.	Nyiss egy új üzenetet nélküle, és az ADD PDF megmutatja a(z) {name} fájlt a mappájában, hogy magad csatolhasd.
 	Open a PDF ({key})	PDF megnyitása ({key})
 	Open a PDF to measure it.	Nyiss meg egy PDF-et a méréshez.
 	Open a web link	Webhivatkozás megnyitása
@@ -2043,7 +2043,7 @@ animation effects	On	Be
 	Page {old} → Page {new}	{old}. oldal → {new}. oldal
 	Page {pages} changed after the background was added, so its own white backdrop stays off. It looks the same on white paper.	Ez az oldal megváltozott a háttér hozzáadása után, ezért a saját fehér kitöltése kikapcsolva marad: {pages}. Fehér papíron ugyanúgy néz ki.
 	Page {pages} paints its own white backdrop, which would hide the background. Replace it	Ennek az oldalnak saját fehér kitöltése van, amely eltakarná a hátteret: {pages}. Csere
-	Page {page} holds more content than ADD PDF can read: part of it isn't drawn, and only part of its text can be found or copied.	A(z) {page}. oldal több tartalmat tartalmaz, mint amennyit a ADD PDF be tud olvasni: egy része nem rajzolódik ki, és a szövegének csak egy része kereshető vagy másolható.
+	Page {page} holds more content than ADD PDF can read: part of it isn't drawn, and only part of its text can be found or copied.	A(z) {page}. oldal több tartalmat tartalmaz, mint amennyit az ADD PDF be tud olvasni: egy része nem rajzolódik ki, és a szövegének csak egy része kereshető vagy másolható.
 	Page {p}	{p}. oldal
 	Page {p} of {n}	{p}. oldal / {n}
 	pages	oldal
@@ -2071,7 +2071,7 @@ animation effects	On	Be
 	Paper:	Papír:
 	Paragraph spacing	Bekezdéstávolság
 	Part of	Része
-	Part of this page isn't shown: its content goes past the most ADD PDF draws for one page.	Az oldal egy része nem látható: a tartalma túllépi azt a legtöbbet, amit a ADD PDF egy oldalra kirajzol.
+	Part of this page isn't shown: its content goes past the most ADD PDF draws for one page.	Az oldal egy része nem látható: a tartalma túllépi azt a legtöbbet, amit az ADD PDF egy oldalra kirajzol.
 	Passed	Megfelelt
 	Password & Security	Jelszó és biztonság
 	Password protection will be applied when you save	A jelszavas védelem mentéskor lép életbe
@@ -2106,16 +2106,16 @@ animation effects	On	Be
 	PDF/A and standards advice	PDF/A- és szabványtanácsok
 	PDF/A…	PDF/A…
 	PDF/X…	PDF/X…
-	ADD PDF didn't shut down normally. These documents had changes that were autosaved:	A ADD PDF nem szabályosan állt le. Ezekben a dokumentumokban automatikusan mentett módosítások voltak:
-	ADD PDF is drawing without a graphics processor, so it may be slow. Updating the graphics driver may help.	A ADD PDF grafikus processzor nélkül rajzol, ezért lassú lehet. A grafikus illesztőprogram frissítése segíthet.
-	ADD PDF is keeping what you were doing. Once the file chooser works, choose Try again.	A ADD PDF megőrzi, amin éppen dolgozott. Ha a fájlválasztó már működik, válassza az Újrapróbálás lehetőséget.
-	ADD PDF looks for the libraries device vendors install. Choose one only if your device isn't found.	A ADD PDF megkeresi az eszközgyártók által telepített könyvtárakat. Csak akkor válasszon egyet, ha az eszköze nem található.
+	ADD PDF didn't shut down normally. These documents had changes that were autosaved:	Az ADD PDF nem szabályosan állt le. Ezekben a dokumentumokban automatikusan mentett módosítások voltak:
+	ADD PDF is drawing without a graphics processor, so it may be slow. Updating the graphics driver may help.	Az ADD PDF grafikus processzor nélkül rajzol, ezért lassú lehet. A grafikus illesztőprogram frissítése segíthet.
+	ADD PDF is keeping what you were doing. Once the file chooser works, choose Try again.	Az ADD PDF megőrzi, amin éppen dolgozott. Ha a fájlválasztó már működik, válassza az Újrapróbálás lehetőséget.
+	ADD PDF looks for the libraries device vendors install. Choose one only if your device isn't found.	Az ADD PDF megkeresi az eszközgyártók által telepített könyvtárakat. Csak akkor válasszon egyet, ha az eszköze nem található.
 	ADD PDF on GitHub	ADD PDF a GitHubon
-	ADD PDF opens the provider's page, where you sign in with your CPF, PIN and one-time code.	A ADD PDF megnyitja a szolgáltató oldalát, ahol CPF-fel, PIN-kóddal és egyszer használatos kóddal jelentkezik be.
-	ADD PDF web page	A ADD PDF weblapja
-	ADD PDF works offline. No telemetry, no account, and no cloud processing unless you add a provider.	A ADD PDF offline működik. Nincs telemetria, nincs fiók, és nincs felhőfeldolgozás, amíg nem adsz hozzá szolgáltatót.
-	ADD PDF {v} is available.	Elérhető a ADD PDF {v}.
-	ADD PDF's own	A ADD PDF sajátja
+	ADD PDF opens the provider's page, where you sign in with your CPF, PIN and one-time code.	Az ADD PDF megnyitja a szolgáltató oldalát, ahol CPF-fel, PIN-kóddal és egyszer használatos kóddal jelentkezik be.
+	ADD PDF web page	Az ADD PDF weblapja
+	ADD PDF works offline. No telemetry, no account, and no cloud processing unless you add a provider.	Az ADD PDF offline működik. Nincs telemetria, nincs fiók, és nincs felhőfeldolgozás, amíg nem adsz hozzá szolgáltatót.
+	ADD PDF {v} is available.	Elérhető az ADD PDF {v}.
+	ADD PDF's own	Az ADD PDF sajátja
 	People may need more time to respond. Check that nothing has a time limit.	Egyeseknek több idő kell a válaszhoz. Ellenőrizd, hogy semminek nincs időkorlátja.
 	Permissions password	Jogosultsági jelszó
 	Permitted actions after certifying	Engedélyezett műveletek hitelesítés után
@@ -2393,7 +2393,7 @@ animation effects	On	Be
 	Renamed to {name}	Átnevezve erre: {name}
 	Rendering: hayro (bootstrap) · UI: egui · Icons: Lucide (ISC) · Fonts: Inter, JetBrains Mono, Dancing Script (OFL)	Megjelenítés: hayro (kiindulás) · Felület: egui · Ikonok: Lucide (ISC) · Betűtípusok: Inter, JetBrains Mono, Dancing Script (OFL)
 	Reopen Closed Tab	Bezárt lap újranyitása
-	Reopen the files that were open when ADD PDF last closed	A ADD PDF legutóbbi bezárásakor megnyitott fájlok újranyitása
+	Reopen the files that were open when ADD PDF last closed	Az ADD PDF legutóbbi bezárásakor megnyitott fájlok újranyitása
 	Repair log	Javítási napló
 	Repairs	Javítások
 	Repeat on pages	Ismétlés az oldalakon
@@ -2789,7 +2789,7 @@ key	Shift	Shift
 	Sienna	Sienna
 	Sign	Aláírás
 	Sign & Certify	Aláírás és hitelesítés
-	Sign a sheet of white paper and take a photo of it in bright, even light (use the flash). Choose the photo or drop it here: ADD PDF finds the signature and removes the paper.	Írja alá a nevét egy fehér papírlapon, és fényképezze le erős, egyenletes fényben (vakuval). Válassza ki a fényképet, vagy húzza ide: a ADD PDF megkeresi az aláírást, és eltávolítja a papírt.
+	Sign a sheet of white paper and take a photo of it in bright, even light (use the flash). Choose the photo or drop it here: ADD PDF finds the signature and removes the paper.	Írja alá a nevét egy fehér papírlapon, és fényképezze le erős, egyenletes fényben (vakuval). Válassza ki a fényképet, vagy húzza ide: az ADD PDF megkeresi az aláírást, és eltávolítja a papírt.
 	Sign Here	Itt írd alá
 	Sign this field…	Mező aláírása…
 	Sign with a Digital ID	Aláírás digitális azonosítóval
@@ -3041,7 +3041,7 @@ action wizard	Start	Indítás
 	The copy to attach couldn't be written: {e}	A csatolandó másolatot nem sikerült kiírni: {e}
 	The desktop portal's file chooser isn't running ({packages}). Check it with systemctl --user status {first}, or log out and back in.	Az asztali portál fájlválasztója nem fut ({packages}). Ellenőrizze ezzel: systemctl --user status {first}, vagy jelentkezzen ki, majd be.
 	The device's digital ID isn't available any more; start signing again to list it.	Az eszköz digitális azonosítója már nem érhető el; kezdd újra az aláírást a listázásához.
-	The Dock shows it the next time ADD PDF opens.	A Dock a ADD PDF következő megnyitásakor mutatja.
+	The Dock shows it the next time ADD PDF opens.	A Dock az ADD PDF következő megnyitásakor mutatja.
 	The document changed while it was being signed, so the signature wasn't saved.	A dokumentum aláírás közben megváltozott, ezért az aláírás nem lett mentve.
 	The document changed while its margins were measured; nothing was cropped	A dokumentum megváltozott a margók mérése közben; semmi sem lett körbevágva
 	The document changed while you were choosing a file, so nothing was changed.	A dokumentum megváltozott, amíg fájlt választottál, ezért semmi sem módosult.
@@ -3081,8 +3081,8 @@ action wizard	Start	Indítás
 	The fields this signature locked ({names}) can be changed again.	Az aláírás által zárolt mezők ({names}) ismét módosíthatók lesznek.
 	the font can't draw it	a betűtípus nem tudja megjeleníteni
 	The font must include Latin letters and numbers for interface controls.	A betűtípusnak latin betűket és számjegyeket kell tartalmaznia a kezelőfelülethez.
-	The fonts ADD PDF writes with can't draw “{c}” ({code}), so it shows as ? in every PDF viewer. The text is saved.	A ADD PDF által íráshoz használt betűtípusok nem tudják megjeleníteni ezt: „{c}” ({code}), ezért minden PDF-megjelenítőben ? látszik a helyén. A szöveg mentve van.
-	The form asks to be submitted to {u}; ADD PDF doesn't send form data. Save the document to keep your entries.	Az űrlap ide kéri a beküldést: {u}; a ADD PDF nem küld űrlapadatot. Mentsd a dokumentumot, hogy megmaradjanak a beírásaid.
+	The fonts ADD PDF writes with can't draw “{c}” ({code}), so it shows as ? in every PDF viewer. The text is saved.	Az ADD PDF által íráshoz használt betűtípusok nem tudják megjeleníteni ezt: „{c}” ({code}), ezért minden PDF-megjelenítőben ? látszik a helyén. A szöveg mentve van.
+	The form asks to be submitted to {u}; ADD PDF doesn't send form data. Save the document to keep your entries.	Az űrlap ide kéri a beküldést: {u}; az ADD PDF nem küld űrlapadatot. Mentsd a dokumentumot, hogy megmaradjanak a beírásaid.
 	The form asks viewers to make appearances (NeedAppearances)	Az űrlap arra kéri a megjelenítőket, hogy készítsenek megjelenést (NeedAppearances)
 	The form's purpose and its fields (names, types, tab order)	Az űrlap célja és mezői (nevek, típusok, tab-sorrend)
 	The fronts already scanned are kept for the reverse-side pass.	A már beolvasott előlapok megmaradtak a hátoldalak menetéhez.
@@ -3101,7 +3101,7 @@ action wizard	Start	Indítás
 	The labels are in English: the signature's font can't draw them in this language.	A címkék angolul jelennek meg: az aláírás betűtípusa ezen a nyelven nem tudja megjeleníteni őket.
 	The linked PDF opened, but its named destination was not applied.	A hivatkozott PDF megnyílt, de a nevesített cél nem lett alkalmazva.
 	The linked PDF opened, but its page destination was out of range.	A hivatkozott PDF megnyílt, de a céloldal a tartományon kívül esik.
-	The module's tokens hold no digital ID ADD PDF can sign with.	A modul tokenjein nincs olyan digitális azonosító, amellyel a ADD PDF aláírhat.
+	The module's tokens hold no digital ID ADD PDF can sign with.	A modul tokenjein nincs olyan digitális azonosító, amellyel az ADD PDF aláírhat.
 	the name is not a plain file name	a név nem egyszerű fájlnév
 	The new file has no signature left and no earlier revision holding it.	Az új fájlban már nincs aláírás, és olyan korábbi változat sincs, amely tartalmazná.
 	The newest {n} of {total} PDFs	A legújabb {n} / {total} PDF
@@ -3126,7 +3126,7 @@ action wizard	Start	Indítás
 	The passwords and the restrictions are removed when you save.	A jelszavak és a korlátozások mentéskor törlődnek.
 	The passwords don't match.	A jelszavak nem egyeznek.
 	The PDF text fonts can't draw “{c}” ({code}). Choose supported text.	A PDF szövegének betűtípusai nem tudják megjeleníteni ezt: „{c}” ({code}). Válasszon támogatott szöveget.
-	The PIN goes only to the card; ADD PDF doesn't keep it.	A PIN-kód csak a kártyához kerül; a ADD PDF nem tárolja.
+	The PIN goes only to the card; ADD PDF doesn't keep it.	A PIN-kód csak a kártyához kerül; az ADD PDF nem tárolja.
 	The PIN is incorrect.	A PIN-kód helytelen.
 	The PKCS #11 tokens' digital IDs couldn't be listed: {e}	A PKCS #11 tokenek digitális azonosítóit nem sikerült listázni: {e}
 	The preview could not be shown.	Az előnézetet nem lehetett megjeleníteni.
@@ -3268,7 +3268,7 @@ action wizard	Start	Indítás
 	This document isn't password-protected	Ez a dokumentum nincs jelszóval védve
 	This drawing exceeds the snapping limit; only the first paths are used.	Ez a rajz túllépi az illesztési korlátot; csak az első útvonalak vannak használatban.
 	This field is locked. Unlock it to change its properties.	Ez a mező zárolva van. Oldd fel a tulajdonságai módosításához.
-	This field's font can't draw “{c}” ({code}), so ADD PDF shows ? in its place. The value is saved, and other PDF viewers redraw the field from it.	A mező betűtípusa nem tudja megjeleníteni ezt: „{c}” ({code}), ezért a ADD PDF ? jelet mutat a helyén. Az érték mentve van, és a többi PDF-megjelenítő ebből rajzolja újra a mezőt.
+	This field's font can't draw “{c}” ({code}), so ADD PDF shows ? in its place. The value is saved, and other PDF viewers redraw the field from it.	A mező betűtípusa nem tudja megjeleníteni ezt: „{c}” ({code}), ezért az ADD PDF ? jelet mutat a helyén. Az érték mentve van, és a többi PDF-megjelenítő ebből rajzolja újra a mezőt.
 	This file can't be used as the logo: it's larger than {max} MB.	Ez a fájl nem használható logóként: nagyobb, mint {max} MB.
 	This file can't be used as the logo: its path isn't valid UTF-8, so it couldn't be saved with the settings.	Ez a fájl nem használható logóként: az elérési útja nem érvényes UTF-8, így nem lehetne elmenteni a beállításokkal.
 	This file changed on disk. Reload it to see the new version; your unsaved changes will be lost.	Ez a fájl megváltozott a lemezen. Töltsd újra az új változat megtekintéséhez; a nem mentett módosításaid elvesznek.
@@ -3279,12 +3279,12 @@ action wizard	Start	Indítás
 	This folder is too large or too deep to search all of it.	This folder is too large or too deep to search all of it.
 	This folder isn't available right now. It may have moved, or its drive or cloud sync is offline.	Ez a mappa jelenleg nem érhető el. Lehet, hogy áthelyezték, vagy a meghajtója, illetve a felhőszinkron offline.
 	This font file cannot be used. Choose a readable TTF, OTF or TTC file.	Ez a betűtípusfájl nem használható. Válasszon olvasható TTF-, OTF- vagy TTC-fájlt.
-	This form also contains XFA data, which ADD PDF doesn't read yet. You can fill its fields, but Acrobat may show the XFA values instead.	Ez az űrlap XFA-adatokat is tartalmaz, amelyeket a ADD PDF még nem olvas. Kitöltheted a mezőit, de az Acrobat helyettük az XFA-értékeket mutathatja.
+	This form also contains XFA data, which ADD PDF doesn't read yet. You can fill its fields, but Acrobat may show the XFA values instead.	Ez az űrlap XFA-adatokat is tartalmaz, amelyeket az ADD PDF még nem olvas. Kitöltheted a mezőit, de az Acrobat helyettük az XFA-értékeket mutathatja.
 	This form's scripts are turned off because one ran too long. Reopen the document to run them again.	Az űrlap szkriptjei ki vannak kapcsolva, mert az egyik túl sokáig futott. Nyisd meg újra a dokumentumot, hogy ismét fussanak.
 	This form's submission format or field selection is not supported yet.	Az űrlap beküldési formátuma vagy mezőválasztása még nem támogatott.
-	This installation is owned by a Debian package. Use your system software manager to update ADD PDF.	Ezt a telepítést egy Debian-csomag kezeli. A ADD PDF frissítéséhez használd a rendszer szoftverkezelőjét.
-	This installation is owned by an RPM package. Use your system software manager to update ADD PDF.	Ezt a telepítést egy RPM-csomag kezeli. A ADD PDF frissítéséhez használd a rendszer szoftverkezelőjét.
-	This is a dynamic XFA form, which ADD PDF can't display yet. What you see is the file's placeholder page.	Ez egy dinamikus XFA-űrlap, amelyet a ADD PDF még nem tud megjeleníteni. Amit látsz, a fájl helyőrző oldala.
+	This installation is owned by a Debian package. Use your system software manager to update ADD PDF.	Ezt a telepítést egy Debian-csomag kezeli. Az ADD PDF frissítéséhez használd a rendszer szoftverkezelőjét.
+	This installation is owned by an RPM package. Use your system software manager to update ADD PDF.	Ezt a telepítést egy RPM-csomag kezeli. Az ADD PDF frissítéséhez használd a rendszer szoftverkezelőjét.
+	This is a dynamic XFA form, which ADD PDF can't display yet. What you see is the file's placeholder page.	Ez egy dinamikus XFA-űrlap, amelyet az ADD PDF még nem tud megjeleníteni. Amit látsz, a fájl helyőrző oldala.
 	This is a one-time download from GitHub. Afterward, form detection works offline. Your PDFs stay on this device.	Ez egyszeri letöltés a GitHubról. Ezután a felismerés internetkapcsolat nélkül működik. A PDF-ek ezen az eszközön maradnak.
 	This is a picture of a signature, not a digital signature: only the mark on the page goes. The original file is kept as it is.	Ez egy aláírás képe, nem digitális aláírás: csak az oldalon lévő jel tűnik el. Az eredeti fájl változatlan marad.
 	This is the first PDF in its folder	Ez a mappa első PDF-je
@@ -3311,7 +3311,7 @@ action wizard	Start	Indítás
 	This printer only prints one-sided.	Ez a nyomtató csak egyoldalas nyomtatásra képes.
 	This printer's driver doesn't take two-sided settings from other programs, so its own setting applies. Change it in Properties…	A nyomtató illesztőprogramja nem fogadja el más programoktól a kétoldalas nyomtatás beállítását, ezért a saját beállítása érvényes. Módosítás: Tulajdonságok…
 	this signature can't be removed on its own	ez az aláírás nem távolítható el önmagában
-	this signing service can't be used: it needs OAuth sign-in in a browser, which ADD PDF doesn't support yet	ez az aláírási szolgáltatás nem használható: böngészőben történő OAuth-bejelentkezést igényel, amelyet a ADD PDF még nem támogat
+	this signing service can't be used: it needs OAuth sign-in in a browser, which ADD PDF doesn't support yet	ez az aláírási szolgáltatás nem használható: böngészőben történő OAuth-bejelentkezést igényel, amelyet az ADD PDF még nem támogat
 	This tab is already first	Ez a lap már az első
 	This tab is already last	Ez a lap már az utolsó
 	This token's PIN is locked. Signing will not work until it is unlocked.	Ennek a tokennek a PIN-kódja zárolva van. Az aláírás a feloldásáig nem fog működni.
@@ -3447,7 +3447,7 @@ signature pad	Type	Gépelés
 	Use the default	Az alapértelmezett használata
 	Use this size for saved initials	Ezt a méretet használja a mentett monogramhoz
 	Use this size for saved signature	Ezt a méretet használja a mentett aláíráshoz
-	Use your system software manager to update ADD PDF.	A ADD PDF frissítéséhez használd a rendszer szoftverkezelőjét.
+	Use your system software manager to update ADD PDF.	Az ADD PDF frissítéséhez használd a rendszer szoftverkezelőjét.
 	Use {what}	{what} használata
 	Used when a PDF doesn't ask for a layout or zoom. Continuous scrolling never snaps between pages.	Akkor érvényes, ha a PDF nem kér elrendezést vagy nagyítást. A folyamatos görgetés soha nem ugrik oldalak közé.
 	Used when opening PDFs. An explicit launch or control mode takes precedence for the session.	PDF-ek megnyitásakor érvényes. A kifejezetten választott indítási vagy vezérlőmód a munkamenetre felülírja.
@@ -3612,7 +3612,7 @@ document scrollbar width	Wide	Széles
 	{name} has no action	{name} művelet nélkül
 	{name} is read-only	{name} csak olvasható
 	{name} is too large for a word list (at most 1 MB).	A(z) {name} túl nagy egy szólistához (legfeljebb 1 MB).
-	{name} submits the form to {url}; ADD PDF doesn't send form data. Save the document to keep your entries.	{name} ide küldi az űrlapot: {url}; a ADD PDF nem küld űrlapadatot. Mentsd a dokumentumot, hogy megmaradjanak a beírásaid.
+	{name} submits the form to {url}; ADD PDF doesn't send form data. Save the document to keep your entries.	{name} ide küldi az űrlapot: {url}; az ADD PDF nem küld űrlapadatot. Mentsd a dokumentumot, hogy megmaradjanak a beírásaid.
 	{name} — unsaved changes	{name} — nem mentett módosítások
 	{name}, {date} and {time} become your name, the date and the time.	A {name}, a {date} és a {time} helyére a neve, a dátum és az időpont kerül.
 	{name}: choosing images arrives on the web with file pickers for images	{name}: a képek kiválasztása a webes változatban a képválasztóval együtt érkezik
@@ -3641,7 +3641,7 @@ document scrollbar width	Wide	Széles
 	{n} of {m} pages were scanned.	{n} / {m} oldal lett beolvasva.
 	{n} pages	{n} oldal
 	{n} pages could not be searched; results are incomplete.	{n} oldal nem volt kereshető; az eredmények hiányosak.
-	{n} pages hold more content than ADD PDF can read, page {page} first: parts of them aren't drawn, and only part of their text can be found or copied.	{n} oldal több tartalmat tartalmaz, mint amennyit a ADD PDF be tud olvasni, elsőként a(z) {page}. oldal: részeik nem rajzolódnak ki, és a szövegüknek csak egy része kereshető vagy másolható.
+	{n} pages hold more content than ADD PDF can read, page {page} first: parts of them aren't drawn, and only part of their text can be found or copied.	{n} oldal több tartalmat tartalmaz, mint amennyit az ADD PDF be tud olvasni, elsőként a(z) {page}. oldal: részeik nem rajzolódnak ki, és a szövegüknek csak egy része kereshető vagy másolható.
 	{n} pages scanned	{n} oldal beolvasva
 	{n} pages selected	{n} oldal kijelölve
 	{n} pages selected.	{n} oldal kijelölve.
@@ -3662,8 +3662,8 @@ document scrollbar width	Wide	Széles
 	{verb} Header and Footer	Fejléc és lábléc: {verb}
 	{verb} Watermark	Vízjel: {verb}
 	{what}. Saved {file}, checked to reopen with every page. {history}	{what}. {file} mentve és ellenőrizve: minden oldalával újra megnyílik. {history}
-	{who} in this document tried to open an address ADD PDF won't open: {e}.	{who} ebben a dokumentumban olyan címet próbált megnyitni, amelyet a ADD PDF nem nyit meg: {e}.
-	{who} in this document tried to open an address ADD PDF won't open: {e}. Only web (http, https) and email (mailto) links open from documents.	{who} ebben a dokumentumban olyan címet próbált megnyitni, amelyet a ADD PDF nem nyit meg: {e}. Dokumentumokból csak webes (http, https) és e-mail (mailto) hivatkozások nyílnak meg.
+	{who} in this document tried to open an address ADD PDF won't open: {e}.	{who} ebben a dokumentumban olyan címet próbált megnyitni, amelyet az ADD PDF nem nyit meg: {e}.
+	{who} in this document tried to open an address ADD PDF won't open: {e}. Only web (http, https) and email (mailto) links open from documents.	{who} ebben a dokumentumban olyan címet próbált megnyitni, amelyet az ADD PDF nem nyit meg: {e}. Dokumentumokból csak webes (http, https) és e-mail (mailto) hivatkozások nyílnak meg.
 	{who} in this document wants to open this address in your browser:	{who} ebben a dokumentumban meg akarja nyitni ezt a címet a böngésződben:
 	{who} in this document wants to open your email app with this address:	{who} ebben a dokumentumban meg akarja nyitni az e-mail alkalmazásodat ezzel a címmel:
 	{why} ({n})	{why} ({n})

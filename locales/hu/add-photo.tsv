@@ -81,7 +81,7 @@
 	A picked document is no longer a grayscale document of the same size.	Az egyik kiválasztott dokumentum már nem azonos méretű szürkeárnyalatos dokumentum.
 	A picked document is no longer open.	Az egyik kiválasztott dokumentum már nincs megnyitva.
 	A save to {name} is still running; try again when it finishes	Még tart egy mentés ide: {name}; próbáld újra, ha befejeződött
-	About ADD Photo	A ADD Photo névjegye
+	About ADD Photo	Az ADD Photo névjegye
 	About {app}	Névjegy: {app}
 	Accelerated	Gyorsított
 	Accept and Go to Conflict	Elfogadás és ugrás az ütközéshez
@@ -174,7 +174,7 @@ smartSvg	AI/PDF/EPS contents will be edited as SVG. Saving replaces the embedded
 	All Classes	Összes osztály
 	All Layers	Minden réteg
 	All Layers No Adjustments	Minden réteg, korrekciók nélkül
-	All shortcuts reset to ADD Photo defaults.	Minden billentyűparancs visszaállt a ADD Photo alapértékére.
+	All shortcuts reset to ADD Photo defaults.	Minden billentyűparancs visszaállt az ADD Photo alapértékére.
 	All User Slices	Összes felhasználói szelet
 	Allow agent control	Ágensvezérlés engedélyezése
 	Allow Continue	Folytatás engedélyezése
@@ -2190,7 +2190,7 @@ layerLabel	No Color	Nincs szín
 	Note tool	Jegyzet
 	Notes	Jegyzetek
 	Notes…	Jegyzetek…
-	Nothing to paste: ADD Photo can't read the system clipboard here	Nincs mit beilleszteni: a ADD Photo itt nem tudja olvasni a rendszer vágólapját
+	Nothing to paste: ADD Photo can't read the system clipboard here	Nincs mit beilleszteni: az ADD Photo itt nem tudja olvasni a rendszer vágólapját
 	Nothing to paste: the clipboard holds no image	Nincs mit beilleszteni: a vágólapon nincs kép
 	Nothing to Redo	Nincs mit újra végrehajtani
 	Nothing to save: these raws are at their default settings	Nincs mit menteni: ezek a raw fájlok alapértelmezett beállításokon vannak
@@ -2258,7 +2258,7 @@ layerLabel	No Color	Nincs szín
 	Optical	Optikai
 	Option-click to define a source point to clone from	Option+kattintással add meg a klónozás forráspontját
 	Options	Beállítósáv
-	Or set Preferences › Performance › Linux display server to X11: ADD Photo then always starts under XWayland.	Vagy állítsd X11-re a Beállítások › Teljesítmény › Linuxos megjelenítőszerver értékét: a ADD Photo ekkor mindig XWayland alatt indul.
+	Or set Preferences › Performance › Linux display server to X11: ADD Photo then always starts under XWayland.	Vagy állítsd X11-re a Beállítások › Teljesítmény › Linuxos megjelenítőszerver értékét: az ADD Photo ekkor mindig XWayland alatt indul.
 cameraRaw	Orange	Narancs
 	Ordinals	Sorszámnevek
 	Original Ratio	Eredeti arány
@@ -2362,12 +2362,12 @@ smartSvg	Other application	Másik alkalmazás
 	Photo Filter…	Fotószűrő…
 	ADD Photo	ADD Photo
 smartSvg	ADD Photo (internal editor)	ADD Photo (belső szerkesztő)
-	ADD Photo can't reach the system clipboard in this session. On Wayland, a Flatpak sandbox hides the protocol that images from other apps are read through.	A ADD Photo ebben a munkamenetben nem fér hozzá a rendszer vágólapjához. Waylanden a Flatpak homokozó elrejti azt a protokollt, amelyen keresztül más alkalmazások képei olvashatók.
+	ADD Photo can't reach the system clipboard in this session. On Wayland, a Flatpak sandbox hides the protocol that images from other apps are read through.	Az ADD Photo ebben a munkamenetben nem fér hozzá a rendszer vágólapjához. Waylanden a Flatpak homokozó elrejti azt a protokollt, amelyen keresztül más alkalmazások képei olvashatók.
 	ADD Photo Defaults	ADD Photo alapértelmezések
-	ADD Photo found your keyboard shortcut set {set} from another image editor on this computer: {n} of its shortcuts differ from ADD Photo's. Import it?	A ADD Photo egy másik képszerkesztő billentyűparancs-készletét találta ezen a számítógépen: {set}. Ebben {n} billentyűparancs eltér a ADD Photoétól. Importálod?
-	ADD Photo is using the CPU image compositor. The window may still use your graphics adapter.	A ADD Photo a CPU-s képösszeállítót használja. Az ablak megjelenítése ettől még használhatja a grafikus adaptert.
-	ADD Photo keeps retrying; until a save succeeds, preference changes are lost when it closes.	A ADD Photo tovább próbálkozik; amíg a mentés nem sikerül, a beállítások módosításai bezáráskor elvesznek.
-	ADD Photo Manages Colors	A ADD Photo kezeli a színeket
+	ADD Photo found your keyboard shortcut set {set} from another image editor on this computer: {n} of its shortcuts differ from ADD Photo's. Import it?	Az ADD Photo egy másik képszerkesztő billentyűparancs-készletét találta ezen a számítógépen: {set}. Ebben {n} billentyűparancs eltér az ADD Photoétól. Importálod?
+	ADD Photo is using the CPU image compositor. The window may still use your graphics adapter.	Az ADD Photo a CPU-s képösszeállítót használja. Az ablak megjelenítése ettől még használhatja a grafikus adaptert.
+	ADD Photo keeps retrying; until a save succeeds, preference changes are lost when it closes.	Az ADD Photo tovább próbálkozik; amíg a mentés nem sikerül, a beállítások módosításai bezáráskor elvesznek.
+	ADD Photo Manages Colors	Az ADD Photo kezeli a színeket
 	ADD Photo on GitHub	ADD Photo a GitHubon
 	ADD Photo Website	ADD Photo-weboldal
 	ADD Photo website	ADD Photo-weboldal

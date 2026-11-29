@@ -45,7 +45,7 @@
 	A built-in table: editing it keeps an edited copy in the drawing.	Beépített táblázat: szerkesztéskor a módosított másolata a rajzba kerül.
 	A drawing opened from a file keeps that file's format.	A fájlból megnyitott rajz megtartja a fájl formátumát.
 	A variable name starts with a letter and has only letters, digits and _	A változónév betűvel kezdődik, és csak betűt, számjegyet és _ jelet tartalmazhat
-	About ADD CAD	A ADD CAD névjegye
+	About ADD CAD	Az ADD CAD névjegye
 	Add	Hozzáad
 	Add Current Scale	Aktuális lépték hozzáadása
 	Add Leader	Mutatóvonal hozzáadása
@@ -118,9 +118,9 @@
 	ByBlock	Blokk szerint
 	ByColor	Szín szerint
 	ByLayer	Réteg szerint
-	ADD CAD Help	A ADD CAD súgója
-	ADD CAD is up to date.	A ADD CAD naprakész.
-	ADD CAD keeps these preferences, object snap modes and drafting toggles for your user account and restores them when it starts.	A ADD CAD ezeket a beállításokat, objektumillesztési módokat és rajzolási kapcsolókat a felhasználói fiókodhoz menti, és indításkor visszaállítja.
+	ADD CAD Help	Az ADD CAD súgója
+	ADD CAD is up to date.	Az ADD CAD naprakész.
+	ADD CAD keeps these preferences, object snap modes and drafting toggles for your user account and restores them when it starts.	Az ADD CAD ezeket a beállításokat, objektumillesztési módokat és rajzolási kapcsolókat a felhasználói fiókodhoz menti, és indításkor visszaállítja.
 	Calibrate	Kalibrálás
 	Calibrate 3D Mouse	3D egér kalibrálása
 	Cartesian (x, y)	Derékszögű (x, y)
@@ -413,7 +413,7 @@ menu	Draw	Rajzolás
 	Hide All	Összes elrejtése
 	Hide All Constraint Bars	Összes kényszersáv elrejtése
 	Hide All Dynamic Dimensions	Összes dinamikus méret elrejtése
-	Hide ADD CAD	A ADD CAD elrejtése
+	Hide ADD CAD	Az ADD CAD elrejtése
 	Hide Layer List	Réteglista elrejtése
 	Hide Objects	Objektumok elrejtése
 	Hide Palette	Paletta elrejtése
