@@ -1,4 +1,4 @@
-# Magyar (hu) interface catalog for ArtCraft Launcher.
+# Magyar (hu) interface catalog for ADD Launcher.
 # Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
 #   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
 #            word is a label that tells apart two meanings of the same English.
@@ -35,10 +35,10 @@ column	App	Alkalmazás
 	Apps you hid	Az általad elrejtett alkalmazások
 month	Apr	ápr.
 	Arch package (.pkg.tar.zst)	Arch-csomag (.pkg.tar.zst)
-	ArtCraft Launcher	ArtCraft Launcher
-	ArtCraft Launcher {version}	ArtCraft Launcher {version}
-	ArtCraft Launcher {version} is available.	Elérhető az ArtCraft Launcher új verziója: {version}.
-@plural	ArtCraft Launcher · {n} update available|ArtCraft Launcher · {n} updates available	ArtCraft Launcher · {n} frissítés elérhető|ArtCraft Launcher · {n} frissítés elérhető
+	ADD Launcher	ADD Launcher
+	ADD Launcher {version}	ADD Launcher {version}
+	ADD Launcher {version} is available.	Elérhető az ADD Launcher új verziója: {version}.
+@plural	ADD Launcher · {n} update available|ADD Launcher · {n} updates available	ADD Launcher · {n} frissítés elérhető|ADD Launcher · {n} frissítés elérhető
 	ArtCraft on GitHub	ArtCraft a GitHubon
 	ArtCraft on {name}	ArtCraft – {name}
 month	Aug	aug.
@@ -55,7 +55,7 @@ month	Aug	aug.
 	Click to reverse the order	Kattints a sorrend megfordításához
 	Click to sort by this column	Kattints az oszlop szerinti rendezéshez
 	Coming soon	Hamarosan
-cadcraft	Computer-aided design and drafting	Számítógépes tervezés és műszaki rajz
+add-cad	Computer-aided design and drafting	Számítógépes tervezés és műszaki rajz
 	Couldn't change the login item: {e}	Az automatikus indítás beállítását nem sikerült módosítani: {e}
 	Couldn't check for updates: {f}	Nem sikerült frissítéseket keresni: {f}
 @msg	couldn't move {path} to Trash ({reason}). Remove it in Finder instead.	a(z) {path} nem helyezhető a Kukába ({reason}). Távolítsa el a Finderben.
@@ -99,7 +99,7 @@ month	Feb	febr.
 @id	help.website	Webhely
 	Hidden Apps	Rejtett alkalmazások
 	Hide App	Alkalmazás elrejtése
-photocraft	Image editing	Képszerkesztés
+add-photo	Image editing	Képszerkesztés
 	Include pre-releases (betas and release candidates)	Előzetes kiadások engedélyezése (béta- és kiadásra jelölt verziók)
 	Inspired by	Mintául szolgált
 	Install	Telepítés
@@ -121,7 +121,7 @@ filter	Installed	Telepítve
 	Installing on Windows	Telepítés Windowson
 	Installing, then restarting…	Telepítés, majd újraindítás…
 	Installing…	Telepítés…
-figcraft	Interface design and prototyping	Felülettervezés és prototípus-készítés
+add-fig	Interface design and prototyping	Felülettervezés és prototípus-készítés
 month	Jan	jan.
 	Join the ArtCraft community on Discord	Csatlakozz az ArtCraft közösségéhez a Discordon
 	Join the ArtCraft Discord	Csatlakozás az ArtCraft Discord-közösségéhez
@@ -142,12 +142,12 @@ column	Latest	Legújabb
 	Like {name}	Mintául szolgált: {name}
 	link	hivatkozás
 @id	linux.preferred_kind	Új alkalmazások csomagformátuma
-	Loading ArtCraft Launcher…	ArtCraft Launcher betöltése…
+	Loading ADD Launcher…	ADD Launcher betöltése…
 	Loading pictures…	Képek betöltése…
 month	Mar	márc.
 	Match system	Rendszerbeállítás szerint
 month	May	máj.
-effectcraft	Motion graphics and visual effects	Mozgógrafika és vizuális effektek
+add-effect	Motion graphics and visual effects	Mozgógrafika és vizuális effektek
 	NEW	ÚJ
 	New apps	Új alkalmazások
 	New installs use this folder. Updates stay in their current location.	Az új telepítések ezt a mappát használják. A frissítések a jelenlegi helyükön maradnak.
@@ -164,22 +164,22 @@ effectcraft	Motion graphics and visual effects	Mozgógrafika és vizuális effek
 month	Nov	nov.
 month	Oct	okt.
 	Only when I ask	Csak kézi kereséskor
-	Open ArtCraft Launcher to update.	Nyisd meg az ArtCraft Launchert a frissítéshez.
+	Open ADD Launcher to update.	Nyisd meg az ADD Launchert a frissítéshez.
 	Open on GitHub	Megnyitás a GitHubon
 	Open Source Tools for Creatives, Makers, and Builders	Nyílt forráskódú eszközök alkotóknak, barkácsolóknak és fejlesztőknek
-designcraft	Page layout and publishing	Oldaltervezés és kiadványszerkesztés
+add-design	Page layout and publishing	Oldaltervezés és kiadványszerkesztés
 	Pause download	Letöltés szüneteltetése
-lightcraft	Photo library and raw development	Fotók rendszerezése és RAW-előhívás
+add-light	Photo library and raw development	Fotók rendszerezése és RAW-előhívás
 	Pictures couldn't be loaded. Reopen this page to try again.	A képeket nem sikerült betölteni. Nyisd meg újra az oldalt, és újra megpróbáljuk.
 	Platforms	Platformok
 	Portable (.zip)	Hordozható (.zip)
-deckcraft	Presentations and slide shows	Prezentációk és diavetítések
+add-deck	Presentations and slide shows	Prezentációk és diavetítések
 	Previous picture (←)	Előző kép (←)
 	Questions, ideas and news from the ArtCraft team	Kérdések, ötletek és hírek az ArtCraft csapatától
-	Quit ArtCraft Launcher	Kilépés az ArtCraft Launcherből
-pdfcraft	Reading, organizing and protecting PDFs	PDF-ek olvasása, rendezése és védelme
+	Quit ADD Launcher	Kilépés az ADD Launcherből
+add-pdf	Reading, organizing and protecting PDFs	PDF-ek olvasása, rendezése és védelme
 	Reconnecting…	Újracsatlakozás…
-soundcraft	Recording, editing and mixing audio	Hangrögzítés, hangszerkesztés és keverés
+add-sound	Recording, editing and mixing audio	Hangrögzítés, hangszerkesztés és keverés
 	Reinstall	Újratelepítés
 	Release notes	Kiadási információk
 	Released	Megjelent
@@ -196,10 +196,10 @@ column	Released	Dátum
 	Search apps	Alkalmazások keresése
 month	Sep	szept.
 @id	settings.open	Beállítások
-@id	settings.quit	Kilépés az ArtCraft Launcherből
+@id	settings.quit	Kilépés az ADD Launcherből
 	Show apps as a table	Alkalmazások megjelenítése táblázatként
 	Show apps as cards	Alkalmazások megjelenítése kártyákként
-	Show ArtCraft Launcher	ArtCraft Launcher megjelenítése
+	Show ADD Launcher	ADD Launcher megjelenítése
 	Show in Explorer	Megjelenítés a Fájlkezelőben
 	Show in Files	Megjelenítés a fájlkezelőben
 	Show in Finder	Megjelenítés a Finderben
@@ -211,8 +211,8 @@ month	Sep	szept.
 @id	sort.released	Legújabb kiadás
 @id	sort.status	Állapot
 @id	sort.suite	Alapértelmezett sorrend
-gridcraft	Spreadsheets and data	Táblázatok és adatok
-	Start ArtCraft Launcher when I log in	ArtCraft Launcher indítása bejelentkezéskor
+add-grid	Spreadsheets and data	Táblázatok és adatok
+	Start ADD Launcher when I log in	ADD Launcher indítása bejelentkezéskor
 	Stop waiting; the update can be started again later	Megszakítja a várakozást. A frissítést később újra elindíthatod.
 	Suite order	Alapértelmezett sorrend
 	System default	Rendszer alapértelmezése
@@ -225,7 +225,7 @@ gridcraft	Spreadsheets and data	Táblázatok és adatok
 	These notes weren't fetched (GitHub's request limit was reached). They're on the release page.	A kiadási információkat nem sikerült betölteni, mert elértük a GitHub lekérdezési korlátját. A kiadás oldalán megtalálod őket.
 @msg	this release has no AppImage for a custom install folder	ez a kiadás nem tartalmaz AppImage-fájlt egyéni telepítési mappához
 @id	tray.close_to_tray	Az ablak bezárásakor kerüljön a tálcára
-@id	tray.login_item	ArtCraft Launcher indítása bejelentkezéskor
+@id	tray.login_item	ADD Launcher indítása bejelentkezéskor
 @id	tray.show_on_current_desktop	Ablak megjelenítése az aktuális asztalon
 	Unhide App	Alkalmazás megjelenítése
 	Uninstall	Eltávolítás
@@ -246,12 +246,12 @@ gridcraft	Spreadsheets and data	Táblázatok és adatok
 	Updates always use the format an app was installed with.	A frissítések mindig az eredeti telepítés csomagformátumát használják.
 	Updating…	Frissítés…
 	Use default	Alapértelmezett használata
-vectorcraft	Vector illustration	Vektoros illusztráció
+add-vector	Vector illustration	Vektoros illusztráció
 	Verifying checksum…	Ellenőrzőösszeg ellenőrzése…
 	Verifying…	Fájl ellenőrzése…
 	Version {latest}	Verzió: {latest}
 	Version {version} installed	Telepített verzió: {version}
-filmcraft	Video editing, color and sound	Videószerkesztés, színkorrekció és hang
+add-film	Video editing, color and sound	Videószerkesztés, színkorrekció és hang
 @id	view.grid	Rács
 @id	view.table	Táblázat
 	Visit getartcraft.com	getartcraft.com megnyitása
@@ -259,9 +259,9 @@ filmcraft	Video editing, color and sound	Videószerkesztés, színkorrekció és
 	Waiting for other installs…	Várakozás a többi telepítésre…
 	Website (coming soon)	Webhely (hamarosan)
 	What's new	Újdonságok
-	When on, opening the launcher from the menu bar brings its window to the desktop you're on. When off, macOS switches you to the desktop the window was on.	Ha be van kapcsolva, a menüsorból megnyitott ArtCraft Launcher ablaka az aktuális asztalon jelenik meg. Ha ki van kapcsolva, a macOS arra az asztalra vált, ahol az ablak található.
+	When on, opening the launcher from the menu bar brings its window to the desktop you're on. When off, macOS switches you to the desktop the window was on.	Ha be van kapcsolva, a menüsorból megnyitott ADD Launcher ablaka az aktuális asztalon jelenik meg. Ha ki van kapcsolva, a macOS arra az asztalra vált, ahol az ablak található.
 	Windows will remove it like any installed program. Your documents and settings stay.	A Windows úgy távolítja el az alkalmazást, mint bármely más telepített programot. A dokumentumaid és beállításaid megmaradnak.
-wordcraft	Writing and document design	Írás és dokumentumtervezés
+add-word	Writing and document design	Írás és dokumentumtervezés
 	Your system's package manager will remove it, and may ask for your password. Your documents and settings stay.	Az alkalmazást a rendszer csomagkezelője távolítja el. Ehhez szükség lehet a jelszavadra. A dokumentumaid és beállításaid megmaradnak.
 	{a} and {b}	{a} és {b}
 	{count} updates are available	{count} frissítés elérhető
@@ -284,7 +284,7 @@ wordcraft	Writing and document design	Írás és dokumentumtervezés
 @plural	{n} day ago|{n} days ago	{n} napja|{n} napja
 @plural	{n} h ago|{n} h ago	{n} órája|{n} órája
 @plural	{n} min ago|{n} min ago	{n} perce|{n} perce
-@msg	{path} already exists and wasn't installed by ArtCraft Launcher	a(z) {path} már létezik, és nem az ArtCraft Launcher telepítette
+@msg	{path} already exists and wasn't installed by ADD Launcher	a(z) {path} már létezik, és nem az ADD Launcher telepítette
 	{path} already exists. Installing {name} will overwrite it.	{path} már létezik. A(z) {name} telepítése felülírja.
 	{version} installed → {latest} released	Telepítve: {version} → megjelent: {latest}
 	⊞  Grid	⊞  Rács

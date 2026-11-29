@@ -1,4 +1,4 @@
-# ქართული (ka) interface catalog for ArtCraft Launcher.
+# ქართული (ka) interface catalog for ADD Launcher.
 # Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
 #   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
 #            word is a label that tells apart two meanings of the same English.
@@ -39,11 +39,11 @@ column	App	აპლიკაცია
 month	Apr	აპრ
 	Arch package (.pkg.tar.zst)	Arch-ის პაკეტი (.pkg.tar.zst)
 	ArtCraft	ArtCraft
-	ArtCraft Launcher	ArtCraft Launcher
-	ArtCraft Launcher is still running	ArtCraft Launcher კვლავ მუშაობს
-	ArtCraft Launcher {version}	ArtCraft Launcher {version}
-	ArtCraft Launcher {version} is available.	ხელმისაწვდომია ArtCraft Launcher {version}.
-@plural	ArtCraft Launcher · {n} update available|ArtCraft Launcher · {n} updates available	ArtCraft Launcher · ხელმისაწვდომია {n} განახლება|ArtCraft Launcher · ხელმისაწვდომია {n} განახლება
+	ADD Launcher	ADD Launcher
+	ADD Launcher is still running	ADD Launcher კვლავ მუშაობს
+	ADD Launcher {version}	ADD Launcher {version}
+	ADD Launcher {version} is available.	ხელმისაწვდომია ADD Launcher {version}.
+@plural	ADD Launcher · {n} update available|ADD Launcher · {n} updates available	ADD Launcher · ხელმისაწვდომია {n} განახლება|ADD Launcher · ხელმისაწვდომია {n} განახლება
 	ArtCraft on GitHub	ArtCraft GitHub-ზე
 	ArtCraft on {name}	ArtCraft {name}-ზე
 	Ascending	ზრდადობით
@@ -72,7 +72,7 @@ month	Aug	აგვ
 	Close (Esc)	დახურვა (Esc)
 	Coming soon	მალე
 	Community	საზოგადოება
-cadcraft	Computer-aided design and drafting	დაპროექტება და ნახაზები
+add-cad	Computer-aided design and drafting	დაპროექტება და ნახაზები
 	Couldn't change the login item: {e}	სისტემაში შესვლისას გაშვების შეცვლა ვერ მოხერხდა: {e}
 	Couldn't check for updates: {f}	განახლებების შემოწმება ვერ მოხერხდა: {f}
 @msg	couldn't move {path} to Trash ({reason}). Remove it in Finder instead.	{path} ნაგავში ვერ გადავიდა ({reason}). წაშალეთ ის Finder-ში.
@@ -124,7 +124,7 @@ month	Feb	თებ
 @id	help.website	ვებსაიტი
 	Hidden Apps	დამალული აპლიკაციები
 	Hide App	აპლიკაციის დამალვა
-photocraft	Image editing	გამოსახულებების რედაქტირება
+add-photo	Image editing	გამოსახულებების რედაქტირება
 	Include pre-releases (betas and release candidates)	წინასწარი ვერსიების ჩართვა (ბეტა-ვერსიები და გამოშვების კანდიდატები)
 	Inspired by	შთაგონების წყარო
 	Install	ინსტალაცია
@@ -146,7 +146,7 @@ filter	Installed	დაინსტალირებული
 	Installing on Windows	ინსტალაცია Windows-ზე
 	Installing, then restarting…	ინსტალაცია, შემდეგ გადატვირთვა…
 	Installing…	ინსტალაცია…
-figcraft	Interface design and prototyping	ინტერფეისის დიზაინი და პროტოტიპირება
+add-fig	Interface design and prototyping	ინტერფეისის დიზაინი და პროტოტიპირება
 	It's in the tray: open it or quit it from the tray icon, or turn this off in the settings.	ის შეტყობინებების არეშია: გახსენით ან დახურეთ მისი ხატულით, ან გამორთეთ ეს ფუნქცია პარამეტრებში.
 month	Jan	იან
 	Join the ArtCraft community on Discord	შემოუერთდით ArtCraft-ის საზოგადოებას Discord-ზე
@@ -173,7 +173,7 @@ column	Latest	უახლესი
 	Like {name}	{name}-ის მსგავსი
 	link	ბმული
 @id	linux.preferred_kind	ახალი აპლიკაციების ინსტალაციის ფორმატი
-	Loading ArtCraft Launcher…	ArtCraft Launcher იტვირთება…
+	Loading ADD Launcher…	ADD Launcher იტვირთება…
 	Loading pictures…	სურათები იტვირთება…
 month	Mar	მარ
 	Match system	სისტემის მიხედვით
@@ -181,7 +181,7 @@ month	Mar	მარ
 month	May	მაი
 	Minimize	ჩაკეცვა
 	More actions for {name}	{name}: სხვა მოქმედებები
-effectcraft	Motion graphics and visual effects	მოძრავი გრაფიკა და ეფექტები
+add-effect	Motion graphics and visual effects	მოძრავი გრაფიკა და ეფექტები
 	Name	სახელი
 	Name (A–Z)	სახელი (A–Z)
 	Name (Z–A)	სახელი (Z–A)
@@ -208,25 +208,25 @@ month	Oct	ოქტ
 	On Linux, custom folders use AppImage format.	Linux-ზე არჩეულ საქაღალდეში ინსტალაცია AppImage ფორმატით ხდება.
 	Only when I ask	მხოლოდ მოთხოვნისას
 	Open	გახსნა
-	Open ArtCraft Launcher to update.	განახლებისთვის გახსენით ArtCraft Launcher.
+	Open ADD Launcher to update.	განახლებისთვის გახსენით ADD Launcher.
 	Open link	ბმულის გახსნა
 	Open on GitHub	GitHub-ზე გახსნა
 	Open Source Tools for Creatives, Makers, and Builders	ღია კოდის ხელსაწყოები შემოქმედთათვის, ოსტატებისა და მშენებლებისთვის
-designcraft	Page layout and publishing	გვერდების მაკეტირება და გამოცემა
+add-design	Page layout and publishing	გვერდების მაკეტირება და გამოცემა
 	Pause download	ჩამოტვირთვის შეჩერება
-lightcraft	Photo library and raw development	ფოტოთეკა და RAW-ის დამუშავება
+add-light	Photo library and raw development	ფოტოთეკა და RAW-ის დამუშავება
 	Pictures couldn't be loaded. Reopen this page to try again.	სურათები ვერ ჩაიტვირთა. ხელახლა საცდელად თავიდან გახსენით ეს გვერდი.
 	Platforms	პლატფორმები
 	Portable (.zip)	პორტატული (.zip)
-deckcraft	Presentations and slide shows	პრეზენტაციები და სლაიდშოუები
+add-deck	Presentations and slide shows	პრეზენტაციები და სლაიდშოუები
 	Previous app	წინა აპლიკაცია
 	Previous picture (←)	წინა სურათი (←)
 	Questions, ideas and news from the ArtCraft team	კითხვები, იდეები და სიახლეები ArtCraft-ის გუნდისგან
-	Quit ArtCraft Launcher	ArtCraft Launcher-იდან გასვლა
-pdfcraft	Reading, organizing and protecting PDFs	PDF-ების კითხვა, ორგანიზება და დაცვა
+	Quit ADD Launcher	ADD Launcher-იდან გასვლა
+add-pdf	Reading, organizing and protecting PDFs	PDF-ების კითხვა, ორგანიზება და დაცვა
 	Recently updated	ბოლოს განახლებული
 	Reconnecting…	კავშირის აღდგენა…
-soundcraft	Recording, editing and mixing audio	აუდიოს ჩაწერა, რედაქტირება და მიქსირება
+add-sound	Recording, editing and mixing audio	აუდიოს ჩაწერა, რედაქტირება და მიქსირება
 	Reinstall	ხელახლა ინსტალაცია
 	Release notes	გამოშვების შენიშვნები
 	Released	გამოვიდა
@@ -247,10 +247,10 @@ column	Released	გამოშვება
 month	Sep	სექ
 	Settings	პარამეტრები
 @id	settings.open	პარამეტრები
-@id	settings.quit	ArtCraft Launcher-იდან გასვლა
+@id	settings.quit	ADD Launcher-იდან გასვლა
 	Show apps as a table	აპლიკაციების ჩვენება ცხრილად
 	Show apps as cards	აპლიკაციების ჩვენება ბარათებად
-	Show ArtCraft Launcher	ArtCraft Launcher-ის ჩვენება
+	Show ADD Launcher	ADD Launcher-ის ჩვენება
 	Show in Explorer	Explorer-ში ჩვენება
 	Show in Files	Files-ში ჩვენება
 	Show in Finder	Finder-ში ჩვენება
@@ -264,8 +264,8 @@ month	Sep	სექ
 @id	sort.released	უახლესი გამოშვება
 @id	sort.status	სტატუსი
 @id	sort.suite	ნაკრების რიგით
-gridcraft	Spreadsheets and data	ელცხრილები და მონაცემები
-	Start ArtCraft Launcher when I log in	ArtCraft Launcher-ის გაშვება სისტემაში შესვლისას
+add-grid	Spreadsheets and data	ელცხრილები და მონაცემები
+	Start ADD Launcher when I log in	ADD Launcher-ის გაშვება სისტემაში შესვლისას
 	Status	სტატუსი
 	Stop waiting; the update can be started again later	ლოდინის შეწყვეტა; განახლების დაწყება მოგვიანებითაც შეიძლება
 	Suite order	ნაკრების რიგით
@@ -280,7 +280,7 @@ gridcraft	Spreadsheets and data	ელცხრილები და მონ�
 	These notes weren't fetched (GitHub's request limit was reached). They're on the release page.	ეს შენიშვნები ვერ ჩაიტვირთა (GitHub-ის მოთხოვნების ლიმიტი ამოიწურა). ისინი გამოშვების გვერდზეა.
 @msg	this release has no AppImage for a custom install folder	ამ გამოშვებას არჩეული ინსტალაციის საქაღალდისთვის AppImage არ აქვს
 @id	tray.close_to_tray	ფანჯრის დახურვის შემდეგ მუშაობის გაგრძელება შეტყობინებების არეში
-@id	tray.login_item	ArtCraft Launcher-ის გაშვება სისტემაში შესვლისას
+@id	tray.login_item	ADD Launcher-ის გაშვება სისტემაში შესვლისას
 @id	tray.show_on_current_desktop	ფანჯრის ჩვენება მიმდინარე სამუშაო მაგიდაზე
 	Unhide App	აპლიკაციის გამოჩენა
 	Uninstall	დეინსტალაცია
@@ -303,7 +303,7 @@ gridcraft	Spreadsheets and data	ელცხრილები და მონ�
 	Updates always use the format an app was installed with.	განახლება ყოველთვის იმ ფორმატს იყენებს, რომლითაც აპლიკაცია დაინსტალირდა.
 	Updating…	ახლდება…
 	Use default	ნაგულისხმევის გამოყენება
-vectorcraft	Vector illustration	ვექტორული ილუსტრაცია
+add-vector	Vector illustration	ვექტორული ილუსტრაცია
 	Verifying checksum…	საკონტროლო ჯამის შემოწმება…
 	Verifying…	გადამოწმება…
 	Version	ვერსია
@@ -311,7 +311,7 @@ column	Version	ვერსია
 	Version {latest}	ვერსია {latest}
 	Version {version}	ვერსია {version}
 	Version {version} installed	დაინსტალირებულია ვერსია {version}
-filmcraft	Video editing, color and sound	ვიდეოს მონტაჟი, ფერი და ხმა
+add-film	Video editing, color and sound	ვიდეოს მონტაჟი, ფერი და ხმა
 @id	view.grid	ბადე
 @id	view.table	ცხრილი
 	Visit getartcraft.com	getartcraft.com-ის გახსნა
@@ -320,9 +320,9 @@ filmcraft	Video editing, color and sound	ვიდეოს მონტაჟ�
 	Website	ვებსაიტი
 	Website (coming soon)	ვებსაიტი (მალე)
 	What's new	რა არის ახალი
-	When on, opening the launcher from the menu bar brings its window to the desktop you're on. When off, macOS switches you to the desktop the window was on.	ჩართვისას მენიუს ზოლიდან გახსნილი ArtCraft Launcher-ის ფანჯარა იმ სამუშაო მაგიდაზე გამოჩნდება, რომელზეც ახლა ხართ. გამორთვისას macOS გადაგიყვანთ იმ სამუშაო მაგიდაზე, სადაც ფანჯარა იყო.
+	When on, opening the launcher from the menu bar brings its window to the desktop you're on. When off, macOS switches you to the desktop the window was on.	ჩართვისას მენიუს ზოლიდან გახსნილი ADD Launcher-ის ფანჯარა იმ სამუშაო მაგიდაზე გამოჩნდება, რომელზეც ახლა ხართ. გამორთვისას macOS გადაგიყვანთ იმ სამუშაო მაგიდაზე, სადაც ფანჯარა იყო.
 	Windows will remove it like any installed program. Your documents and settings stay.	Windows მას ისე წაშლის, როგორც ნებისმიერ დაინსტალირებულ პროგრამას. თქვენი დოკუმენტები და პარამეტრები შენარჩუნდება.
-wordcraft	Writing and document design	წერა და დოკუმენტების დიზაინი
+add-word	Writing and document design	წერა და დოკუმენტების დიზაინი
 	yesterday	გუშინ
 	Your system's package manager will remove it, and may ask for your password. Your documents and settings stay.	მას თქვენი სისტემის პაკეტების მენეჯერი წაშლის და შეიძლება პაროლი მოგთხოვოთ. თქვენი დოკუმენტები და პარამეტრები შენარჩუნდება.
 	{a} and {b}	{a} და {b}
@@ -350,7 +350,7 @@ wordcraft	Writing and document design	წერა და დოკუმენ�
 @plural	{n} day ago|{n} days ago	{n} დღის წინ|{n} დღის წინ
 @plural	{n} h ago|{n} h ago	{n} საათის წინ|{n} საათის წინ
 @plural	{n} min ago|{n} min ago	{n} წუთის წინ|{n} წუთის წინ
-@msg	{path} already exists and wasn't installed by ArtCraft Launcher	{path} უკვე არსებობს და ის ArtCraft Launcher-ს არ დაუინსტალირებია
+@msg	{path} already exists and wasn't installed by ADD Launcher	{path} უკვე არსებობს და ის ADD Launcher-ს არ დაუინსტალირებია
 	{path} already exists. Installing {name} will overwrite it.	{path} უკვე არსებობს. {name}-ის ინსტალაცია მას გადააწერს.
 	{version} installed → {latest} released	დაინსტალირებულია {version} → გამოვიდა {latest}
 	⊞  Grid	⊞  ბადე

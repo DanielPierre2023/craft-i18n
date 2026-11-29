@@ -1,4 +1,4 @@
-# Ελληνικά (el) interface catalog for ArtCraft Launcher.
+# Ελληνικά (el) interface catalog for ADD Launcher.
 # Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
 #   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
 #            word is a label that tells apart two meanings of the same English.
@@ -34,8 +34,8 @@
 	Apps you can install	Εφαρμογές που μπορείτε να εγκαταστήσετε
 	Apps you hid	Εφαρμογές που αποκρύψατε
 	Arch package (.pkg.tar.zst)	Πακέτο Arch (.pkg.tar.zst)
-	ArtCraft Launcher {version} is available.	Το ArtCraft Launcher {version} είναι διαθέσιμο.
-	ArtCraft Launcher is still running	Το ArtCraft Launcher εξακολουθεί να εκτελείται
+	ADD Launcher {version} is available.	Το ADD Launcher {version} είναι διαθέσιμο.
+	ADD Launcher is still running	Το ADD Launcher εξακολουθεί να εκτελείται
 	ArtCraft on {name}	Το ArtCraft στο {name}
 	ArtCraft on GitHub	Το ArtCraft στο GitHub
 	Ascending	Αύξουσα
@@ -109,7 +109,7 @@
 	Latest version	Τελευταία έκδοση
 	Learn more	Μάθετε περισσότερα
 	link	σύνδεσμος
-	Loading ArtCraft Launcher…	Φόρτωση του ArtCraft Launcher…
+	Loading ADD Launcher…	Φόρτωση του ADD Launcher…
 	Loading pictures…	Φόρτωση εικόνων…
 	Match system	Όπως το σύστημα
 	More actions for {name}	Περισσότερες ενέργειες για το {name}
@@ -132,7 +132,7 @@
 	Offline	Εκτός σύνδεσης
 	On Linux, custom folders use AppImage format.	Στο Linux, οι προσαρμοσμένοι φάκελοι χρησιμοποιούν τη μορφή AppImage.
 	Only when I ask	Μόνο όταν το ζητώ
-	Open ArtCraft Launcher to update.	Ανοίξτε το ArtCraft Launcher για να γίνει η ενημέρωση.
+	Open ADD Launcher to update.	Ανοίξτε το ADD Launcher για να γίνει η ενημέρωση.
 	Open on GitHub	Άνοιγμα στο GitHub
 	Open Source Tools for Creatives, Makers, and Builders	Εργαλεία ανοιχτού κώδικα για δημιουργούς, μάστορες και κατασκευαστές
 	Pause download	Παύση λήψης
@@ -142,7 +142,7 @@
 	Previous app	Προηγούμενη εφαρμογή
 	Previous picture (←)	Προηγούμενη εικόνα (←)
 	Questions, ideas and news from the ArtCraft team	Ερωτήσεις, ιδέες και νέα από την ομάδα του ArtCraft
-	Quit ArtCraft Launcher	Έξοδος από το ArtCraft Launcher
+	Quit ADD Launcher	Έξοδος από το ADD Launcher
 	Recently updated	Πρόσφατα ενημερωμένες
 	Reconnecting…	Επανασύνδεση…
 	Reinstall	Επανεγκατάσταση
@@ -161,12 +161,12 @@
 	Show {n} more changes	Εμφάνιση {n} ακόμη αλλαγών
 	Show apps as a table	Εμφάνιση εφαρμογών ως πίνακα
 	Show apps as cards	Εμφάνιση εφαρμογών ως κάρτες
-	Show ArtCraft Launcher	Εμφάνιση του ArtCraft Launcher
+	Show ADD Launcher	Εμφάνιση του ADD Launcher
 	Show in Explorer	Εμφάνιση στο Explorer
 	Show in Files	Εμφάνιση στο Files
 	Show in Finder	Εμφάνιση στο Finder
 	Show the window on the current desktop	Εμφάνιση του παραθύρου στην τρέχουσα επιφάνεια εργασίας
-	Start ArtCraft Launcher when I log in	Εκκίνηση του ArtCraft Launcher κατά τη σύνδεσή μου
+	Start ADD Launcher when I log in	Εκκίνηση του ADD Launcher κατά τη σύνδεσή μου
 	Stop waiting; the update can be started again later	Διακοπή αναμονής· η ενημέρωση μπορεί να ξεκινήσει ξανά αργότερα
 	Suite order	Σειρά σουίτας
 	System default	Προεπιλογή συστήματος
@@ -228,7 +228,7 @@
 @id	launcher.update	Ενημέρωση και επανεκκίνηση
 @id	linux.preferred_kind	Εγκατάσταση νέων εφαρμογών ως
 @id	settings.open	Ρυθμίσεις
-@id	settings.quit	Έξοδος από το ArtCraft Launcher
+@id	settings.quit	Έξοδος από το ADD Launcher
 @id	sort.installed	Εγκατεστημένη έκδοση
 @id	sort.latest	Τελευταία έκδοση
 @id	sort.name	Όνομα
@@ -236,7 +236,7 @@
 @id	sort.status	Κατάσταση
 @id	sort.suite	Σειρά σουίτας
 @id	tray.close_to_tray	Συνέχιση εκτέλεσης στην περιοχή ειδοποιήσεων όταν κλείνει το παράθυρο
-@id	tray.login_item	Εκκίνηση του ArtCraft Launcher κατά τη σύνδεση
+@id	tray.login_item	Εκκίνηση του ADD Launcher κατά τη σύνδεση
 @id	tray.show_on_current_desktop	Εμφάνιση του παραθύρου στην τρέχουσα επιφάνεια εργασίας
 @id	update.check	Έλεγχος για ενημερώσεις
 @id	update.check_auto	Αυτόματος έλεγχος για ενημερώσεις
@@ -254,7 +254,7 @@
 @msg	{name} was installed from the AUR ({pkg}). Update it with {cmd}	Το {name} εγκαταστάθηκε από το AUR ({pkg}). Ενημερώστε το με {cmd}
 @msg	{name} was installed from the AUR ({pkg}). Update it with your AUR helper (for example: yay -S {pkg})	Το {name} εγκαταστάθηκε από το AUR ({pkg}). Ενημερώστε το με το εργαλείο AUR που χρησιμοποιείτε (για παράδειγμα: yay -S {pkg})
 @msg	{name} was removed	Το {name} αφαιρέθηκε
-@msg	{path} already exists and wasn't installed by ArtCraft Launcher	Το {path} υπάρχει ήδη και δεν εγκαταστάθηκε από το ArtCraft Launcher
+@msg	{path} already exists and wasn't installed by ADD Launcher	Το {path} υπάρχει ήδη και δεν εγκαταστάθηκε από το ADD Launcher
 @msg	couldn't move {path} to Trash ({reason}). Remove it in Finder instead.	δεν ήταν δυνατή η μετακίνηση του {path} στον Κάδο ({reason}). Αφαιρέστε το από το Finder.
 @msg	couldn't use install folder {path}: {reason}	δεν ήταν δυνατή η χρήση του φακέλου εγκατάστασης {path}: {reason}
 @msg	custom install folders aren't supported on this system	οι προσαρμοσμένοι φάκελοι εγκατάστασης δεν υποστηρίζονται σε αυτό το σύστημα
@@ -264,20 +264,20 @@
 @plural	{n} day ago|{n} days ago	πριν από {n} ημέρα|πριν από {n} ημέρες
 @plural	{n} h ago|{n} h ago	πριν από {n} ώρα|πριν από {n} ώρες
 @plural	{n} min ago|{n} min ago	πριν από {n} λεπτό|πριν από {n} λεπτά
-@plural	ArtCraft Launcher · {n} update available|ArtCraft Launcher · {n} updates available	ArtCraft Launcher · {n} διαθέσιμη ενημέρωση|ArtCraft Launcher · {n} διαθέσιμες ενημερώσεις
-cadcraft	Computer-aided design and drafting	Σχεδίαση και σχέδιο με τη βοήθεια υπολογιστή
-deckcraft	Presentations and slide shows	Παρουσιάσεις και προβολές διαφανειών
-designcraft	Page layout and publishing	Σελιδοποίηση και εκδόσεις
-effectcraft	Motion graphics and visual effects	Γραφικά κίνησης και οπτικά εφέ
-figcraft	Interface design and prototyping	Σχεδίαση διεπαφών και πρωτότυπα
-filmcraft	Video editing, color and sound	Μοντάζ βίντεο, χρώμα και ήχος
-gridcraft	Spreadsheets and data	Υπολογιστικά φύλλα και δεδομένα
-lightcraft	Photo library and raw development	Βιβλιοθήκη φωτογραφιών και εμφάνιση raw
-pdfcraft	Reading, organizing and protecting PDFs	Ανάγνωση, οργάνωση και προστασία PDF
-photocraft	Image editing	Επεξεργασία εικόνας
-soundcraft	Recording, editing and mixing audio	Ηχογράφηση, επεξεργασία και μίξη ήχου
-vectorcraft	Vector illustration	Διανυσματική εικονογράφηση
-wordcraft	Writing and document design	Συγγραφή και σχεδίαση εγγράφων
+@plural	ADD Launcher · {n} update available|ADD Launcher · {n} updates available	ADD Launcher · {n} διαθέσιμη ενημέρωση|ADD Launcher · {n} διαθέσιμες ενημερώσεις
+add-cad	Computer-aided design and drafting	Σχεδίαση και σχέδιο με τη βοήθεια υπολογιστή
+add-deck	Presentations and slide shows	Παρουσιάσεις και προβολές διαφανειών
+add-design	Page layout and publishing	Σελιδοποίηση και εκδόσεις
+add-effect	Motion graphics and visual effects	Γραφικά κίνησης και οπτικά εφέ
+add-fig	Interface design and prototyping	Σχεδίαση διεπαφών και πρωτότυπα
+add-film	Video editing, color and sound	Μοντάζ βίντεο, χρώμα και ήχος
+add-grid	Spreadsheets and data	Υπολογιστικά φύλλα και δεδομένα
+add-light	Photo library and raw development	Βιβλιοθήκη φωτογραφιών και εμφάνιση raw
+add-pdf	Reading, organizing and protecting PDFs	Ανάγνωση, οργάνωση και προστασία PDF
+add-photo	Image editing	Επεξεργασία εικόνας
+add-sound	Recording, editing and mixing audio	Ηχογράφηση, επεξεργασία και μίξη ήχου
+add-vector	Vector illustration	Διανυσματική εικονογράφηση
+add-word	Writing and document design	Συγγραφή και σχεδίαση εγγράφων
 column	App	Εφαρμογή
 column	Installed	Εγκατεστημένη
 column	Latest	Τελευταία

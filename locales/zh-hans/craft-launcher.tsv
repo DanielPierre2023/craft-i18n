@@ -1,4 +1,4 @@
-# 简体中文 (zh-hans) interface catalog for ArtCraft Launcher.
+# 简体中文 (zh-hans) interface catalog for ADD Launcher.
 # Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
 #   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
 #            word is a label that tells apart two meanings of the same English.
@@ -34,10 +34,10 @@ column	App	应用
 	Apps you hid	你隐藏的应用
 month	Apr	4月
 	Arch package (.pkg.tar.zst)	Arch 软件包 (.pkg.tar.zst)
-	ArtCraft Launcher	ArtCraft Launcher
-	ArtCraft Launcher {version}	ArtCraft Launcher {version}
-	ArtCraft Launcher {version} is available.	ArtCraft Launcher {version} 已可更新。
-@plural	ArtCraft Launcher · {n} update available|ArtCraft Launcher · {n} updates available	ArtCraft Launcher · 有 {n} 个可用更新
+	ADD Launcher	ADD Launcher
+	ADD Launcher {version}	ADD Launcher {version}
+	ADD Launcher {version} is available.	ADD Launcher {version} 已可更新。
+@plural	ADD Launcher · {n} update available|ADD Launcher · {n} updates available	ADD Launcher · 有 {n} 个可用更新
 	ArtCraft on GitHub	ArtCraft 的 GitHub 主页
 	ArtCraft on {name}	ArtCraft 的 {name} 主页
 month	Aug	8月
@@ -56,7 +56,7 @@ month	Aug	8月
 	Click to sort by this column	点击按此列排序
 	Close (Esc)	关闭（Esc）
 	Coming soon	即将推出
-cadcraft	Computer-aided design and drafting	计算机辅助设计与制图
+add-cad	Computer-aided design and drafting	计算机辅助设计与制图
 	Couldn't change the login item: {e}	无法更改登录启动项：{e}
 	Couldn't check for updates: {f}	无法检查更新：{f}
 @msg	couldn't move {path} to Trash ({reason}). Remove it in Finder instead.	无法将 {path} 移到废纸篓（{reason}）。请在 Finder 中移除。
@@ -98,7 +98,7 @@ month	Feb	2月
 @id	help.website	网站
 	Hidden Apps	已隐藏的应用
 	Hide App	隐藏应用
-photocraft	Image editing	图像编辑
+add-photo	Image editing	图像编辑
 	Include pre-releases (betas and release candidates)	包含预发布版本（测试版和候选版）
 	Install	安装
 	Install cancelled	安装已取消
@@ -119,7 +119,7 @@ filter	Installed	已安装
 	Installing on Windows	Windows 安装设置
 	Installing, then restarting…	正在安装，完成后重启…
 	Installing…	正在安装…
-figcraft	Interface design and prototyping	界面设计与原型制作
+add-fig	Interface design and prototyping	界面设计与原型制作
 month	Jan	1月
 	Join the ArtCraft community on Discord	加入 Discord 上的 ArtCraft 社区
 	Join the ArtCraft Discord	加入 ArtCraft Discord 社区
@@ -139,12 +139,12 @@ column	Latest	最新版本
 	Learn more	了解更多
 	link	链接
 @id	linux.preferred_kind	新应用安装格式
-	Loading ArtCraft Launcher…	正在加载 ArtCraft Launcher…
+	Loading ADD Launcher…	正在加载 ADD Launcher…
 	Loading pictures…	正在加载图片…
 month	Mar	3月
 	Match system	跟随系统
 month	May	5月
-effectcraft	Motion graphics and visual effects	动态图形与视觉特效
+add-effect	Motion graphics and visual effects	动态图形与视觉特效
 	NEW	新
 	New	新
 	New apps	新应用
@@ -163,22 +163,22 @@ month	Nov	11月
 month	Oct	10月
 	Offline	离线
 	Only when I ask	仅手动检查
-	Open ArtCraft Launcher to update.	打开 ArtCraft Launcher 进行更新。
+	Open ADD Launcher to update.	打开 ADD Launcher 进行更新。
 	Open on GitHub	在 GitHub 上打开
 	Open Source Tools for Creatives, Makers, and Builders	为创作者和开发者打造的开源工具
-designcraft	Page layout and publishing	页面排版与出版
+add-design	Page layout and publishing	页面排版与出版
 	Pause download	暂停下载
-lightcraft	Photo library and raw development	照片管理与 RAW 处理
+add-light	Photo library and raw development	照片管理与 RAW 处理
 	Pictures couldn't be loaded. Reopen this page to try again.	无法加载图片。重新打开此页面可重试。
 	Platforms	平台
 	Portable (.zip)	便携版 (.zip)
-deckcraft	Presentations and slide shows	演示文稿与幻灯片
+add-deck	Presentations and slide shows	演示文稿与幻灯片
 	Previous picture (←)	上一张（←）
 	Questions, ideas and news from the ArtCraft team	与 ArtCraft 团队交流问题、想法和动态
-	Quit ArtCraft Launcher	退出 ArtCraft Launcher
-pdfcraft	Reading, organizing and protecting PDFs	PDF 阅读、整理和保护
+	Quit ADD Launcher	退出 ADD Launcher
+add-pdf	Reading, organizing and protecting PDFs	PDF 阅读、整理和保护
 	Reconnecting…	正在重新连接…
-soundcraft	Recording, editing and mixing audio	音频录制、编辑与混音
+add-sound	Recording, editing and mixing audio	音频录制、编辑与混音
 	Reinstall	重新安装
 	Release notes	更新说明
 	Released	发布日期
@@ -196,10 +196,10 @@ column	Released	发布日期
 	Search apps	搜索应用
 month	Sep	9月
 @id	settings.open	设置
-@id	settings.quit	退出 ArtCraft Launcher
+@id	settings.quit	退出 ADD Launcher
 	Show apps as a table	以表格显示应用
 	Show apps as cards	以卡片显示应用
-	Show ArtCraft Launcher	显示 ArtCraft Launcher
+	Show ADD Launcher	显示 ADD Launcher
 	Show in Explorer	在资源管理器中显示
 	Show in Files	在文件管理器中显示
 	Show in Finder	在访达中显示
@@ -210,8 +210,8 @@ month	Sep	9月
 @id	sort.released	发布日期
 @id	sort.status	状态
 @id	sort.suite	默认顺序
-gridcraft	Spreadsheets and data	电子表格与数据处理
-	Start ArtCraft Launcher when I log in	登录时启动 ArtCraft Launcher
+add-grid	Spreadsheets and data	电子表格与数据处理
+	Start ADD Launcher when I log in	登录时启动 ADD Launcher
 	Stop waiting; the update can be started again later	停止等待；稍后可重新开始更新
 	Suite order	默认顺序
 	System default	系统默认
@@ -224,7 +224,7 @@ gridcraft	Spreadsheets and data	电子表格与数据处理
 	These notes weren't fetched (GitHub's request limit was reached). They're on the release page.	未能获取更新说明（已达到 GitHub 请求上限）。可前往版本发布页面查看。
 @msg	this release has no AppImage for a custom install folder	此版本没有可用于自定义安装文件夹的 AppImage
 @id	tray.close_to_tray	关闭窗口后继续在系统托盘中运行
-@id	tray.login_item	登录时启动 ArtCraft Launcher
+@id	tray.login_item	登录时启动 ADD Launcher
 @id	tray.show_on_current_desktop	在当前桌面显示窗口
 	Unhide App	取消隐藏应用
 	Uninstall	卸载
@@ -245,12 +245,12 @@ gridcraft	Spreadsheets and data	电子表格与数据处理
 	Updates always use the format an app was installed with.	更新时始终使用应用原来的安装格式。
 	Updating…	正在更新…
 	Use default	使用默认
-vectorcraft	Vector illustration	矢量插画
+add-vector	Vector illustration	矢量插画
 	Verifying checksum…	正在验证校验和…
 	Verifying…	正在校验…
 	Version {latest}	版本 {latest}
 	Version {version} installed	已安装版本 {version}
-filmcraft	Video editing, color and sound	视频剪辑、调色和声音处理
+add-film	Video editing, color and sound	视频剪辑、调色和声音处理
 @id	view.grid	网格
 @id	view.table	表格
 	Visit getartcraft.com	访问 getartcraft.com
@@ -259,7 +259,7 @@ filmcraft	Video editing, color and sound	视频剪辑、调色和声音处理
 	What's new	更新内容
 	When on, opening the launcher from the menu bar brings its window to the desktop you're on. When off, macOS switches you to the desktop the window was on.	开启后，从菜单栏打开启动器时，窗口会显示在当前桌面。关闭后，macOS 会切换到窗口原来所在的桌面。
 	Windows will remove it like any installed program. Your documents and settings stay.	Windows 将按常规方式卸载此应用。你的文档和设置会保留。
-wordcraft	Writing and document design	写作与文档设计
+add-word	Writing and document design	写作与文档设计
 	Your system's package manager will remove it, and may ask for your password. Your documents and settings stay.	系统软件包管理器将卸载此应用，可能需要输入密码。你的文档和设置会保留。
 	{a} and {b}	{a} 和 {b}
 	{count} updates are available	有 {count} 个可用更新
@@ -282,7 +282,7 @@ wordcraft	Writing and document design	写作与文档设计
 @plural	{n} day ago|{n} days ago	{n} 天前
 @plural	{n} h ago|{n} h ago	{n} 小时前
 @plural	{n} min ago|{n} min ago	{n} 分钟前
-@msg	{path} already exists and wasn't installed by ArtCraft Launcher	{path} 已存在，且并非由 ArtCraft Launcher 安装
+@msg	{path} already exists and wasn't installed by ADD Launcher	{path} 已存在，且并非由 ADD Launcher 安装
 	{path} already exists. Installing {name} will overwrite it.	{path} 已存在。安装 {name} 将覆盖它。
 	{version} installed → {latest} released	已安装 {version} → 最新 {latest}
 	⊞  Grid	⊞  网格

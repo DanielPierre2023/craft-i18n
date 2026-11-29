@@ -41,8 +41,8 @@ NAME = ("@id", "language.name")
 PLURAL = "@plural"
 # The migration's locale renames (3b's B4); Taiwan's Traditional Chinese is plain `zh-hant`.
 RENAMES = {"zh": "zh-hans", "zh-cn": "zh-hans", "zh-sg": "zh-hans", "zh-tw": "zh-hant"}
-APP_RENAMES = {("photocraft", "sr"): "sr-latn"}
-# ponytail: the apps' language tables as `code: "…", name: "…"` (FilmCraft's enum isn't read).
+APP_RENAMES = {("add-photo", "sr"): "sr-latn"}
+# ponytail: the apps' language tables as `code: "…", name: "…"` (ADD Film's enum isn't read).
 LANGUAGE = re.compile(r'code:\s*"([^"]+)",\s*name:\s*"([^"]+)"')
 
 
@@ -98,7 +98,7 @@ def complete_plural(source, value, forms):
     """A plural row read for writing: English as one|other, the value padded to the locale's forms
     (3b's B7)."""
     if "|" not in source:
-        # ponytail: English plural by adding "s" (CADCraft's `{n} commit`).
+        # ponytail: English plural by adding "s" (ADD CAD's `{n} commit`).
         source = f"{source}|{source}s"
     parts = value.split("|")
     if forms == 1:

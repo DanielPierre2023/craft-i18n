@@ -1,4 +1,4 @@
-# Bosanski (bs) interface catalog for ArtCraft Launcher.
+# Bosanski (bs) interface catalog for ADD Launcher.
 # Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
 #   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
 #            word is a label that tells apart two meanings of the same English.
@@ -34,10 +34,10 @@ column	App	Aplikacija
 	Apps you hid	Aplikacije koje ste sakrili
 month	Apr	apr
 	Arch package (.pkg.tar.zst)	Arch paket (.pkg.tar.zst)
-	ArtCraft Launcher	ArtCraft Launcher
-	ArtCraft Launcher {version}	ArtCraft Launcher {version}
-	ArtCraft Launcher {version} is available.	Dostupan je ArtCraft Launcher {version}.
-@plural	ArtCraft Launcher · {n} update available|ArtCraft Launcher · {n} updates available	ArtCraft Launcher · dostupno {n} ažuriranje|ArtCraft Launcher · dostupna {n} ažuriranja|ArtCraft Launcher · dostupno {n} ažuriranja
+	ADD Launcher	ADD Launcher
+	ADD Launcher {version}	ADD Launcher {version}
+	ADD Launcher {version} is available.	Dostupan je ADD Launcher {version}.
+@plural	ADD Launcher · {n} update available|ADD Launcher · {n} updates available	ADD Launcher · dostupno {n} ažuriranje|ADD Launcher · dostupna {n} ažuriranja|ADD Launcher · dostupno {n} ažuriranja
 	ArtCraft on GitHub	ArtCraft na GitHubu
 	ArtCraft on {name}	ArtCraft na {name}
 month	Aug	aug
@@ -54,7 +54,7 @@ month	Aug	aug
 	Click to reverse the order	Kliknite da obrnete redoslijed
 	Click to sort by this column	Kliknite da sortirate po ovoj koloni
 	Coming soon	Uskoro
-cadcraft	Computer-aided design and drafting	Računarski potpomognuto projektovanje i crtanje
+add-cad	Computer-aided design and drafting	Računarski potpomognuto projektovanje i crtanje
 	Couldn't change the login item: {e}	Nije moguće promijeniti stavku prijave: {e}
 	Couldn't check for updates: {f}	Nije moguće provjeriti ažuriranja: {f}
 @msg	couldn't move {path} to Trash ({reason}). Remove it in Finder instead.	nije moguće premjestiti {path} u Smeće ({reason}). Uklonite ga u Finderu.
@@ -95,7 +95,7 @@ month	Feb	feb
 @id	help.website	Web stranica
 	Hidden Apps	Skrivene aplikacije
 	Hide App	Sakrij aplikaciju
-photocraft	Image editing	Uređivanje slika
+add-photo	Image editing	Uređivanje slika
 	Include pre-releases (betas and release candidates)	Uključi probna izdanja (beta verzije i kandidate za izdanje)
 	Inspired by	Inspirisano sa
 	Install	Instaliraj
@@ -117,7 +117,7 @@ filter	Installed	Instalirano
 	Installing on Windows	Instalacija na Windowsu
 	Installing, then restarting…	Instaliranje, zatim ponovno pokretanje…
 	Installing…	Instaliranje…
-figcraft	Interface design and prototyping	Dizajn interfejsa i prototipiranje
+add-fig	Interface design and prototyping	Dizajn interfejsa i prototipiranje
 month	Jan	jan
 	Join the ArtCraft community on Discord	Pridružite se ArtCraft zajednici na Discordu
 	Join the Discord	Pridružite se Discordu
@@ -137,12 +137,12 @@ column	Latest	Najnovije
 	Like {name}	Kao {name}
 	link	veza
 @id	linux.preferred_kind	Instaliraj nove aplikacije kao
-	Loading ArtCraft Launcher…	Učitavanje ArtCraft Launchera…
+	Loading ADD Launcher…	Učitavanje ADD Launchera…
 	Loading pictures…	Učitavanje slika…
 month	Mar	mar
 	Match system	Prati sistem
 month	May	maj
-effectcraft	Motion graphics and visual effects	Animirana grafika i vizuelni efekti
+add-effect	Motion graphics and visual effects	Animirana grafika i vizuelni efekti
 	NEW	NOVO
 	New apps	Nove aplikacije
 	New installs use this folder. Updates stay in their current location.	Nove instalacije koriste ovaj folder. Ažuriranja ostaju na trenutnoj lokaciji.
@@ -159,22 +159,22 @@ effectcraft	Motion graphics and visual effects	Animirana grafika i vizuelni efek
 month	Nov	nov
 month	Oct	okt
 	Only when I ask	Samo kad zatražim
-	Open ArtCraft Launcher to update.	Otvorite ArtCraft Launcher za ažuriranje.
+	Open ADD Launcher to update.	Otvorite ADD Launcher za ažuriranje.
 	Open on GitHub	Otvori na GitHubu
 	Open Source Tools for Creatives, Makers, and Builders	Alati otvorenog koda za kreativce, majstore i graditelje
-designcraft	Page layout and publishing	Prijelom stranica i izdavaštvo
+add-design	Page layout and publishing	Prijelom stranica i izdavaštvo
 	Pause download	Pauziraj preuzimanje
-lightcraft	Photo library and raw development	Biblioteka fotografija i razvijanje RAW snimaka
+add-light	Photo library and raw development	Biblioteka fotografija i razvijanje RAW snimaka
 	Pictures couldn't be loaded. Reopen this page to try again.	Slike nije moguće učitati. Ponovo otvorite ovu stranicu da pokušate opet.
 	Platforms	Platforme
 	Portable (.zip)	Prenosivo (.zip)
-deckcraft	Presentations and slide shows	Prezentacije i projekcije slajdova
+add-deck	Presentations and slide shows	Prezentacije i projekcije slajdova
 	Previous picture (←)	Prethodna slika (←)
 	Questions, ideas and news from the ArtCraft team	Pitanja, ideje i novosti od ArtCraft tima
-	Quit ArtCraft Launcher	Zatvori ArtCraft Launcher
-pdfcraft	Reading, organizing and protecting PDFs	Čitanje, organizovanje i zaštita PDF-ova
+	Quit ADD Launcher	Zatvori ADD Launcher
+add-pdf	Reading, organizing and protecting PDFs	Čitanje, organizovanje i zaštita PDF-ova
 	Reconnecting…	Ponovno povezivanje…
-soundcraft	Recording, editing and mixing audio	Snimanje, uređivanje i miješanje zvuka
+add-sound	Recording, editing and mixing audio	Snimanje, uređivanje i miješanje zvuka
 	Reinstall	Ponovo instaliraj
 	Release notes	Bilješke o izdanju
 	Released	Objavljeno
@@ -191,10 +191,10 @@ column	Released	Objavljeno
 	Search apps	Pretraži aplikacije
 month	Sep	sep
 @id	settings.open	Postavke
-@id	settings.quit	Zatvori ArtCraft Launcher
+@id	settings.quit	Zatvori ADD Launcher
 	Show apps as a table	Prikaži aplikacije kao tabelu
 	Show apps as cards	Prikaži aplikacije kao kartice
-	Show ArtCraft Launcher	Prikaži ArtCraft Launcher
+	Show ADD Launcher	Prikaži ADD Launcher
 	Show in Explorer	Prikaži u Exploreru
 	Show in Files	Prikaži u Datotekama
 	Show in Finder	Prikaži u Finderu
@@ -206,8 +206,8 @@ month	Sep	sep
 @id	sort.released	Najnovije izdanje
 @id	sort.status	Status
 @id	sort.suite	Redoslijed u paketu
-gridcraft	Spreadsheets and data	Tabele i podaci
-	Start ArtCraft Launcher when I log in	Pokreni ArtCraft Launcher pri prijavi
+add-grid	Spreadsheets and data	Tabele i podaci
+	Start ADD Launcher when I log in	Pokreni ADD Launcher pri prijavi
 	Stop waiting; the update can be started again later	Prestani čekati; ažuriranje se može ponovo pokrenuti kasnije
 	Suite order	Redoslijed u paketu
 	System default	Zadano sistemom
@@ -220,7 +220,7 @@ gridcraft	Spreadsheets and data	Tabele i podaci
 	These notes weren't fetched (GitHub's request limit was reached). They're on the release page.	Ove bilješke nisu preuzete (dostignuto je ograničenje zahtjeva GitHuba). Nalaze se na stranici izdanja.
 @msg	this release has no AppImage for a custom install folder	ovo izdanje nema AppImage za prilagođeni folder za instalaciju
 @id	tray.close_to_tray	Nastavi raditi u sistemskoj traci kad se prozor zatvori
-@id	tray.login_item	Pokreni ArtCraft Launcher pri prijavi
+@id	tray.login_item	Pokreni ADD Launcher pri prijavi
 @id	tray.show_on_current_desktop	Prikaži prozor na trenutnoj radnoj površini
 	Unhide App	Otkrij aplikaciju
 	Uninstall	Deinstaliraj
@@ -241,12 +241,12 @@ gridcraft	Spreadsheets and data	Tabele i podaci
 	Updates always use the format an app was installed with.	Ažuriranja uvijek koriste format s kojim je aplikacija instalirana.
 	Updating…	Ažuriranje…
 	Use default	Koristi zadano
-vectorcraft	Vector illustration	Vektorska ilustracija
+add-vector	Vector illustration	Vektorska ilustracija
 	Verifying checksum…	Provjera kontrolnog zbira…
 	Verifying…	Provjera…
 	Version {latest}	Verzija {latest}
 	Version {version} installed	Instalirana verzija {version}
-filmcraft	Video editing, color and sound	Uređivanje videa, boja i zvuka
+add-film	Video editing, color and sound	Uređivanje videa, boja i zvuka
 @id	view.grid	Mreža
 @id	view.table	Tabela
 	Visit getartcraft.com	Posjetite getartcraft.com
@@ -256,7 +256,7 @@ filmcraft	Video editing, color and sound	Uređivanje videa, boja i zvuka
 	What's new	Šta je novo
 	When on, opening the launcher from the menu bar brings its window to the desktop you're on. When off, macOS switches you to the desktop the window was on.	Kad je uključeno, otvaranje pokretača iz trake menija dovodi njegov prozor na radnu površinu na kojoj se nalazite. Kad je isključeno, macOS vas prebacuje na radnu površinu na kojoj je bio prozor.
 	Windows will remove it like any installed program. Your documents and settings stay.	Windows će je ukloniti kao svaki instalirani program. Vaši dokumenti i postavke ostaju.
-wordcraft	Writing and document design	Pisanje i dizajn dokumenata
+add-word	Writing and document design	Pisanje i dizajn dokumenata
 	Your system's package manager will remove it, and may ask for your password. Your documents and settings stay.	Upravitelj paketa vašeg sistema će je ukloniti i možda zatražiti lozinku. Vaši dokumenti i postavke ostaju.
 	{a} and {b}	{a} i {b}
 	{count} updates are available	Dostupno je ažuriranja: {count}
@@ -279,7 +279,7 @@ wordcraft	Writing and document design	Pisanje i dizajn dokumenata
 @plural	{n} day ago|{n} days ago	prije {n} dan|prije {n} dana|prije {n} dana
 @plural	{n} h ago|{n} h ago	prije {n} h|prije {n} h|prije {n} h
 @plural	{n} min ago|{n} min ago	prije {n} min|prije {n} min|prije {n} min
-@msg	{path} already exists and wasn't installed by ArtCraft Launcher	{path} već postoji i nije ga instalirao ArtCraft Launcher
+@msg	{path} already exists and wasn't installed by ADD Launcher	{path} već postoji i nije ga instalirao ADD Launcher
 	{path} already exists. Installing {name} will overwrite it.	{path} već postoji. Instaliranje aplikacije {name} će ga prepisati.
 	{version} installed → {latest} released	Instalirano {version} → objavljeno {latest}
 	⊞  Grid	⊞  Mreža

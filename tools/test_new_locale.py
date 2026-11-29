@@ -26,7 +26,7 @@ class NewLocale(unittest.TestCase):
               ("@id", "language.name", "Français"), ("", "Save", "Enregistrer"))
         write(self.root, "de", "common", "Deutsch", "every Crafting App",
               ("@id", "language.name", "Deutsch"), ("@plural", "{n} page|{n} pages", "{n} Seite|{n} Seiten"))
-        write(self.root, "fr", "wordcraft", "Français", "WordCraft",
+        write(self.root, "fr", "add-word", "Français", "ADD Word",
               ("", "Save", "Sauvegarder"), ("menu", "Open", "Ouvrir"))
 
     def run_tool(self, *argv):
@@ -38,7 +38,7 @@ class NewLocale(unittest.TestCase):
         return (self.root / "locales" / "eo" / f"{file}.tsv").read_text(encoding="utf-8")
 
     def test_starts_every_string_commented_out(self):
-        out = self.run_tool("eo", "Esperanto", "wordcraft")
+        out = self.run_tool("eo", "Esperanto", "add-word")
         common = self.read("common")
         self.assertTrue(common.startswith("# Esperanto (eo) interface catalog for every Crafting App.\n"))
         self.assertIn("# Clean room:", common)
@@ -46,21 +46,21 @@ class NewLocale(unittest.TestCase):
         self.assertIn("\n#@plural\t{n} page|{n} pages\t\n", common)
         self.assertIn("\n#\tSave\t\n", common)
         self.assertNotIn("#@id\tlanguage.name", common)
-        app = self.read("wordcraft")
-        self.assertTrue(app.startswith("# Esperanto (eo) interface catalog for WordCraft.\n"))
+        app = self.read("add-word")
+        self.assertTrue(app.startswith("# Esperanto (eo) interface catalog for ADD Word.\n"))
         self.assertIn("\n#menu\tOpen\t\n", app)
         self.assertNotIn("Save", app, "a key common.tsv covers stays out of the app file")
         self.assertIn("common.tsv: 2 strings", out)
-        self.assertIn("wordcraft.tsv: 1 strings", out)
+        self.assertIn("add-word.tsv: 1 strings", out)
         rows, problems = sync_app.parse(common)
         self.assertEqual((rows, problems), ({("@id", "language.name"): "Esperanto"}, []))
 
     def test_never_overwrites(self):
         write(self.root, "eo", "common", "Esperanto", "every Crafting App", ("", "Save", "Konservi"))
-        out = self.run_tool("eo", "Esperanto", "wordcraft")
+        out = self.run_tool("eo", "Esperanto", "add-word")
         self.assertIn("exists, left as it is", out)
         self.assertIn("\tSave\tKonservi\n", self.read("common"))
-        self.assertIn("#menu\tOpen\t", self.read("wordcraft"))
+        self.assertIn("#menu\tOpen\t", self.read("add-word"))
 
     def test_rejects_bad_input(self):
         for argv in (["pt_BR", "Português"], ["eo", "Esperanto", "nocraft"]):

@@ -1,4 +1,4 @@
-# Polski (pl) interface catalog for ArtCraft Launcher.
+# Polski (pl) interface catalog for ADD Launcher.
 # Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
 #   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
 #            word is a label that tells apart two meanings of the same English.
@@ -35,10 +35,10 @@ column	App	Aplikacja
 	Apps you hid	Aplikacje ukryte przez ciebie
 month	Apr	kwi
 	Arch package (.pkg.tar.zst)	Pakiet Arch (.pkg.tar.zst)
-	ArtCraft Launcher	ArtCraft Launcher
-	ArtCraft Launcher {version}	ArtCraft Launcher {version}
-	ArtCraft Launcher {version} is available.	Dostępna jest nowa wersja ArtCraft Launcher ({version}).
-@plural	ArtCraft Launcher · {n} update available|ArtCraft Launcher · {n} updates available	ArtCraft Launcher · {n} dostępna aktualizacja|ArtCraft Launcher · {n} dostępne aktualizacje|ArtCraft Launcher · {n} dostępnych aktualizacji
+	ADD Launcher	ADD Launcher
+	ADD Launcher {version}	ADD Launcher {version}
+	ADD Launcher {version} is available.	Dostępna jest nowa wersja ADD Launcher ({version}).
+@plural	ADD Launcher · {n} update available|ADD Launcher · {n} updates available	ADD Launcher · {n} dostępna aktualizacja|ADD Launcher · {n} dostępne aktualizacje|ADD Launcher · {n} dostępnych aktualizacji
 	ArtCraft on GitHub	ArtCraft na GitHubie
 	ArtCraft on {name}	ArtCraft w serwisie {name}
 month	Aug	sie
@@ -58,7 +58,7 @@ month	Aug	sie
 	Click to reverse the order	Kliknij, aby odwrócić kolejność
 	Click to sort by this column	Kliknij, aby posortować według tej kolumny
 	Coming soon	Wkrótce
-cadcraft	Computer-aided design and drafting	Projektowanie i kreślenie wspomagane komputerowo
+add-cad	Computer-aided design and drafting	Projektowanie i kreślenie wspomagane komputerowo
 	Couldn't change the login item: {e}	Nie udało się zmienić elementu logowania: {e}
 	Couldn't check for updates: {f}	Nie udało się sprawdzić aktualizacji: {f}
 @msg	couldn't move {path} to Trash ({reason}). Remove it in Finder instead.	nie można przenieść {path} do Kosza ({reason}). Usuń go w Finderze.
@@ -100,7 +100,7 @@ month	Feb	lut
 @id	help.website	Strona
 	Hidden Apps	Ukryte aplikacje
 	Hide App	Ukryj aplikację
-photocraft	Image editing	Edycja zdjęć
+add-photo	Image editing	Edycja zdjęć
 	Include pre-releases (betas and release candidates)	Uwzględnij wersje przedpremierowe (beta i wersje kandydujące)
 	Inspired by	Wzorowane na
 	Install	Instaluj
@@ -122,7 +122,7 @@ filter	Installed	Zainstalowane
 	Installing on Windows	Instalowanie w systemie Windows
 	Installing, then restarting…	Instalowanie a następnie ponowne uruchomienie…
 	Installing…	Instalowanie…
-figcraft	Interface design and prototyping	Projektowanie interfejsów i prototypowanie
+add-fig	Interface design and prototyping	Projektowanie interfejsów i prototypowanie
 month	Jan	sty
 	Join the ArtCraft community on Discord	Dołącz do społeczności ArtCraft na Discordzie
 	Join the Discord	Dołącz na Discorda
@@ -142,12 +142,12 @@ column	Latest	Najnowsza
 	Like {name}	Wzorowane na {name}
 	link	link
 @id	linux.preferred_kind	Instaluj nowe aplikacje jako
-	Loading ArtCraft Launcher…	Ładowanie ArtCraft Launcher…
+	Loading ADD Launcher…	Ładowanie ADD Launcher…
 	Loading pictures…	Wczytywanie obrazów…
 month	Mar	mar
 	Match system	Zgodnie z systemem
 month	May	maj
-effectcraft	Motion graphics and visual effects	Grafika ruchoma i efekty wizualne
+add-effect	Motion graphics and visual effects	Grafika ruchoma i efekty wizualne
 	NEW	NOWE
 	New	Nowe
 	New apps	Nowe aplikacje
@@ -165,23 +165,23 @@ effectcraft	Motion graphics and visual effects	Grafika ruchoma i efekty wizualne
 month	Nov	lis
 month	Oct	paź
 	Only when I ask	Tylko kiedy zapytam
-	Open ArtCraft Launcher to update.	Otwórz ArtCraft Launcher, aby zaktualizować aplikacje.
+	Open ADD Launcher to update.	Otwórz ADD Launcher, aby zaktualizować aplikacje.
 	Open link	Otwórz link
 	Open on GitHub	Otwórz na GitHubie
 	Open Source Tools for Creatives, Makers, and Builders	Narzędzia open source dla artystów, twórców i konstruktorów
-designcraft	Page layout and publishing	Skład stron i publikowanie
+add-design	Page layout and publishing	Skład stron i publikowanie
 	Pause download	Wstrzymaj pobieranie
-lightcraft	Photo library and raw development	Biblioteka zdjęć i obróbka RAW
+add-light	Photo library and raw development	Biblioteka zdjęć i obróbka RAW
 	Pictures couldn't be loaded. Reopen this page to try again.	Nie udało się wczytać obrazów. Otwórz tę stronę ponownie, aby spróbować jeszcze raz.
 	Platforms	Platformy
 	Portable (.zip)	Wersja przenośna (.zip)
-deckcraft	Presentations and slide shows	Prezentacje i pokazy slajdów
+add-deck	Presentations and slide shows	Prezentacje i pokazy slajdów
 	Previous picture (←)	Poprzedni obraz (←)
 	Questions, ideas and news from the ArtCraft team	Pytania, pomysły i nowości od zespołu ArtCraft
-	Quit ArtCraft Launcher	Wyjdź z ArtCraft Launcher
-pdfcraft	Reading, organizing and protecting PDFs	Czytanie, porządkowanie i zabezpieczanie plików PDF
+	Quit ADD Launcher	Wyjdź z ADD Launcher
+add-pdf	Reading, organizing and protecting PDFs	Czytanie, porządkowanie i zabezpieczanie plików PDF
 	Reconnecting…	Wznawianie połączenia…
-soundcraft	Recording, editing and mixing audio	Nagrywanie, edycja i miksowanie dźwięku
+add-sound	Recording, editing and mixing audio	Nagrywanie, edycja i miksowanie dźwięku
 	Reinstall	Przeinstaluj
 	Release notes	Informacje o wydaniu
 	Released	Wydano
@@ -199,10 +199,10 @@ column	Released	Data wydania
 	Search apps	Wyszukaj aplikacje
 month	Sep	wrz
 @id	settings.open	Ustawienia
-@id	settings.quit	Wyjdź z ArtCraft Launcher
+@id	settings.quit	Wyjdź z ADD Launcher
 	Show apps as a table	Wyświetlaj listę jako tabelę
 	Show apps as cards	Wyświetlaj listę jako karty
-	Show ArtCraft Launcher	Pokaż ArtCraft Launcher
+	Show ADD Launcher	Pokaż ADD Launcher
 	Show in Explorer	Pokaż w Eksploratorze plików
 	Show in Files	Pokaż w menedżerze plików
 	Show in Finder	Pokaż w Finderze
@@ -215,8 +215,8 @@ month	Sep	wrz
 @id	sort.released	Najnowsze wydanie
 @id	sort.status	Status
 @id	sort.suite	Domyślna kolejność
-gridcraft	Spreadsheets and data	Arkusze kalkulacyjne i dane
-	Start ArtCraft Launcher when I log in	Uruchom ArtCraft Launcher po zalogowaniu
+add-grid	Spreadsheets and data	Arkusze kalkulacyjne i dane
+	Start ADD Launcher when I log in	Uruchom ADD Launcher po zalogowaniu
 	Stop waiting; the update can be started again later	Przerwij oczekiwanie; aktualizację można uruchomić ponownie później
 	Suite order	Domyślna kolejność
 	System default	Domyślny systemowy
@@ -229,7 +229,7 @@ gridcraft	Spreadsheets and data	Arkusze kalkulacyjne i dane
 	These notes weren't fetched (GitHub's request limit was reached). They're on the release page.	Nie udało się pobrać tych notatek (osiągnięto limit zapytań GitHuba). Znajdziesz je na stronie wydania.
 @msg	this release has no AppImage for a custom install folder	to wydanie nie zawiera AppImage dla własnego folderu instalacji
 @id	tray.close_to_tray	Po zamknięciu okna działaj w zasobniku systemowym
-@id	tray.login_item	Uruchom ArtCraft Launcher po zalogowaniu
+@id	tray.login_item	Uruchom ADD Launcher po zalogowaniu
 @id	tray.show_on_current_desktop	Pokaż okno na bieżącym pulpicie
 	Unhide App	Pokaż aplikację
 	Uninstall	Odinstaluj
@@ -251,12 +251,12 @@ gridcraft	Spreadsheets and data	Arkusze kalkulacyjne i dane
 	Updates always use the format an app was installed with.	Aktualizacje zawsze używają formatu, w jakim pierwotnie zainstalowano aplikację.
 	Updating…	Aktualizowanie…
 	Use default	Użyj domyślnego
-vectorcraft	Vector illustration	Ilustracja wektorowa
+add-vector	Vector illustration	Ilustracja wektorowa
 	Verifying checksum…	Weryfikowanie sumy kontrolnej…
 	Verifying…	Weryfikowanie…
 	Version {latest}	Wersja {latest}
 	Version {version} installed	Wersja {version} zainstalowana
-filmcraft	Video editing, color and sound	Montaż wideo, kolor i dźwięk
+add-film	Video editing, color and sound	Montaż wideo, kolor i dźwięk
 @id	view.grid	Siatka
 @id	view.table	Tabela
 	Visit getartcraft.com	Odwiedź getartcraft.com
@@ -267,7 +267,7 @@ filmcraft	Video editing, color and sound	Montaż wideo, kolor i dźwięk
 	What's new	Co nowego
 	When on, opening the launcher from the menu bar brings its window to the desktop you're on. When off, macOS switches you to the desktop the window was on.	Gdy włączone, otwarcie launchera z paska menu przenosi jego okno na bieżący pulpit. Gdy wyłączone, macOS przełącza cię na pulpit, na którym było okno.
 	Windows will remove it like any installed program. Your documents and settings stay.	Windows usunie to jak normalny zainstalowany program. Twoje dokumenty i ustawienia pozostaną.
-wordcraft	Writing and document design	Pisanie i projektowanie dokumentów
+add-word	Writing and document design	Pisanie i projektowanie dokumentów
 	Your system's package manager will remove it, and may ask for your password. Your documents and settings stay.	Twój systemowy menedżer pakietów usunie aplikację, może też zapytać cię o hasło. Twoje dokumenty i ustawienia pozostaną.
 	{a} and {b}	{a} i {b}
 	{count} updates are available	Dostępne aktualizacje: {count}
@@ -290,7 +290,7 @@ wordcraft	Writing and document design	Pisanie i projektowanie dokumentów
 @plural	{n} day ago|{n} days ago	{n} dzień temu|{n} dni temu|{n} dni temu
 @plural	{n} h ago|{n} h ago	{n} godz. temu|{n} godz. temu|{n} godz. temu
 @plural	{n} min ago|{n} min ago	{n} min temu|{n} min temu|{n} min temu
-@msg	{path} already exists and wasn't installed by ArtCraft Launcher	{path} już istnieje i nie został zainstalowany przez ArtCraft Launcher
+@msg	{path} already exists and wasn't installed by ADD Launcher	{path} już istnieje i nie został zainstalowany przez ADD Launcher
 	{path} already exists. Installing {name} will overwrite it.	{path} już istnieje. Instalacja {name} go nadpisze.
 	{version} installed → {latest} released	{version} zainstalowana → {latest} wydana
 	⊞  Grid	⊞  Siatka

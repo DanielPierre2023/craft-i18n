@@ -1,4 +1,4 @@
-# Latviešu (lv) interface catalog for ArtCraft Launcher.
+# Latviešu (lv) interface catalog for ADD Launcher.
 # Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
 #   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
 #            word is a label that tells apart two meanings of the same English.
@@ -35,11 +35,11 @@ column	App	Lietotne
 	Apps you hid	Jūsu paslēptās lietotnes
 month	Apr	apr.
 	Arch package (.pkg.tar.zst)	Arch pakotne (.pkg.tar.zst)
-	ArtCraft Launcher	ArtCraft Launcher
-	ArtCraft Launcher is still running	ArtCraft Launcher joprojām darbojas
-	ArtCraft Launcher {version}	ArtCraft Launcher {version}
-	ArtCraft Launcher {version} is available.	Ir pieejams ArtCraft Launcher {version}.
-@plural	ArtCraft Launcher · {n} update available|ArtCraft Launcher · {n} updates available	ArtCraft Launcher · pieejami {n} atjauninājumi|ArtCraft Launcher · pieejams {n} atjauninājums|ArtCraft Launcher · pieejami {n} atjauninājumi
+	ADD Launcher	ADD Launcher
+	ADD Launcher is still running	ADD Launcher joprojām darbojas
+	ADD Launcher {version}	ADD Launcher {version}
+	ADD Launcher {version} is available.	Ir pieejams ADD Launcher {version}.
+@plural	ADD Launcher · {n} update available|ADD Launcher · {n} updates available	ADD Launcher · pieejami {n} atjauninājumi|ADD Launcher · pieejams {n} atjauninājums|ADD Launcher · pieejami {n} atjauninājumi
 	ArtCraft on GitHub	ArtCraft GitHub vietnē
 	ArtCraft on {name}	ArtCraft: {name}
 month	Aug	aug.
@@ -56,7 +56,7 @@ month	Aug	aug.
 	Click to reverse the order	Noklikšķiniet, lai apgrieztu secību
 	Click to sort by this column	Noklikšķiniet, lai kārtotu pēc šīs kolonnas
 	Coming soon	Drīzumā
-cadcraft	Computer-aided design and drafting	Datorizēta projektēšana un rasēšana
+add-cad	Computer-aided design and drafting	Datorizēta projektēšana un rasēšana
 	Couldn't change the login item: {e}	Neizdevās mainīt pieteikšanās vienumu: {e}
 	Couldn't check for updates: {f}	Neizdevās pārbaudīt atjauninājumus: {f}
 @msg	couldn't move {path} to Trash ({reason}). Remove it in Finder instead.	neizdevās pārvietot {path} uz miskasti ({reason}). Tā vietā noņemiet to programmā Finder.
@@ -98,7 +98,7 @@ month	Feb	febr.
 @id	help.website	Tīmekļa vietne
 	Hidden Apps	Paslēptās lietotnes
 	Hide App	Paslēpt lietotni
-photocraft	Image editing	Attēlu rediģēšana
+add-photo	Image editing	Attēlu rediģēšana
 	Include pre-releases (betas and release candidates)	Iekļaut pirmsizlaides versijas (beta un laidienu kandidātus)
 	Inspired by	Iedvesmojusi
 	Install	Instalēt
@@ -120,7 +120,7 @@ filter	Installed	Instalētās
 	Installing on Windows	Instalēšana Windows sistēmā
 	Installing, then restarting…	Instalē un pēc tam restartē…
 	Installing…	Instalē…
-figcraft	Interface design and prototyping	Saskarņu dizains un prototipēšana
+add-fig	Interface design and prototyping	Saskarņu dizains un prototipēšana
 	It's in the tray: open it or quit it from the tray icon, or turn this off in the settings.	Tā ir sistēmas teknē: atveriet vai aizveriet to ar teknes ikonu vai izslēdziet šo iestatījumos.
 month	Jan	janv.
 	Join the ArtCraft community on Discord	Pievienojieties ArtCraft kopienai Discord
@@ -142,13 +142,13 @@ column	Latest	Jaunākā
 	Like {name}	Līdzīga kā {name}
 	link	saite
 @id	linux.preferred_kind	Instalēt jaunas lietotnes kā
-	Loading ArtCraft Launcher…	Ielādē ArtCraft Launcher…
+	Loading ADD Launcher…	Ielādē ADD Launcher…
 	Loading pictures…	Ielādē attēlus…
 month	Mar	marts
 	Match system	Kā sistēmā
 month	May	maijs
 	More actions for {name}	Citas darbības: {name}
-effectcraft	Motion graphics and visual effects	Kustīgā grafika un vizuālie efekti
+add-effect	Motion graphics and visual effects	Kustīgā grafika un vizuālie efekti
 	Name (Z–A)	Nosaukums (Z–A)
 	NEW	JAUNA
 	New apps	Jaunas lietotnes
@@ -168,24 +168,24 @@ month	Nov	nov.
 month	Oct	okt.
 	On Linux, custom folders use AppImage format.	Linux sistēmā pielāgotajās mapēs tiek izmantots AppImage formāts.
 	Only when I ask	Tikai pēc mana pieprasījuma
-	Open ArtCraft Launcher to update.	Lai atjauninātu, atveriet ArtCraft Launcher.
+	Open ADD Launcher to update.	Lai atjauninātu, atveriet ADD Launcher.
 	Open on GitHub	Atvērt GitHub
 	Open Source Tools for Creatives, Makers, and Builders	Atvērtā koda rīki radošiem cilvēkiem, meistariem un būvētājiem
-designcraft	Page layout and publishing	Lapu makets un izdošana
+add-design	Page layout and publishing	Lapu makets un izdošana
 	Pause download	Pauzēt lejupielādi
-lightcraft	Photo library and raw development	Fotoattēlu bibliotēka un RAW failu apstrāde
+add-light	Photo library and raw development	Fotoattēlu bibliotēka un RAW failu apstrāde
 	Pictures couldn't be loaded. Reopen this page to try again.	Neizdevās ielādēt attēlus. Lai mēģinātu vēlreiz, atveriet šo lapu no jauna.
 	Platforms	Platformas
 	Portable (.zip)	Pārnēsājama (.zip)
-deckcraft	Presentations and slide shows	Prezentācijas un slaidrādes
+add-deck	Presentations and slide shows	Prezentācijas un slaidrādes
 	Previous app	Iepriekšējā lietotne
 	Previous picture (←)	Iepriekšējais attēls (←)
 	Questions, ideas and news from the ArtCraft team	Jautājumi, idejas un jaunumi no ArtCraft komandas
-	Quit ArtCraft Launcher	Aizvērt ArtCraft Launcher
-pdfcraft	Reading, organizing and protecting PDFs	PDF failu lasīšana, kārtošana un aizsardzība
+	Quit ADD Launcher	Aizvērt ADD Launcher
+add-pdf	Reading, organizing and protecting PDFs	PDF failu lasīšana, kārtošana un aizsardzība
 	Recently updated	Nesen atjauninātās
 	Reconnecting…	Atjauno savienojumu…
-soundcraft	Recording, editing and mixing audio	Audio ierakstīšana, rediģēšana un miksēšana
+add-sound	Recording, editing and mixing audio	Audio ierakstīšana, rediģēšana un miksēšana
 	Reinstall	Instalēt atkārtoti
 	Release notes	Laidiena piezīmes
 	Released	Izlaista
@@ -202,10 +202,10 @@ column	Released	Izlaista
 	Search apps	Meklēt lietotnes
 month	Sep	sept.
 @id	settings.open	Iestatījumi
-@id	settings.quit	Aizvērt ArtCraft Launcher
+@id	settings.quit	Aizvērt ADD Launcher
 	Show apps as a table	Rādīt lietotnes tabulā
 	Show apps as cards	Rādīt lietotnes kā kartītes
-	Show ArtCraft Launcher	Rādīt ArtCraft Launcher
+	Show ADD Launcher	Rādīt ADD Launcher
 	Show in Explorer	Rādīt pārlūkā Explorer
 	Show in Files	Rādīt programmā Files
 	Show in Finder	Rādīt Finder
@@ -218,8 +218,8 @@ month	Sep	sept.
 @id	sort.released	Jaunākais laidiens
 @id	sort.status	Statuss
 @id	sort.suite	Komplekta secība
-gridcraft	Spreadsheets and data	Izklājlapas un dati
-	Start ArtCraft Launcher when I log in	Palaist ArtCraft Launcher pēc pieteikšanās
+add-grid	Spreadsheets and data	Izklājlapas un dati
+	Start ADD Launcher when I log in	Palaist ADD Launcher pēc pieteikšanās
 	Stop waiting; the update can be started again later	Pārtraukt gaidīšanu; atjaunināšanu var sākt vēlāk
 	Suite order	Komplekta secība
 	System default	Sistēmas noklusējums
@@ -232,7 +232,7 @@ gridcraft	Spreadsheets and data	Izklājlapas un dati
 	These notes weren't fetched (GitHub's request limit was reached). They're on the release page.	Šīs piezīmes netika ielādētas (sasniegts GitHub pieprasījumu ierobežojums). Tās ir atrodamas laidiena lapā.
 @msg	this release has no AppImage for a custom install folder	šim laidienam nav AppImage pielāgotai instalēšanas mapei
 @id	tray.close_to_tray	Pēc loga aizvēršanas turpināt darbu sistēmas teknē
-@id	tray.login_item	Palaist ArtCraft Launcher pēc pieteikšanās
+@id	tray.login_item	Palaist ADD Launcher pēc pieteikšanās
 @id	tray.show_on_current_desktop	Rādīt logu pašreizējā darbvirsmā
 	Unhide App	Rādīt lietotni
 	Uninstall	Atinstalēt
@@ -253,13 +253,13 @@ gridcraft	Spreadsheets and data	Izklājlapas un dati
 	Updates always use the format an app was installed with.	Atjauninājumi vienmēr izmanto formātu, kādā lietotne tika instalēta.
 	Updating…	Atjaunina…
 	Use default	Izmantot noklusējumu
-vectorcraft	Vector illustration	Vektorilustrācija
+add-vector	Vector illustration	Vektorilustrācija
 	Verifying checksum…	Pārbauda kontrolsummu…
 	Verifying…	Pārbauda…
 column	Version	Versija
 	Version {latest}	Versija {latest}
 	Version {version} installed	Instalēta versija {version}
-filmcraft	Video editing, color and sound	Video rediģēšana, krāsas un skaņa
+add-film	Video editing, color and sound	Video rediģēšana, krāsas un skaņa
 @id	view.grid	Režģis
 @id	view.table	Tabula
 	Visit getartcraft.com	Apmeklēt getartcraft.com
@@ -269,7 +269,7 @@ filmcraft	Video editing, color and sound	Video rediģēšana, krāsas un skaņa
 	What's new	Jaunumi
 	When on, opening the launcher from the menu bar brings its window to the desktop you're on. When off, macOS switches you to the desktop the window was on.	Ja ieslēgts, atverot palaidēju no izvēļņu joslas, tā logs tiek parādīts jūsu pašreizējā darbvirsmā. Ja izslēgts, macOS pārslēdz uz darbvirsmu, kurā logs atradās.
 	Windows will remove it like any installed program. Your documents and settings stay.	Windows to noņems tāpat kā jebkuru instalētu programmu. Jūsu dokumenti un iestatījumi paliks.
-wordcraft	Writing and document design	Rakstīšana un dokumentu noformēšana
+add-word	Writing and document design	Rakstīšana un dokumentu noformēšana
 	Your system's package manager will remove it, and may ask for your password. Your documents and settings stay.	Sistēmas pakotņu pārvaldnieks to noņems un var prasīt jūsu paroli. Jūsu dokumenti un iestatījumi paliks.
 	{a} and {b}	{a} un {b}
 	{count} updates are available	Pieejami atjauninājumi: {count}
@@ -296,7 +296,7 @@ wordcraft	Writing and document design	Rakstīšana un dokumentu noformēšana
 @plural	{n} day ago|{n} days ago	pirms {n} dienām|pirms {n} dienas|pirms {n} dienām
 @plural	{n} h ago|{n} h ago	pirms {n} st.|pirms {n} st.|pirms {n} st.
 @plural	{n} min ago|{n} min ago	pirms {n} min|pirms {n} min|pirms {n} min
-@msg	{path} already exists and wasn't installed by ArtCraft Launcher	{path} jau pastāv, un to nav instalējis ArtCraft Launcher
+@msg	{path} already exists and wasn't installed by ADD Launcher	{path} jau pastāv, un to nav instalējis ADD Launcher
 	{path} already exists. Installing {name} will overwrite it.	{path} jau pastāv. Instalējot {name}, tas tiks pārrakstīts.
 	{version} installed → {latest} released	Instalēta {version} → izlaista {latest}
 	⊞  Grid	⊞  Režģis

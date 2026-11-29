@@ -1,4 +1,4 @@
-# বাংলা (bn) interface catalog for ArtCraft Launcher.
+# বাংলা (bn) interface catalog for ADD Launcher.
 # Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
 #   context  usually empty. `@plural`, `@id` and `@msg` mean something to the apps; any other
 #            word is a label that tells apart two meanings of the same English.
@@ -34,10 +34,10 @@ column	App	অ্যাপ
 	Apps you hid	লুকানো অ্যাপ
 month	Apr	এপ্রিল
 	Arch package (.pkg.tar.zst)	আর্চ প্যাকেজ (.pkg.tar.zst)
-	ArtCraft Launcher	আর্টক্রাফট লঞ্চার
-	ArtCraft Launcher {version}	আর্টক্রাফট লঞ্চার {version}
-	ArtCraft Launcher {version} is available.	আর্টক্রাফট লঞ্চার {version} উপলব্ধ।
-@plural	ArtCraft Launcher · {n} update available|ArtCraft Launcher · {n} updates available	আর্টক্রাফট লঞ্চার · {n}টি আপডেট উপলব্ধ|আর্টক্রাফট লঞ্চার · {n}টি আপডেট উপলব্ধ
+	ADD Launcher	আর্টক্রাফট লঞ্চার
+	ADD Launcher {version}	আর্টক্রাফট লঞ্চার {version}
+	ADD Launcher {version} is available.	আর্টক্রাফট লঞ্চার {version} উপলব্ধ।
+@plural	ADD Launcher · {n} update available|ADD Launcher · {n} updates available	আর্টক্রাফট লঞ্চার · {n}টি আপডেট উপলব্ধ|আর্টক্রাফট লঞ্চার · {n}টি আপডেট উপলব্ধ
 	ArtCraft on GitHub	গিটহাবে আর্টক্রাফট
 	ArtCraft on {name}	{name}-এ আর্টক্রাফট
 month	Aug	আগস্ট
@@ -54,7 +54,7 @@ month	Aug	আগস্ট
 	Click to reverse the order	ক্রম উল্টাতে ক্লিক করুন
 	Click to sort by this column	এই কলাম অনুসারে সাজাতে ক্লিক করুন
 	Coming soon	শীঘ্রই আসছে
-cadcraft	Computer-aided design and drafting	কম্পিউটার-সহায়তাকৃত নকশা ও ড্রাফটিং
+add-cad	Computer-aided design and drafting	কম্পিউটার-সহায়তাকৃত নকশা ও ড্রাফটিং
 	Couldn't change the login item: {e}	লগইন আইটেম পরিবর্তন করা যায়নি: {e}
 	Couldn't check for updates: {f}	আপডেট চেক করা যায়নি: {f}
 @msg	couldn't move {path} to Trash ({reason}). Remove it in Finder instead.	{path} ট্র্যাশে সরানো যায়নি ({reason})। পরিবর্তে ফাইন্ডারে সরান।
@@ -95,7 +95,7 @@ month	Feb	ফেব্রু
 @id	help.website	ওয়েবসাইট
 	Hidden Apps	লুকানো অ্যাপ
 	Hide App	অ্যাপ লুকান
-photocraft	Image editing	ছবি সম্পাদনা
+add-photo	Image editing	ছবি সম্পাদনা
 	Include pre-releases (betas and release candidates)	প্রাক-রিলিজ অন্তর্ভুক্ত করুন (বিটা এবং রিলিজ ক্যান্ডিডেট)
 	Inspired by	অনুপ্রেরণায়
 	Install	ইনস্টল
@@ -117,7 +117,7 @@ filter	Installed	ইনস্টল করা
 	Installing on Windows	উইন্ডোজে ইনস্টল হচ্ছে
 	Installing, then restarting…	ইনস্টল হচ্ছে, তারপর রিস্টার্ট হবে…
 	Installing…	ইনস্টল হচ্ছে…
-figcraft	Interface design and prototyping	ইন্টারফেস ডিজাইন ও প্রোটোটাইপিং
+add-fig	Interface design and prototyping	ইন্টারফেস ডিজাইন ও প্রোটোটাইপিং
 month	Jan	জানু
 	Join the ArtCraft community on Discord	ডিসকর্ডে আর্টক্রাফট কমিউনিটিতে যোগ দিন
 	Join the Discord	ডিসকর্ডে যোগ দিন
@@ -137,12 +137,12 @@ column	Latest	সর্বশেষ
 	Like {name}	{name}-এর মতো
 	link	লিঙ্ক
 @id	linux.preferred_kind	পছন্দের প্যাকেজ
-	Loading ArtCraft Launcher…	আর্টক্রাফট লঞ্চার লোড হচ্ছে…
+	Loading ADD Launcher…	আর্টক্রাফট লঞ্চার লোড হচ্ছে…
 	Loading pictures…	ছবি লোড হচ্ছে…
 month	Mar	মার্চ
 	Match system	সিস্টেমের সাথে মিলিয়ে
 month	May	মে
-effectcraft	Motion graphics and visual effects	মোশন গ্রাফিক্স ও ভিজ্যুয়াল ইফেক্টস
+add-effect	Motion graphics and visual effects	মোশন গ্রাফিক্স ও ভিজ্যুয়াল ইফেক্টস
 	NEW	নতুন
 	New apps	নতুন অ্যাপ
 	New installs use this folder. Updates stay in their current location.	নতুন ইনস্টলেশন এই ফোল্ডার ব্যবহার করবে। আপডেট বর্তমান অবস্থানেই থাকবে।
@@ -159,22 +159,22 @@ effectcraft	Motion graphics and visual effects	মোশন গ্রাফি�
 month	Nov	নভে
 month	Oct	অক্টো
 	Only when I ask	শুধু যখন বলব
-	Open ArtCraft Launcher to update.	আপডেট করতে আর্টক্রাফট লঞ্চার খুলুন।
+	Open ADD Launcher to update.	আপডেট করতে আর্টক্রাফট লঞ্চার খুলুন।
 	Open on GitHub	গিটহাবে খুলুন
 	Open Source Tools for Creatives, Makers, and Builders	সৃজনশীল ও নির্মাতাদের জন্য ওপেন সোর্স টুলস
-designcraft	Page layout and publishing	পৃষ্ঠা লেআউট ও প্রকাশনা
+add-design	Page layout and publishing	পৃষ্ঠা লেআউট ও প্রকাশনা
 	Pause download	ডাউনলোড স্থগিত
-lightcraft	Photo library and raw development	ফটো লাইব্রেরি ও র ডেভেলপমেন্ট
+add-light	Photo library and raw development	ফটো লাইব্রেরি ও র ডেভেলপমেন্ট
 	Pictures couldn't be loaded. Reopen this page to try again.	ছবি লোড করা যায়নি। পুনরায় চেষ্টা করতে পৃষ্ঠাটি আবার খুলুন।
 	Platforms	প্ল্যাটফর্ম
 	Portable (.zip)	পোর্টেবল (.zip)
-deckcraft	Presentations and slide shows	উপস্থাপনা ও স্লাইড শো
+add-deck	Presentations and slide shows	উপস্থাপনা ও স্লাইড শো
 	Previous picture (←)	আগের ছবি (←)
 	Questions, ideas and news from the ArtCraft team	আর্টক্রাফট টিমের প্রশ্ন, ধারণা ও খবর
-	Quit ArtCraft Launcher	আর্টক্রাফট লঞ্চার বন্ধ করুন
-pdfcraft	Reading, organizing and protecting PDFs	পিডিএফ পড়া, সাজানো ও সুরক্ষিত করা
+	Quit ADD Launcher	আর্টক্রাফট লঞ্চার বন্ধ করুন
+add-pdf	Reading, organizing and protecting PDFs	পিডিএফ পড়া, সাজানো ও সুরক্ষিত করা
 	Reconnecting…	পুনরায় সংযোগ করা হচ্ছে…
-soundcraft	Recording, editing and mixing audio	অডিও রেকর্ডিং, সম্পাদনা ও মিক্সিং
+add-sound	Recording, editing and mixing audio	অডিও রেকর্ডিং, সম্পাদনা ও মিক্সিং
 	Reinstall	পুনরায় ইনস্টল
 	Release notes	রিলিজ নোট
 	Released	প্রকাশিত
@@ -194,7 +194,7 @@ month	Sep	সেপ্টে
 @id	settings.quit	প্রস্থান
 	Show apps as a table	অ্যাপসমূহ টেবিল হিসেবে দেখান
 	Show apps as cards	অ্যাপসমূহ কার্ড হিসেবে দেখান
-	Show ArtCraft Launcher	আর্টক্রাফট লঞ্চার দেখান
+	Show ADD Launcher	আর্টক্রাফট লঞ্চার দেখান
 	Show in Explorer	এক্সপ্লোরারে দেখান
 	Show in Files	ফাইলসে দেখান
 	Show in Finder	ফাইন্ডারে দেখান
@@ -206,8 +206,8 @@ month	Sep	সেপ্টে
 @id	sort.released	রিলিজ তারিখ
 @id	sort.status	অবস্থা
 @id	sort.suite	স্যুট
-gridcraft	Spreadsheets and data	স্প্রেডশিট ও ডেটা
-	Start ArtCraft Launcher when I log in	লগইনে আর্টক্রাফট লঞ্চার চালু করুন
+add-grid	Spreadsheets and data	স্প্রেডশিট ও ডেটা
+	Start ADD Launcher when I log in	লগইনে আর্টক্রাফট লঞ্চার চালু করুন
 	Stop waiting; the update can be started again later	অপেক্ষা থামান; আপডেট পরে আবার শুরু করা যাবে
 	Suite order	স্যুট ক্রম
 	System default	সিস্টেম ডিফল্ট
@@ -241,12 +241,12 @@ gridcraft	Spreadsheets and data	স্প্রেডশিট ও ডেটা
 	Updates always use the format an app was installed with.	অ্যাপ যে ফরম্যাটে ইনস্টল ছিল আপডেট সবসময় সেই ফরম্যাট ব্যবহার করে।
 	Updating…	আপডেট হচ্ছে…
 	Use default	ডিফল্ট ব্যবহার
-vectorcraft	Vector illustration	ভেক্টর চিত্রাঙ্কন
+add-vector	Vector illustration	ভেক্টর চিত্রাঙ্কন
 	Verifying checksum…	চেকসাম যাচাই হচ্ছে…
 	Verifying…	যাচাই হচ্ছে…
 	Version {latest}	সংস্করণ {latest}
 	Version {version} installed	সংস্করণ {version} ইনস্টল করা
-filmcraft	Video editing, color and sound	ভিডিও সম্পাদনা, রঙ ও শব্দ
+add-film	Video editing, color and sound	ভিডিও সম্পাদনা, রঙ ও শব্দ
 @id	view.grid	গ্রিড
 @id	view.table	টেবিল
 	Visit getartcraft.com	getartcraft.com দেখুন
@@ -256,7 +256,7 @@ filmcraft	Video editing, color and sound	ভিডিও সম্পাদন�
 	What's new	নতুন কী
 	When on, opening the launcher from the menu bar brings its window to the desktop you're on. When off, macOS switches you to the desktop the window was on.	চালু থাকলে, মেনু বার থেকে লঞ্চার খুললে তা বর্তমান ডেস্কটপে উইন্ডো আনবে। বন্ধ থাকলে macOS উইন্ডো যেখানে ছিল সেই ডেস্কটপে নিয়ে যাবে।
 	Windows will remove it like any installed program. Your documents and settings stay.	অন্যান্য প্রোগ্রামের মতো উইন্ডোজ এটি সরিয়ে ফেলবে। আপনার নথি ও সেটিংস অক্ষুণ্ন থাকবে।
-wordcraft	Writing and document design	লেখালেখি ও নথি নকশা
+add-word	Writing and document design	লেখালেখি ও নথি নকশা
 	Your system's package manager will remove it, and may ask for your password. Your documents and settings stay.	আপনার সিস্টেমের প্যাকেজ ম্যানেজার এটি সরিয়ে ফেলবে, এবং পাসওয়ার্ড চাইতে পারে। আপনার নথি ও সেটিংস অক্ষুণ্ন থাকবে।
 	{a} and {b}	{a} এবং {b}
 	{count} updates are available	{count}টি আপডেট উপলব্ধ
@@ -279,7 +279,7 @@ wordcraft	Writing and document design	লেখালেখি ও নথি ন
 @plural	{n} day ago|{n} days ago	{n} দিন আগে|{n} দিন আগে
 @plural	{n} h ago|{n} h ago	{n} ঘণ্টা আগে|{n} ঘণ্টা আগে
 @plural	{n} min ago|{n} min ago	{n} মিনিট আগে|{n} মিনিট আগে
-@msg	{path} already exists and wasn't installed by ArtCraft Launcher	{path} আগে থেকেই রয়েছে এবং আর্টক্রাফট লঞ্চার দ্বারা ইনস্টল হয়নি
+@msg	{path} already exists and wasn't installed by ADD Launcher	{path} আগে থেকেই রয়েছে এবং আর্টক্রাফট লঞ্চার দ্বারা ইনস্টল হয়নি
 	{path} already exists. Installing {name} will overwrite it.	{path} আগে থেকেই রয়েছে। {name} ইনস্টল করলে এটি প্রতিস্থাপিত হবে।
 	{version} installed → {latest} released	{version} ইনস্টল করা → {latest} প্রকাশিত
 	⊞  Grid	⊞  গ্রিড
