@@ -4047,3 +4047,1167 @@ calendar weekday	We	Mi
 	−LOC	−LOC
 	This document's script is asking	Scriptul acestui document întreabă
 	This request comes from the document, not ADD PDF. Only enter a password if you trust this document.	Această solicitare vine de la document, nu de la ADD PDF. Introduceți o parolă doar dacă aveți încredere în acest document.
+
+# ADD PDF 0.22: the strings added since the catalog was last completed, and the ADD PDF links
+# (Feedback, Help and feedback). Written from the plain meaning of the English, like the rest.
+	 ({n} left as they are)	 ({n} lăsate așa cum sunt)
+	 ({s} warnings: {first})	 ({s} avertismente: {first})
+	(page {p})	(pagina {p})
+	(searching… {s} of {p} pages)	(se caută… {s} din {p} pagini)
+	({n} at {dpi} dpi, the largest size they can be drawn at)	({n} la {dpi} dpi, cea mai mare dimensiune la care pot fi desenate)
+	({s} not exported: {first})	({s} neexportate: {first})
+	+ Dictionary	+ Dicționar
+	, Expires:	, Expiră:
+	1 line	1 linie
+	1 page scanned	1 pagină scanată
+	3D model	Model 3D
+	3D model canvas	Pânză pentru modelul 3D
+	3D models on this page	Modele 3D pe această pagină
+	; 1 image downsampled	; 1 imagine redusă ca rezoluție
+	; 1 signed file kept its images	; 1 fișier semnat și-a păstrat imaginile
+	; cancelled — {n} files were not run	; anulat — {n} fișiere nu au fost procesate
+	; converted to {level}, but not everything complies yet ({first}); see Apply PDF standards ▸ Save as PDF/A	; convertit în {level}, dar nu totul este încă conform ({first}); consultați Aplicare standarde PDF ▸ Salvare ca PDF/A
+	; not PDF/A yet: {list} (open them in Apply PDF standards ▸ Save as PDF/A)	; încă nu este PDF/A: {list} (deschideți-le în Aplicare standarde PDF ▸ Salvare ca PDF/A)
+	; not saved as {level}: {why}	; nu s-a salvat ca {level}: {why}
+	; saved as {level}	; salvat ca {level}
+	; the document is signed, so its images were left as they are	; documentul este semnat, așa că imaginile sale au fost lăsate așa cum sunt
+	; {n} files already had text	; {n} fișiere aveau deja text
+	; {n} images downsampled	; {n} imagini reduse ca rezoluție
+	; {n} saved as PDF/A	; {n} salvate ca PDF/A
+	; {n} signed files kept their images	; {n} fișiere semnate și-au păstrat imaginile
+	A 3×3 median filter against scan speckle	Un filtru median 3×3 împotriva punctelor de pe scanări
+	A CMap maps a character code to a CID above 65535	Un CMap asociază un cod de caracter cu un CID peste 65535
+	A colour space is nested too deeply for the spaces under it to be checked	Un spațiu de culoare este imbricat prea adânc pentru ca spațiile de sub el să fie verificate
+	A folder is asked for when a multiple-file run starts	Un dosar este cerut la începutul unei procesări a mai multor fișiere
+	A form field has text that can't be kept yet.	Un câmp de formular are text care încă nu poate fi păstrat.
+	A graphics state has a halftone phase (HTP)	O stare grafică are o fază de semiton (HTP)
+	A graphics state has a rendering intent that isn't a name	O stare grafică are o intenție de redare care nu este un nume
+	A graphics state has a transfer function (TR)	O stare grafică are o funcție de transfer (TR)
+	A graphics state has a transfer function (TR2) other than Default	O stare grafică are o funcție de transfer (TR2) diferită de Default
+	A graphics state has the rendering intent {}, which isn't a standard one	O stare grafică are intenția de redare {}, care nu este una standard
+	A graphics state uses the blend mode {}, which ISO 32000-1 doesn't define	O stare grafică folosește modul de amestecare {}, pe care ISO 32000-1 nu îl definește
+	A halftone has a HalftoneName	Un semiton are un HalftoneName
+	A halftone has a transfer function, which only a non-primary colorant's halftone may have	Un semiton are o funcție de transfer, pe care o poate avea doar semitonul unui colorant neprimar
+	A halftone has type {}: only types 1 and 5 are allowed	Un semiton are tipul {}: sunt permise doar tipurile 1 și 5
+	A halftone's HalftoneType is missing or isn't an integer	HalftoneType al unui semiton lipsește sau nu este un număr întreg
+	A local model is not a frontier cloud model: it can be wrong, and a long answer takes its time on CPU. Check anything critical, and mind a model's size against this machine before downloading it.	Un model local nu este un model de vârf din cloud: poate greși, iar un răspuns lung durează pe CPU. Verificați orice este important și țineți cont de dimensiunea unui model față de acest calculator înainte de a-l descărca.
+	A name is longer than 127 bytes	Un nume are mai mult de 127 de octeți
+	A password-protected file is only checked to reopen when saved; its bytes are not searched again for the removed text.	Un fișier protejat prin parolă este doar verificat că se redeschide la salvare; octeții săi nu sunt căutați din nou pentru textul eliminat.
+	A real number is outside ±3.403 × 10³⁸, or nonzero but within ±1.175 × 10⁻³⁸	Un număr real este în afara intervalului ±3,403 × 10³⁸ sau este nenul, dar în intervalul ±1,175 × 10⁻³⁸
+	A script edited here can be at most 256 KiB long; that change wasn't made.	Un script editat aici poate avea cel mult 256 KiB; modificarea nu a fost făcută.
+	A signature is still waiting for its approval.	O semnătură încă așteaptă aprobarea.
+	A string is longer than 32767 bytes	Un șir are mai mult de 32767 de octeți
+	ADD PDF's checks found no problems for {level}. This is not a validator result.	Verificările ADD PDF nu au găsit probleme pentru {level}. Acesta nu este rezultatul unui validator.
+	ADD PDF's checks now find no problems for {level}. This is not a validator result. Save to keep the changes.	Verificările ADD PDF nu mai găsesc probleme pentru {level}. Acesta nu este rezultatul unui validator. Salvați pentru a păstra modificările.
+	AI chat isn't available in the web build; use the desktop app or CLI.	Chatul AI nu este disponibil în versiunea web; folosiți aplicația desktop sau CLI.
+	API key:	Cheie API:
+	AVG CONFIDENCE	ÎNCREDERE MEDIE
+	Accent-sensitive	Sensibil la diacritice
+	Accept	Acceptare
+	Accept entire page	Acceptare pagină întreagă
+	Accept or reject the OCR review of the other document before running OCR here	Acceptați sau respingeți revizuirea OCR a celuilalt document înainte de a rula OCR aici
+	Accessibility results	Rezultate accesibilitate
+	Acres	Acri
+	Action	Acțiune
+	Action name	Nume acțiune
+	Activate Read Out Loud	Activare citire cu voce tare
+	Add 3D model	Adăugare model 3D
+	Add Tools to Hotbar	Adăugare instrumente în bara rapidă
+	Add a second engine's reading when the first is unsure	Adăugarea citirii unui al doilea motor când primul este nesigur
+	Add boundary point	Adăugare punct de contur
+	Add circle	Adăugare cerc
+	Add control point	Adăugare punct de control
+	Add smaller unit	Adăugare unitate mai mică
+	Add tools to hotbar	Adăugare instrumente în bara rapidă
+	Added text frame	Cadru de text adăugat
+	Added {n} to your trusted certificates.	S-au adăugat {n} la certificatele de încredere.
+	Additional Metadata	Metadate suplimentare
+	Adds invisible text over each word and reduces scan images above the Downsample to resolution to it, for a smaller file	Adaugă text invizibil peste fiecare cuvânt și reduce la rezoluția de reducere imaginile scanate care o depășesc, pentru un fișier mai mic
+	Adobe Acrobat Standard	Adobe Acrobat Standard
+	Advanced unit formats	Formate avansate pentru unități
+	After Sign, enter the OTT code from the mSzafir app in CloudSigner's window and approve the signature in the app. With CloudSigner's persistent OTT code on, the code is asked for only once every few minutes.	După Semnare, introduceți codul OTT din aplicația mSzafir în fereastra CloudSigner și aprobați semnătura în aplicație. Cu codul OTT persistent din CloudSigner activat, codul este cerut doar o dată la câteva minute.
+	Align bottom	Aliniere jos
+	Align center	Aliniere la centru
+	Align middle	Aliniere la mijloc
+	Align top	Aliniere sus
+	Already trusted	Deja de încredere
+	Always read with both engines and merge the words	Citire întotdeauna cu ambele motoare și combinarea cuvintelor
+	An integer is outside the 32-bit range	Un număr întreg este în afara intervalului pe 32 de biți
+	Angular unit	Unitate unghiulară
+	Another link request is awaiting your permission. Respond to it, then try opening the document again.	O altă cerere de link așteaptă permisiunea dumneavoastră. Răspundeți-i, apoi încercați din nou să deschideți documentul.
+	Answer	Răspuns
+	Applied immediately and saved for next time. Keep the font file in its current location.	Aplicat imediat și salvat pentru data viitoare. Păstrați fișierul fontului în locația actuală.
+	Applies the next time ADD PDF starts. Choose OpenGL if the window flickers on a display with G-SYNC, FreeSync or another variable refresh rate.	Se aplică la următoarea pornire a ADD PDF. Alegeți OpenGL dacă fereastra pâlpâie pe un ecran cu G-SYNC, FreeSync sau altă rată de reîmprospătare variabilă.
+	Applying also sanitizes the document: bookmarks, named destinations, attachments, document information, metadata and XFA form data are deleted, and hidden layers are locked hidden for good.	Aplicarea curăță și documentul: marcajele, destinațiile denumite, atașamentele, informațiile documentului, metadatele și datele formularului XFA sunt șterse, iar straturile ascunse rămân blocate ca ascunse definitiv.
+	Approve the signature on the device (for mSzafir: in CloudSigner's window and the mSzafir app)…	Aprobați semnătura pe dispozitiv (pentru mSzafir: în fereastra CloudSigner și în aplicația mSzafir)…
+	Area unit	Unitate de suprafață
+	Area units	Unități de suprafață
+	Area…	Suprafață…
+	As declared in the PDF	Așa cum este declarat în PDF
+	Ask	Întrebare
+	Ask AI about this document	Întrebați AI despre acest document
+	Ask AI to change the formatting	Cereți AI să modifice formatarea
+	Ask Agent	Întrebați agentul
+	Ask anything	Întrebați orice
+	Ask in any language	Întrebați în orice limbă
+	Ask to make ADD PDF the default PDF app	Solicitare de a face din ADD PDF aplicația PDF implicită
+	Ask to scan more pages	Solicitare de a scana mai multe pagini
+	Assistant	Asistent
+	At most (MB)	Cel mult (MB)
+	At the current {ppi} ppi this line should measure {length} {unit}.	La {ppi} ppi actual, această linie ar trebui să măsoare {length} {unit}.
+	Atelier	Atelier
+	Author title	Titlul autorului
+	Auto Detect	Detectare automată
+	Auto-detect	Detectare automată
+	Auto-rotate	Rotire automată
+	Automatic	Automat
+	Automatic text direction	Direcție automată a textului
+	Available version: {v}	Versiune disponibilă: {v}
+	Azimuth	Azimut
+	Back to measurement	Înapoi la măsurare
+	Background color & tint settings	Setări pentru culoarea și nuanța fundalului
+	Background image	Imagine de fundal
+	Background opacity:	Opacitatea fundalului:
+	Background removal	Eliminare fundal
+	Balanced	Echilibrat
+	Balanced and Compact reduce image quality to make a smaller file. Text and forms stay editable.	Echilibrat și Compact reduc calitatea imaginilor pentru un fișier mai mic. Textul și formularele rămân editabile.
+	Best for: a step up in quality, still light	Potrivit pentru: un pas în sus la calitate, totuși ușor
+	Best for: balanced everyday and technical work	Potrivit pentru: lucru zilnic și tehnic echilibrat
+	Best for: everyday help on the lightest machines	Potrivit pentru: ajutor zilnic pe cele mai slabe calculatoare
+	Best for: near-flagship answers at MoE speed	Potrivit pentru: răspunsuri aproape de vârf la viteza MoE
+	Best for: the deepest reasoning this family has	Potrivit pentru: cel mai profund raționament din această familie
+	Binarize	Binarizare
+	Black & White	Alb-negru
+	Black & White Document	Document alb-negru
+	Black and white (binarize)	Alb-negru (binarizare)
+	Bookmark	Marcaj
+	Border	Bordură
+	Both engines, combined as the Strategy says	Ambele motoare, combinate după Strategie
+	Bottom margin	Margine de jos
+	Bottom-left	Stânga jos
+	Boundary coordinates run from 0 to 1 across the viewport.	Coordonatele conturului merg de la 0 la 1 pe suprafața de vizualizare.
+	Boundary point	Punct de contur
+	Built-in	Încorporat
+	By name at time, date	După nume la oră, dată
+	CAdES signature (.p7m, .p7s)	Semnătură CAdES (.p7m, .p7s)
+	CAdES signature envelope	Plic de semnătură CAdES
+	CONFIDENCE	ÎNCREDERE
+	Calculation	Calcul
+	Calculation order links	Legături ale ordinii de calcul
+	Calibrate screen	Calibrare ecran
+	Calibrate…	Calibrare…
+	Camera image	Imagine de la cameră
+	Cancel caption placement	Anulare plasare legendă
+	Cancel re-read	Anulare recitire
+	Cancelled — {n} words were read on {m} of {t} pages; the rest were not read	Anulat — s-au citit {n} cuvinte pe {m} din {t} pagini; restul nu au fost citite
+	Card size	Dimensiune card
+	Category	Categorie
+	Centimetres	Centimetri
+	Certificate chain	Lanț de certificate
+	Certificate details	Detalii certificat
+	Certificates in {file}	Certificate din {file}
+	Change additional metadata	Modificare metadate suplimentare
+	Change drawing scale	Modificare scară de desen
+	Change role map	Modificare hartă de roluri
+	Check for updates when ADD PDF starts	Verificare actualizări la pornirea ADD PDF
+	Checked when applied: 1 region found clear of the removed text. Text that exists only as pixels of an image is not searched.	Verificat la aplicare: s-a constatat că 1 regiune nu mai conține textul eliminat. Textul care există doar ca pixeli ai unei imagini nu este căutat.
+	Checked when applied: {n} regions found clear of the removed text. Text that exists only as pixels of an image is not searched.	Verificat la aplicare: s-a constatat că {n} regiuni nu mai conțin textul eliminat. Textul care există doar ca pixeli ai unei imagini nu este căutat.
+	Checking Hungarian OCR installation…	Se verifică instalarea OCR pentru maghiară…
+	Checking Options ({on} of {all} in all categories)	Opțiuni de verificare ({on} din {all} în toate categoriile)
+	Checking form detection…	Se verifică detectarea formularelor…
+	Chinese (Simplified) and English	Chineză (simplificată) și engleză
+	Choices	Opțiuni
+	Choose ADD PDF for .pdf files in Windows Settings.	Alegeți ADD PDF pentru fișierele .pdf în Setările Windows.
+	Choose a control point inside the viewport.	Alegeți un punct de control în interiorul suprafeței de vizualizare.
+	Choose a photo	Alegeți o fotografie
+	Choose a point, then the two endpoints of a reference line.	Alegeți un punct, apoi cele două capete ale unei linii de referință.
+	Choose a tool to start measuring.	Alegeți un instrument pentru a începe măsurarea.
+	Choose a visible point on the model.	Alegeți un punct vizibil pe model.
+	Choose advanced unit formats first.	Alegeți mai întâi formatele avansate pentru unități.
+	Choose an endpoint, the angle vertex, then the other endpoint.	Alegeți un capăt, vârful unghiului, apoi celălalt capăt.
+	Choose background image…	Alegere imagine de fundal…
+	Choose font…	Alegere font…
+	Choose paper by PDF page size	Alegere hârtie după dimensiunea paginii PDF
+	Choose raw file…	Alegere fișier brut…
+	Choose reference…	Alegere referință…
+	Choose the module's library file.	Alegeți fișierul bibliotecă al modulului.
+	Choose the two endpoints.	Alegeți cele două capete.
+	Choose three points on the circle.	Alegeți trei puncte pe cerc.
+	Cleaning up scans	Se curăță scanările
+	Cleans up the scanned pictures in place: recognized text, comments and links on the pages stay as they are.	Curăță pe loc imaginile scanate: textul recunoscut, comentariile și linkurile de pe pagini rămân așa cum sunt.
+	Clear guides	Ștergere ghidaje
+	Clear points	Ștergere puncte
+	Click Continue to enter token PIN and sign.	Faceți clic pe Continuare pentru a introduce PIN-ul tokenului și a semna.
+	Click a word to inspect it; drag a rectangle to re-read part of the page	Faceți clic pe un cuvânt pentru a-l inspecta; trageți un dreptunghi pentru a reciti o parte a paginii
+	Click each vertex. Enter finishes the perimeter.	Faceți clic pe fiecare vârf. Enter încheie perimetrul.
+	Click the boundary. Enter or the first point closes the area.	Faceți clic pe contur. Enter sau primul punct închide suprafața.
+	Click the control point on the map.	Faceți clic pe punctul de control de pe hartă.
+	Click the ends of a known reference length.	Faceți clic pe capetele unei lungimi de referință cunoscute.
+	Click the preview to place the caption on its measurement plane.	Faceți clic pe previzualizare pentru a plasa legenda pe planul măsurătorii.
+	Click two points to measure a distance.	Faceți clic pe două puncte pentru a măsura o distanță.
+	Close Other Tabs	Închidere celelalte file
+	Close Tabs to the Right	Închidere filele din dreapta
+	Close menu	Închidere meniu
+	Close other tabs	Închidere celelalte file
+	Close tabs to the right	Închidere filele din dreapta
+	CloudSigner (mSzafir) is found by itself when it is installed: start it and log in before signing.	CloudSigner (mSzafir) este găsit automat când este instalat: porniți-l și autentificați-vă înainte de a semna.
+	Code set	Set de coduri
+	Color Document	Document color
+	Color Photo	Fotografie color
+	Columns and rows must each be 1 to 99.	Coloanele și rândurile trebuie să fie fiecare între 1 și 99.
+	Comb characters:	Caractere în casete:
+	Combine engines	Combinare motoare
+	Coming soon	În curând
+	Comment under the pointer	Comentariul de sub cursor
+	Comments of this kind have no tool to set defaults for	Comentariile de acest tip nu au un instrument pentru care să se seteze valori implicite
+	Comments to send	Comentarii de trimis
+	Compact	Compact
+	Comparison	Comparație
+	Compress and export	Comprimare și exportare
+	Compressing combined PDF…	Se comprimă PDF-ul combinat…
+	Confidence weighted	Ponderat după încredere
+	Control point	Punct de control
+	Control points	Puncte de control
+	Conversion factor	Factor de conversie
+	Converting {name}…	Se convertește {name}…
+	Converts PDF user coordinates to easting, northing and elevation.	Convertește coordonatele de utilizator PDF în est, nord și altitudine.
+	Converts the result to PDF/A-2b for archiving and says what still keeps it from complying	Convertește rezultatul în PDF/A-2b pentru arhivare și spune ce îl mai împiedică să fie conform
+	Copied!	Copiat!
+	Copy example	Copiere exemplu
+	Copy path	Copiere cale
+	Copyright info URL	URL informații drepturi de autor
+	Copyright notice	Notă privind drepturile de autor
+	Copyright status	Stare drepturi de autor
+	Copyrighted	Protejat prin drepturi de autor
+	Corners	Colțuri
+	Correct recognized text…	Corectare text recunoscut…
+	Corrected text	Text corectat
+	Corrected text (Enter commits)	Text corectat (Enter confirmă)
+	Could not copy the selection because text could not be read on every page	Selecția nu a putut fi copiată, deoarece textul nu a putut fi citit pe fiecare pagină
+	Could not mark the selection because text could not be read on every page	Selecția nu a putut fi marcată, deoarece textul nu a putut fi citit pe fiecare pagină
+	Couldn't download the text recognition models: {e}	Modelele de recunoaștere a textului nu au putut fi descărcate: {e}
+	Couldn't enhance the scanned pages	Paginile scanate nu au putut fi îmbunătățite
+	Couldn't extract the original PDF: {e}	PDF-ul original nu a putut fi extras: {e}
+	Couldn't import the certificates: {e}	Certificatele nu au putut fi importate: {e}
+	Couldn't insert from clipboard: {e}	Nu s-a putut insera din clipboard: {e}
+	Couldn't open Windows default app settings: {error}	Setările aplicațiilor implicite din Windows nu au putut fi deschise: {error}
+	Couldn't open the email draft: {e}	Ciorna de e-mail nu a putut fi deschisă: {e}
+	Couldn't prepare the email draft: {e}	Ciorna de e-mail nu a putut fi pregătită: {e}
+	Couldn't send the form: {error}	Formularul nu a putut fi trimis: {error}
+	Couldn't start scanning	Scanarea nu a putut porni
+	Craft AI runs a local Gemma model on this machine. Nothing you write here leaves it: no account, no cloud service, no telemetry — the panel talks to a model runtime on 127.0.0.1.	Craft AI rulează un model Gemma local pe acest calculator. Nimic din ce scrieți aici nu îl părăsește: fără cont, fără serviciu cloud, fără telemetrie — panoul comunică cu un mediu de rulare a modelului pe 127.0.0.1.
+	Craft AI runs in the native app — it needs a local model runtime.	Craft AI rulează în aplicația nativă — are nevoie de un mediu local de rulare a modelului.
+	Craft AI talks to a model runtime on this machine — Ollama, LM Studio or llama.cpp's server — and never to a cloud service. Start one, then Refresh.	Craft AI comunică cu un mediu de rulare a modelului pe acest calculator — Ollama, LM Studio sau serverul llama.cpp — și niciodată cu un serviciu cloud. Porniți unul, apoi Reîmprospătare.
+	Create PDF from Images	Creare PDF din imagini
+	Create PDF from Scanner	Creare PDF de la scaner
+	Create PDF from scanner…	Creare PDF de la scaner…
+	Creep:	Decalaj (creep):
+	Current document	Documentul curent
+	Cursor Coordinates	Coordonatele cursorului
+	Cursor coordinates	Coordonatele cursorului
+	Custom Color	Culoare personalizată
+	Custom calculation script:	Script de calcul personalizat:
+	Custom properties	Proprietăți personalizate
+	Custom role	Rol personalizat
+	Custom scale	Scară personalizată
+	Custom stamp	Ștampilă personalizată
+	Custom stamps	Ștampile personalizate
+	Custom text	Text personalizat
+	Custom theme	Temă personalizată
+	Custom zoom (%)	Zoom personalizat (%)
+	DPI	DPI
+	Dark Grey	Gri închis
+	Dark PDF pages	Pagini PDF întunecate
+	Dark page	Pagină întunecată
+	Dark page colours	Culori pentru pagina întunecată
+	Datum accuracy	Precizia datumului
+	Deactivate Read Out Loud	Dezactivare citire cu voce tare
+	Decimal	Zecimal
+	Decimal separator	Separator zecimal
+	Decorative border	Bordură decorativă
+	Default (p11-kit, then OpenSC)	Implicit (p11-kit, apoi OpenSC)
+	Default paper size	Dimensiune implicită a hârtiei
+	Default view	Vizualizare implicită
+	Degrees	Grade
+	Delete XMP metadata	Ștergere metadate XMP
+	Delete bookmarks	Ștergere marcaje
+	Delete file	Ștergere fișier
+	Delete graphic	Ștergere grafică
+	Delete guide	Ștergere ghidaj
+	Delete measurement	Ștergere măsurătoare
+	Denoise	Reducere zgomot
+	Denominator	Numitor
+	Description writer	Autorul descrierii
+	Deskew	Îndreptare
+	Despeckle	Eliminare puncte
+	Detached signature file	Fișier de semnătură separat
+	Details:	Detalii:
+	Detecting paper…	Se detectează hârtia…
+	Diameter	Diametru
+	Differences	Diferențe
+	Digital IDs	ID-uri digitale
+	Disk {size}	Disc {size}
+	Distance unit	Unitate de distanță
+	Distance units	Unități de distanță
+	Distribute horizontally	Distribuire pe orizontală
+	Distribute vertically	Distribuire pe verticală
+	Do not ask again	Nu mai întreba
+	Dock navigation rail on Left	Fixare bara de navigare în stânga
+	Dock navigation rail on Right	Fixare bara de navigare în dreapta
+	Document feeder	Alimentator de documente
+	Document feeder (both sides)	Alimentator de documente (ambele fețe)
+	Document scrollbar width	Lățimea barei de derulare a documentului
+	Document view	Vizualizare document
+	Does not match what was signed	Nu se potrivește cu ce a fost semnat
+	Double-click also finishes a perimeter or area.	Dublu clic încheie, de asemenea, un perimetru sau o suprafață.
+	Download 121 MB to find text fields, checkboxes and signature areas automatically.	Descărcați 121 MB pentru a găsi automat câmpurile de text, casetele de selectare și zonele de semnătură.
+	Download and detect	Descărcare și detectare
+	Download package…	Descărcare pachet…
+	Download size: {size}	Dimensiune descărcare: {size}
+	Download with Ollama	Descărcare cu Ollama
+	Downloaded measurements.	Măsurători descărcate.
+	Downloading form detection…	Se descarcă detectarea formularelor…
+	Downloading the text recognition models…	Se descarcă modelele de recunoaștere a textului…
+	Downloading… {pct}% — {note}	Se descarcă… {pct}% — {note}
+	Downloads open in your browser. Installation is manual; nothing is installed automatically.	Descărcările se deschid în browser. Instalarea este manuală; nimic nu se instalează automat.
+	Downsample images	Reducere rezoluție imagini
+	Drag a guide out of a ruler onto a page; hold Shift as you drop it to put it on every page. Drag it back onto a ruler to remove it, or right-click it for its colour, thickness and label. Guides and the grid are never saved in the PDF.	Trageți un ghidaj dintr-o riglă pe o pagină; țineți apăsat Shift când îl plasați pentru a-l pune pe fiecare pagină. Trageți-l înapoi pe o riglă pentru a-l elimina sau faceți clic dreapta pe el pentru culoare, grosime și etichetă. Ghidajele și grila nu se salvează niciodată în PDF.
+	Drag a guide to move it. Drag it back onto a ruler, or off the page, to remove it.	Trageți un ghidaj pentru a-l muta. Trageți-l înapoi pe o riglă sau în afara paginii pentru a-l elimina.
+	Drag a rectangle around the area to print	Trageți un dreptunghi în jurul zonei de tipărit
+	Drag from a ruler onto a page to place a guide: from the top ruler for a horizontal one, from the left ruler for a vertical one. Hold Shift as you drop it to put it on every page.	Trageți dintr-o riglă pe o pagină pentru a plasa un ghidaj: din rigla de sus pentru unul orizontal, din rigla din stânga pentru unul vertical. Țineți apăsat Shift când îl plasați pentru a-l pune pe fiecare pagină.
+	Drag hotbar	Tragere bară rapidă
+	Drag to move	Trageți pentru a muta
+	Drag to move; double-click to put it back	Trageți pentru a muta; dublu clic pentru a-l pune la loc
+	Drag to orbit. Right or middle drag pans. Scroll zooms. Click the model to measure.	Trageți pentru a roti. Tragerea cu butonul drept sau din mijloc deplasează. Derularea face zoom. Faceți clic pe model pentru a măsura.
+	Drop to add the files	Plasați aici pentru a adăuga fișierele
+	Drop to open the files	Plasați aici pentru a deschide fișierele
+	ENGINE · STRATEGY	MOTOR · STRATEGIE
+	EPSG code	Cod EPSG
+	Each page prints on the standard sheet it matches (A4, US Letter, …); pages of another size print on the paper above. Only with Size.	Fiecare pagină se tipărește pe coala standard căreia îi corespunde (A4, US Letter, …); paginile de altă dimensiune se tipăresc pe hârtia de mai sus. Doar cu Dimensiune.
+	Each set is a text file in	Fiecare set este un fișier text în
+	Each set is a text file in the guide-set folder (Preferences ▸ Units and guides ▸ Open folder). Edit it in any text editor, send it to others, or drop theirs into the folder, then click Reload. Distances are measured from the edge you name, so a set fits other page sizes.	Fiecare set este un fișier text în dosarul seturilor de ghidaje (Preferințe ▸ Unități și ghidaje ▸ Deschidere dosar). Editați-l în orice editor de text, trimiteți-l altora sau puneți-le pe ale lor în dosar, apoi faceți clic pe Reîncărcare. Distanțele se măsoară de la marginea pe care o numiți, astfel încât un set se potrivește și altor dimensiuni de pagină.
+	Easting	Est
+	Edge shadow removal	Eliminare umbre de la margini
+	Edge snapping	Aliniere la margini
+	Edit attachment description	Editare descriere atașament
+	Edit description	Editare descriere
+	Edit in document	Editare în document
+	Edit measurement	Editare măsurătoare
+	Edit measurement viewport	Editare suprafață de vizualizare pentru măsurare
+	Edit toolbar	Editare bară de instrumente
+	Editable text	Text editabil
+	Editorial	Editorial
+	Email draft saved to {path}	Ciorna de e-mail a fost salvată în {path}
+	Enable snapping	Activare aliniere automată
+	Engine	Motor
+	Enhance	Îmbunătățire
+	Enhance Scanned File	Îmbunătățire fișier scanat
+	Enhance scanned file…	Îmbunătățire fișier scanat…
+	Enhancing scans… image {d} of {t}	Se îmbunătățesc scanările… imaginea {d} din {t}
+	Enhancing the scanned pages was cancelled	Îmbunătățirea paginilor scanate a fost anulată
+	Enter known map coordinates for at least three page positions.	Introduceți coordonatele cunoscute de pe hartă pentru cel puțin trei poziții de pe pagină.
+	Enter page numbers or ranges, such as 1, 3-5. Leave blank for all pages.	Introduceți numere de pagină sau intervale, de exemplu 1, 3-5. Lăsați necompletat pentru toate paginile.
+	Enter the device's PIN.	Introduceți PIN-ul dispozitivului.
+	Enter token PIN	Introducere PIN token
+	Enter valid page numbers	Introduceți numere de pagină valide
+	Entire PDF document to send: {bytes} bytes	Întregul document PDF de trimis: {bytes} octeți
+	Esc leaves full screen	Esc iese din ecranul complet
+	Estimated size: about {size}	Dimensiune estimată: aproximativ {size}
+	Estimating size…	Se estimează dimensiunea…
+	Evens out the paper so a grey or yellowed background turns white, and darkens faint strokes. 0 is off.	Uniformizează hârtia, astfel încât un fundal gri sau îngălbenit să devină alb, și întunecă trăsăturile slabe. 0 înseamnă dezactivat.
+	Every line set in the style chosen for a level becomes a bookmark of that level, under a new first bookmark.	Fiecare rând scris în stilul ales pentru un nivel devine un marcaj de acel nivel, sub un nou prim marcaj.
+	Example set file	Exemplu de fișier set
+	Executive	Executive
+	Explorer selection exceeds the {size} MiB memory limit.	Selecția din Explorer depășește limita de memorie de {size} MiB.
+	Explorer selection is limited to {count} files.	Selecția din Explorer este limitată la {count} fișiere.
+	Export XMP metadata	Exportare metadate XMP
+	Export to PostScript…	Exportare în PostScript…
+	Export value	Valoare de export
+	Exporting	Se exportă
+	Extend the docked toolbar along the entire side. Choose a side above to enable.	Extinde bara de instrumente fixată de-a lungul întregii laturi. Alegeți o latură mai sus pentru a activa.
+	Extend to page margin	Extindere până la marginea paginii
+	Extension length (points)	Lungimea extensiei (puncte)
+	Extract the original PDF…	Extragere PDF original…
+	Eye strain background: {mode} (click to cycle, right-click for tint settings)	Fundal pentru ochi obosiți: {mode} (clic pentru a schimba, clic dreapta pentru setările nuanței)
+	F8: next word to review; Shift+F8 goes back	F8: următorul cuvânt de revizuit; Shift+F8 revine
+	Feedback	Feedback
+	Feet	Picioare
+	Feet and inches	Picioare și țoli
+	Feet and inches uses ft as the scale unit.	Picioare și țoli folosește ft ca unitate de scară.
+	Figure	Figură
+	Files you open in ADD PDF appear here	Fișierele pe care le deschideți în ADD PDF apar aici
+	Fill & Sign: circle	Completare și semnare: cerc
+	Filters	Filtre
+	Find	Căutare
+	Find form fields	Găsire câmpuri de formular
+	Find text in the toolbar	Căutare text în bara de instrumente
+	Finding fields… page {d} of {t}	Se caută câmpuri… pagina {d} din {t}
+	Finish composing text before applying this action.	Terminați de compus textul înainte de a aplica această acțiune.
+	Finish measurement	Încheiere măsurare
+	Finished measurements appear here and are saved in the PDF.	Măsurătorile încheiate apar aici și sunt salvate în PDF.
+	Fit model	Încadrare model
+	Fit text on one line	Încadrare text pe un singur rând
+	Fits this machine	Potrivit pentru acest calculator
+	Flatbed	Scaner plat
+	Flatpak manages this installation. Check for updates in your system software manager or with flatpak update.	Flatpak gestionează această instalare. Verificați actualizările în managerul de software al sistemului sau cu flatpak update.
+	Flatten curved page	Aplatizare pagină curbată
+	Flip text up	Răsturnare text în sus
+	Float	Flotant
+	Float (drag anywhere)	Flotant (trageți oriunde)
+	For scripts and AI agents	Pentru scripturi și agenți AI
+	For the rulers, the grid, page sizes and margins. Clicking the corner between the rulers steps to the next unit.	Pentru rigle, grilă, dimensiunile paginilor și margini. Un clic în colțul dintre rigle trece la următoarea unitate.
+	Force OCR (override skip options)	Forțare OCR (ignoră opțiunile de omitere)
+	Form field advice	Recomandări pentru câmpurile de formular
+	Form field detection is already running	Detectarea câmpurilor de formular rulează deja
+	Form mode	Mod formular
+	Form sent to {url} (HTTP {status}).	Formular trimis la {url} (HTTP {status}).
+	Form submission is not available in the browser.	Trimiterea formularelor nu este disponibilă în browser.
+	Form values to send: {count}	Valori de formular de trimis: {count}
+	Format Studio	Studio de formatare
+	Format Studio…	Studio de formatare…
+	Fraction	Fracție
+	Frame	Cadru
+	Freehand-Highlight	Evidențiere cu mâna liberă
+	From page	De la pagina
+	Full screen fills the screen with one page at a time	Ecranul complet umple ecranul cu câte o pagină
+	Full screen mode ({key}); Esc leaves it	Mod ecran complet ({key}); Esc iese din el
+	Full-side strip	Bandă pe toată latura
+	General & Interface	General și interfață
+	Generate styled PDF	Generare PDF stilizat
+	Geographic	Geografic
+	Geospatial map	Hartă geospațială
+	Grads	Grade centezimale
+	Graphic:	Grafică:
+	Graphics	Grafică
+	Grayscale Document	Document în tonuri de gri
+	Grey	Gri
+	Grid lines	Linii de grilă
+	Grid offset from left edge	Decalajul grilei față de marginea din stânga
+	Grid offset from top edge	Decalajul grilei față de marginea de sus
+	Guide properties	Proprietăți ghidaj
+	Guide set “{name}” hidden	Setul de ghidaje „{name}” a fost ascuns
+	Guide set “{name}” shown	Setul de ghidaje „{name}” este afișat
+	Guide sets	Seturi de ghidaje
+	Guide sets can't be saved in the web version	Seturile de ghidaje nu pot fi salvate în versiunea web
+	Guides with a colour or thickness of their own (right-click a guide, or set it in a guide-set file) keep it.	Ghidajele cu o culoare sau o grosime proprie (clic dreapta pe un ghidaj sau setată într-un fișier set de ghidaje) o păstrează.
+	HIGH (>= 90%)	RIDICATĂ (>= 90%)
+	Header and footer text	Text antet și subsol
+	Hebrew	Ebraică
+	Hebrew (ISO 8859-8)	Ebraică (ISO 8859-8)
+	Hebrew (Windows-1255)	Ebraică (Windows-1255)
+	Hectares	Hectare
+	Height between lines	Înălțimea dintre rânduri
+	Held for a capture	Reținut pentru o captură
+	Help and feedback	Ajutor și feedback
+	Heritage	Patrimoniu
+	Hide community card	Ascundere card comunitate
+	Hide controls	Ascundere comenzi
+	Hide guide sets	Ascundere seturi de ghidaje
+	Higher image quality trades off against smaller file size. A copy is saved only if it is smaller.	O calitate mai bună a imaginii vine în schimbul unui fișier mai mare. O copie este salvată doar dacă este mai mică.
+	Higher quality, usually larger files. JPEG photos above 450 ppi are reduced to 300 ppi, quality 85. Lossless graphics and masked images keep their pixels.	Calitate mai bună, de obicei fișiere mai mari. Fotografiile JPEG peste 450 ppi sunt reduse la 300 ppi, calitate 85. Graficele fără pierderi și imaginile cu mască își păstrează pixelii.
+	Highlight Style	Stil de evidențiere
+	Horizontal coordinates	Coordonate orizontale
+	Horizontal offset from centre	Decalaj orizontal față de centru
+	Hotbar settings	Setări bară rapidă
+	Hotbar settings / add tools	Setări bară rapidă / adăugare instrumente
+	Hotbar tools	Instrumente din bara rapidă
+	How Edit text reads old fonts that don't say which letters they draw. Auto-detect recognises Hebrew fonts laid out for ISO 8859-8 or Windows-1255.	Cum citește Editare text fonturile vechi care nu spun ce litere desenează. Detectarea automată recunoaște fonturile ebraice organizate pentru ISO 8859-8 sau Windows-1255.
+	Hungarian OCR requires the desktop app with Tesseract 5 and the hun language model. Restart ADD PDF after installation.	OCR pentru maghiară necesită aplicația desktop cu Tesseract 5 și modelul de limbă hun. Reporniți ADD PDF după instalare.
+	I understand that the redacted content is removed for good	Înțeleg că conținutul redactat este eliminat definitiv
+	ICP-Brasil Seal	Sigiliu ICP-Brasil
+	Images on dark pages	Imagini pe paginile întunecate
+	Import Certificates	Importare certificate
+	Import bookmarks	Importare marcaje
+	Import certificates…	Importare certificate…
+	Import…	Importare…
+	In multiple files: a file with any text is its own skipped bucket, and nothing is written for it	În mai multe fișiere: un fișier cu orice text formează o categorie omisă separată și nu se scrie nimic pentru el
+	In new window	În fereastră nouă
+	Include the grid settings	Includere setări grilă
+	Incompatible	Incompatibil
+	Inherit Zoom	Moștenire zoom
+	Insert a Greek letter or symbol	Inserare literă grecească sau simbol
+	Insert from clipboard	Inserare din clipboard
+	Insert pages from clipboard	Inserare pagini din clipboard
+	Insert pages from the clipboard	Inserare pagini din clipboard
+	Install a plugin	Instalare plugin
+	Install a plugin…	Instalare plugin…
+	Installation type is unknown or this is a development build. Choose a package on the official release page.	Tipul instalării este necunoscut sau aceasta este o versiune de dezvoltare. Alegeți un pachet de pe pagina oficială a versiunilor.
+	Installed version: {v}	Versiune instalată: {v}
+	Instruction	Instrucțiune
+	Integrity	Integritate
+	Interactive JavaScript menus require the desktop application	Meniurile JavaScript interactive necesită aplicația desktop
+	Invalid page range	Interval de pagini nevalid
+	Invert middle-button drag	Inversare tragere cu butonul din mijloc
+	Issued by {issuer}	Emis de {issuer}
+	Issued by:	Emis de:
+	Its {standard} identification couldn't be kept, so the file no longer says it conforms to {standard}.	Identificarea sa {standard} nu a putut fi păstrată, așa că fișierul nu mai declară că este conform cu {standard}.
+	Its {standard} identification was written back on its own.	Identificarea sa {standard} a fost scrisă înapoi separat.
+	Joins line breaks and reduces the font size only if needed to fit the box.	Unește rândurile și micșorează fontul doar dacă este nevoie pentru a încăpea în casetă.
+	Keep	Păstrare
+	Keep all images	Păstrare toate imaginile
+	Keep opaque images	Păstrare imagini opace
+	Keep trailing zeros or denominator	Păstrare zerouri finale sau numitor
+	Keychain  ·	Breloc de chei  ·
+	Kilometres	Kilometri
+	LOW (< 70%)	SCĂZUTĂ (< 70%)
+	LOW-CONFIDENCE WORDS	CUVINTE CU ÎNCREDERE SCĂZUTĂ
+	Larger drawing tools. Use two fingers to move or zoom; use Hand to move with one finger.	Instrumente de desen mai mari. Folosiți două degete pentru a muta sau a face zoom; folosiți Mâna pentru a muta cu un deget.
+	Larger text	Text mai mare
+	Latitude	Latitudine
+	Layout & Sizing	Aspect și dimensiuni
+	Left image	Imaginea din stânga
+	Left margin	Margine stânga
+	Left to right (LTR)	De la stânga la dreapta (LTR)
+	Left-to-right text	Text de la stânga la dreapta
+	Legacy text encoding	Codificare text veche
+	Legal	Legal
+	Letter	Letter
+	Level {n}	Nivelul {n}
+	Lightens shadows along the edges of the scan, such as a book's gutter or a copier's dark border	Luminează umbrele de pe marginile scanării, cum ar fi cotorul unei cărți sau marginea întunecată a unui copiator
+	Limit characters:	Limită de caractere:
+	Limits	Limite
+	Line Style	Stil linie
+	Line Thickness	Grosime linie
+	Line ending {n}	Capăt de linie {n}
+	Line weights	Grosimi de linie
+	Link Type	Tip de link
+	Links	Linkuri
+	List PKCS #11 token (smart card, HSM) signing identities	Listare identități de semnare de pe tokenuri PKCS #11 (card inteligent, HSM)
+	Local and private	Local și privat
+	Longitude	Longitudine
+	Look	Aspect
+	Looking for a local model runtime…	Se caută un mediu local de rulare a modelului…
+	Loupe Tool	Instrument lupă
+	Loupe tool	Instrument lupă
+	MEDIUM (70-89%)	MEDIE (70-89%)
+	Make ADD PDF your default PDF app?	Faceți din ADD PDF aplicația PDF implicită?
+	Make default paper size	Setare ca dimensiune implicită a hârtiei
+	Make searchable (recognize text)	Facere căutabil (recunoaștere text)
+	Manage plugins…	Gestionare pluginuri…
+	Map accuracy	Precizia hărții
+	Map boundary	Conturul hărții
+	Map coordinate system	Sistem de coordonate al hărții
+	Map coordinates	Coordonate pe hartă
+	Map registration needs control points.	Înregistrarea hărții are nevoie de puncte de control.
+	Maps to standard role	Corespunde rolului standard
+	Mark this page as reviewed (Ctrl+T)	Marcare pagină ca revizuită (Ctrl+T)
+	Marked content	Conținut marcat
+	Marks do not remove content. Select Redact all, then save.	Marcajele nu elimină conținutul. Selectați Redactare toate, apoi salvați.
+	Markup text	Text de marcare
+	Matches what was signed	Se potrivește cu ce a fost semnat
+	Measure 3D	Măsurare 3D
+	Measure 3D model	Măsurare model 3D
+	Measure one of the lines below with a ruler, from one end mark to the other, and type its length beside it. The longest line you can measure is the most accurate; measuring several averages them.	Măsurați una dintre liniile de mai jos cu o riglă, de la un marcaj de capăt la celălalt, și scrieți lungimea alături. Cea mai lungă linie pe care o puteți măsura este cea mai precisă; măsurarea mai multora face media lor.
+	Measured length	Lungime măsurată
+	Measured on a sample of the pages at this resolution and format; the files may differ.	Măsurat pe un eșantion de pagini la această rezoluție și acest format; fișierele pot diferi.
+	Measurement error	Eroare de măsurare
+	Metadata stream {object} writes the namespace {namespace} with the prefix {written}, not {prefix}	Fluxul de metadate {object} scrie spațiul de nume {namespace} cu prefixul {written}, nu {prefix}
+	Metadata stream {object} writes the namespace {namespace} without a prefix, not with {prefix}	Fluxul de metadate {object} scrie spațiul de nume {namespace} fără prefix, nu cu {prefix}
+	Metres	Metri
+	Miles	Mile
+	Millimetres	Milimetri
+	Model:	Model:
+	Modes	Moduri
+	Module (.dylib, .so, .dll)	Modul (.dylib, .so, .dll)
+	Move Tab Left	Mutare filă la stânga
+	Move Tab Right	Mutare filă la dreapta
+	Move the format bar	Mutare bară de formatare
+	Move unit down	Mutare unitate în jos
+	Move unit up	Mutare unitate în sus
+	Moves each sheet's pages toward the fold by this much more than the sheet outside it, so the margins match once the booklet is folded and trimmed.	Mută paginile fiecărei coli spre pliu cu atât mai mult decât coala din exteriorul ei, astfel încât marginile să se potrivească după ce broșura este pliată și tăiată.
+	My stamps	Ștampilele mele
+	Nautical miles	Mile marine
+	Navigation rail side	Latura barei de navigare
+	Needs a module such as OpenSC or p11-kit installed. The token's own PIN pad is used when it has one.	Necesită un modul precum OpenSC sau p11-kit instalat. Tastatura PIN proprie a tokenului este folosită dacă există.
+	Needs {disk} GB of disk	Necesită {disk} GB pe disc
+	Needs {ram} GB of RAM	Necesită {ram} GB de RAM
+	Network address	Adresă de rețea
+	New bookmarks from text styles	Marcaje noi din stilurile de text
+	New bookmarks from text styles…	Marcaje noi din stilurile de text…
+	New fields of this type will look like this one	Câmpurile noi de acest tip vor arăta ca acesta
+	New viewport	Suprafață de vizualizare nouă
+	New window	Fereastră nouă
+	Next uncertain	Următorul nesigur
+	Night	Noapte
+	No commands available	Nicio comandă disponibilă
+	No compatible package is available for this installation.	Nu este disponibil niciun pachet compatibil pentru această instalare.
+	No free file name for {name}	Niciun nume de fișier liber pentru {name}
+	No guide set has the shortcut {n}	Niciun set de ghidaje nu are comanda rapidă {n}
+	No local model runtime found.	Nu s-a găsit niciun mediu local de rulare a modelului.
+	No model installed yet — see the Models tab.	Încă nu este instalat niciun model — consultați fila Modele.
+	No plugins installed	Niciun plugin instalat
+	No plugins installed yet. Install a .wasm plug-in to extend ADD PDF.	Încă nu este instalat niciun plugin. Instalați un plugin .wasm pentru a extinde ADD PDF.
+	No plugins installed. A plugin is a single .wasm file; install one above.	Niciun plugin instalat. Un plugin este un singur fișier .wasm; instalați unul mai sus.
+	No raw file yet	Încă niciun fișier brut
+	No reference yet	Încă nicio referință
+	No release notes were provided.	Nu au fost furnizate note de versiune.
+	No saved measurements in this view.	Nicio măsurătoare salvată în această vizualizare.
+	No saved sets yet	Încă niciun set salvat
+	No saved sets yet. Right-click a ruler ▸ Save guides as a set…, or put a set file in the folder.	Încă niciun set salvat. Clic dreapta pe o riglă ▸ Salvare ghidaje ca set… sau puneți un fișier set în dosar.
+	No scanned pages were cleaned up.	Nu a fost curățată nicio pagină scanată.
+	No scanner found	Nu s-a găsit niciun scaner
+	No scanners were found. Check that the scanner is on and connected, or enter its network address.	Nu s-a găsit niciun scaner. Verificați că scanerul este pornit și conectat sau introduceți adresa sa de rețea.
+	No size estimate: {e}	Nicio estimare a dimensiunii: {e}
+	Normal page	Pagină normală
+	Northing	Nord
+	Not rated	Neevaluat
+	Number format	Format numeric
+	OCR complete — no text recognized on this page.	OCR finalizat — niciun text recunoscut pe această pagină.
+	OCR options	Opțiuni OCR
+	OCR results rejected.	Rezultatele OCR au fost respinse.
+	OFD (early alpha): converted to PDF. Compare it with the original.	OFD (alfa timpurie): convertit în PDF. Comparați-l cu originalul.
+	OFD (early alpha): converted to PDF. Objects not shown: {n}.	OFD (alfa timpurie): convertit în PDF. Obiecte neafișate: {n}.
+	OFD documents	Documente OFD
+	On X11, the touchpad follows the mouse wheel speed.	Pe X11, touchpadul urmează viteza rotiței mouse-ului.
+	On every page	Pe fiecare pagină
+	One download serves every ArtCraft app: the model lands in a shared folder all of them read.	O singură descărcare servește fiecărei aplicații ArtCraft: modelul ajunge într-un dosar comun pe care îl citesc toate.
+	Only send if you trust this document and destination. GET puts form values in the URL.	Trimiteți doar dacă aveți încredere în acest document și în destinație. GET pune valorile formularului în URL.
+	Only send if you trust this document and destination. The entire PDF leaves this computer.	Trimiteți doar dacă aveți încredere în acest document și în destinație. Întregul PDF părăsește acest calculator.
+	Only send if you trust this document and destination. The form values leave this computer.	Trimiteți doar dacă aveți încredere în acest document și în destinație. Valorile formularului părăsesc acest calculator.
+	Only web (http, https) and email addresses open, and ADD PDF asks first, as for other links.	Se deschid doar adresele web (http, https) și de e-mail, iar ADD PDF întreabă mai întâi, ca la celelalte linkuri.
+	Open OFD (early alpha)…	Deschidere OFD (alfa timpurie)…
+	Open Units and guides	Deschidere Unități și ghidaje
+	Open default app settings	Deschidere setări aplicații implicite
+	Open from cloud	Deschidere din cloud
+	Open from cloud…	Deschidere din cloud…
+	Open local file…	Deschidere fișier local…
+	Open tabs and edits update the search automatically.	Filele deschise și editările actualizează automat căutarea.
+	Open web and email addresses written in the page text	Deschidere adrese web și de e-mail scrise în textul paginii
+	Opened from a CAdES signature envelope — read-only.	Deschis dintr-un plic de semnătură CAdES — doar citire.
+	Opened from a detached CAdES signature — read-only.	Deschis dintr-o semnătură CAdES separată — doar citire.
+	Opening local files from JavaScript is unavailable on the web	Deschiderea fișierelor locale din JavaScript nu este disponibilă pe web
+	Operation:	Operație:
+	Optimizing	Optimizare
+	Optimizing… reading page {d} of {t}	Se optimizează… se citește pagina {d} din {t}
+	Optimizing… reading the pages	Se optimizează… se citesc paginile
+	Organize pages plan	Plan de organizare a paginilor
+	Origin:	Origine:
+	Original (lossless)	Original (fără pierderi)
+	Original: {n} pages. Replacement: pages {a} to {b} of {m}.	Original: {n} pagini. Înlocuire: paginile {a} - {b} din {m}.
+	Outline over page	Contur peste pagină
+	Outline view	Vizualizare contur
+	Overlay text source	Sursa textului suprapus
+	PAGE	PAGINĂ
+	PDF and text	PDF și text
+	PDF attachments	Atașamente PDF
+	PDF/A and PDF/UA	PDF/A și PDF/UA
+	PDF/A and standards advice	Recomandări pentru PDF/A și standarde
+	PDF/A problems	Probleme PDF/A
+	PKCS #11 device  ·  	Dispozitiv PKCS #11  ·  
+	PKCS #11 module	Modul PKCS #11
+	PKCS #11 token  ·  	Token PKCS #11  ·  
+	Package: {name}	Pachet: {name}
+	Page Background & Tint	Fundal și nuanță pagină
+	Page Properties	Proprietăți pagină
+	Page Setup…	Configurare pagină…
+	Page X	Pagina X
+	Page Y	Pagina Y
+	Page actions	Acțiuni pagină
+	Page background: {mode} (click to cycle, right-click for tint settings)	Fundalul paginii: {mode} (clic pentru a schimba, clic dreapta pentru setările nuanței)
+	Page content	Conținutul paginii
+	Page length	Lungimea paginii
+	Page number format	Format număr de pagină
+	Page order	Ordinea paginilor
+	Page properties…	Proprietăți pagină…
+	Page setup dialog is not available on this system.	Dialogul de configurare a paginii nu este disponibil pe acest sistem.
+	Page templates	Șabloane de pagină
+	Page verified	Pagină verificată
+	Page {page}: {reading} {label}	Pagina {page}: {reading} {label}
+	Page {page}: {reason}	Pagina {page}: {reason}
+	Page {} has a boundary smaller than 3 or larger than 14400 units	Pagina {} are o limită mai mică de 3 sau mai mare de 14400 de unități
+	Page {} has transparency but no device-independent blending colour space or PDF/A output intent	Pagina {} are transparență, dar nu are un spațiu de culoare de amestecare independent de dispozitiv sau o intenție de ieșire PDF/A
+	Pages to read	Pagini de citit
+	Pages with renderable text are left alone and reported as skipped	Paginile cu text redabil sunt lăsate neschimbate și raportate ca omise
+	Panning or auto-scrolling with the middle (wheel) button moves the page the other way.	Deplasarea sau derularea automată cu butonul din mijloc (rotița) mută pagina în sens opus.
+	Paper	Hârtie
+	Paper & Ink	Hârtie și cerneală
+	Paper size	Dimensiune hârtie
+	Paste Image	Lipire imagine
+	Paste an OpenRouter key	Lipiți o cheie OpenRouter
+	Paste field	Lipire câmp
+	Paste fields	Lipire câmpuri
+	Pause	Pauză
+	Pause / resume reading	Pauză / reluare citire
+	Pause reading	Pauză citire
+	Paused	În pauză
+	Paused (page {page})	În pauză (pagina {page})
+	Perpendicular	Perpendicular
+	Pick page position	Alegere poziție pe pagină
+	Picture	Imagine
+	Pictures	Imagini
+	Pitch:	Înclinare:
+	Place caption	Plasare legendă
+	Please enter the token PIN to sign.	Introduceți PIN-ul tokenului pentru a semna.
+	Plugins	Pluginuri
+	Plugins are sandboxed WebAssembly packages. They survive ADD PDF updates as long as their API version is supported.	Pluginurile sunt pachete WebAssembly izolate. Ele rămân după actualizările ADD PDF atât timp cât versiunea lor de API este acceptată.
+	Precision	Precizie
+	Prepare email draft	Pregătire ciornă de e-mail
+	Prepare grouped text	Pregătire text grupat
+	Preparing form detection…	Se pregătește detectarea formularelor…
+	Preparing read-aloud text…	Se pregătește textul pentru citire cu voce tare…
+	Preset Swatches	Mostre predefinite
+	Previous uncertain	Precedentul nesigur
+	Primary only	Doar principal
+	Print pages	Tipărire pagini
+	Prints only the area you dragged on the page, fitted to the sheet without stretching.	Tipărește doar zona pe care ați tras-o pe pagină, încadrată în coală fără întindere.
+	Projected	Proiectat
+	Projected coordinate matrix	Matrice de coordonate proiectate
+	Public domain	Domeniu public
+	Pure Black	Negru pur
+	Quantity	Cantitate
+	Quirks	Particularități
+	Quit	Ieșire
+	RAM {gb} GB	RAM {gb} GB
+	ROVER vote	Vot ROVER
+	Radius / diameter	Rază / diametru
+	Rating	Evaluare
+	Raw:	Brut:
+	Re-OCR entire page	Refacere OCR pentru toată pagina
+	Re-OCR this region	Refacere OCR pentru această regiune
+	Re-reading the page…	Se recitește pagina…
+	Re-reading the region…	Se recitește regiunea…
+	Read Out Loud	Citire cu voce tare
+	Read Out Loud ({key})	Citire cu voce tare ({key})
+	Read Out Loud ready	Citirea cu voce tare este pregătită
+	Read out loud	Citire cu voce tare
+	Read out loud requires Windows, macOS or Linux.	Citirea cu voce tare necesită Windows, macOS sau Linux.
+	Read this page only	Citire doar a acestei pagini
+	Read to end of document	Citire până la sfârșitul documentului
+	Read {n} words on {m} of {t} pages	S-au citit {n} cuvinte pe {m} din {t} pagini
+	Reading Preferences	Preferințe de citire
+	Reading options…	Opțiuni de citire…
+	Reading page {page}…	Se citește pagina {page}…
+	Reading preferences…	Preferințe de citire…
+	Reading the drawing for snapping…	Se citește desenul pentru aliniere…
+	Reading the raw document…	Se citește documentul brut…
+	Reading theme	Temă de citire
+	Reads pages and files even where the skip options would leave them alone	Citește paginile și fișierele chiar și acolo unde opțiunile de omitere le-ar lăsa neschimbate
+	Real distance	Distanță reală
+	Real length	Lungime reală
+	Recognize the text of scanned pages in the background (the file is not changed)	Recunoașterea textului paginilor scanate în fundal (fișierul nu este modificat)
+	Recognized text	Text recunoscut
+	Recognized text applied ({n} words, one undoable step)	Text recunoscut aplicat ({n} cuvinte, un singur pas care poate fi anulat)
+	Recognizing text	Se recunoaște textul
+	Recolour images	Recolorare imagini
+	Redacted area	Zonă redactată
+	Redaction checklist	Listă de verificare pentru redactare
+	Reduce	Reducere
+	Reference captured. Enter its real length below.	Referință capturată. Introduceți lungimea reală mai jos.
+	Reference length (page points)	Lungime de referință (puncte de pagină)
+	Reference length must be positive.	Lungimea de referință trebuie să fie pozitivă.
+	Reference preview	Previzualizare referință
+	Reference:	Referință:
+	Refresh plugins	Reîmprospătare pluginuri
+	Registration residual	Reziduu de înregistrare
+	Reject	Respingere
+	Reject entire page	Respingere pagină întreagă
+	Release notes	Note de versiune
+	Remind Me Later	Amintește-mi mai târziu
+	Remove boundary point	Eliminare punct de contur
+	Remove control point	Eliminare punct de control
+	Remove from hotbar	Eliminare din bara rapidă
+	Remove measurement viewport	Eliminare suprafață de vizualizare pentru măsurare
+	Remove scan speckle	Eliminare puncte de pe scanare
+	Remove unit	Eliminare unitate
+	Remove viewport	Eliminare suprafață de vizualizare
+	Removes isolated dark specks such as dust and scanner noise. The only filter black and white scans take.	Elimină punctele întunecate izolate, cum ar fi praful și zgomotul scanerului. Singurul filtru pe care îl acceptă scanările alb-negru.
+	Repeat	Repetare
+	Repeat on pages…	Repetare pe pagini…
+	Replace XMP metadata	Înlocuire metadate XMP
+	Replace it	Înlocuire
+	Replace this document's guides with the set's, to move and change them	Înlocuirea ghidajelor acestui document cu cele ale setului, pentru a le muta și modifica
+	Report a problem	Raportare problemă
+	Report a problem or follow development on GitHub.	Raportați o problemă sau urmăriți dezvoltarea pe GitHub.
+	Reset caption	Resetare legendă
+	Reset side panels	Resetare panouri laterale
+	Restore defaults	Restabilire valori implicite
+	Restyle raw document	Restilizare document brut
+	Restyle text	Restilizare text
+	Results shown: {n} · Documents: {d}	Rezultate afișate: {n} · Documente: {d}
+	Resume	Reluare
+	Resume reading	Reluare citire
+	Retry	Reîncercare
+	Review the marks before applying redactions.	Revizuiți marcajele înainte de a aplica redactările.
+	Right margin	Margine dreapta
+	Right to left (RTL)	De la dreapta la stânga (RTL)
+	Right-click a guide for a colour, Properties… (colour, thickness, label, every page) and Delete. Double-click opens Properties too.	Clic dreapta pe un ghidaj pentru o culoare, Proprietăți… (culoare, grosime, etichetă, fiecare pagină) și Ștergere. Dublu clic deschide, de asemenea, Proprietăți.
+	Right-click a ruler ▸ Save guides as a set… keeps the guides, the unit and, if you like, the grid under a name and a shortcut. {first} … {last} shows and hides a set over any document; Edit in document turns it back into guides you can move.	Clic dreapta pe o riglă ▸ Salvare ghidaje ca set… păstrează ghidajele, unitatea și, dacă doriți, grila sub un nume și o comandă rapidă. {first} … {last} afișează și ascunde un set peste orice document; Editare în document îl transformă înapoi în ghidaje pe care le puteți muta.
+	Right-to-left text	Text de la dreapta la stânga
+	Role map	Hartă de roluri
+	Rounded	Rotunjit
+	Rulers, guides and grid	Rigle, ghidaje și grilă
+	Rules	Reguli
+	Run OCR	Rulare OCR
+	Runtime	Mediu de rulare
+	Sauvola binarization: ink to black, paper to white	Binarizare Sauvola: cerneala devine neagră, hârtia albă
+	Save as to cloud	Salvare ca în cloud
+	Save as to cloud…	Salvare ca în cloud…
+	Save changes to “{name}” before quitting?	Salvați modificările în „{name}” înainte de ieșire?
+	Save email draft…	Salvare ciornă de e-mail…
+	Save guides as a set	Salvare ghidaje ca set
+	Save guides as a set…	Salvare ghidaje ca set…
+	Save measurement	Salvare măsurătoare
+	Save model file	Salvare fișier model
+	Save the result under a new name: saving rewrites the whole file so no trace of the removed content stays in it, and the original file stays as it is.	Salvați rezultatul sub un nume nou: salvarea rescrie întregul fișier, astfel încât să nu rămână nicio urmă a conținutului eliminat, iar fișierul original rămâne așa cum este.
+	Saved guide set to {path}	Setul de ghidaje a fost salvat în {path}
+	Saved in the shared folder	Salvat în dosarul comun
+	Saved measurements keep their original scale.	Măsurătorile salvate își păstrează scara originală.
+	Saved measurements: {n}	Măsurători salvate: {n}
+	Saved signatures	Semnături salvate
+	Saves the guides, the unit and, if ticked, the grid as one set: a text file in the guide-set folder that can be edited, copied and shared.	Salvează ghidajele, unitatea și, dacă este bifată, grila ca un singur set: un fișier text în dosarul seturilor de ghidaje, care poate fi editat, copiat și partajat.
+	Saving… {pct}%	Se salvează… {pct}%
+	Scale description	Descrierea scării
+	Scan next page	Scanare pagina următoare
+	Scanned pages are already being enhanced	Paginile scanate sunt deja în curs de îmbunătățire
+	Scanned pages need OCR. Reading order follows extracted page text.	Paginile scanate au nevoie de OCR. Ordinea de citire urmează textul extras al paginii.
+	Scanner's full area	Suprafața completă a scanerului
+	Scanning isn't available in the web version	Scanarea nu este disponibilă în versiunea web
+	Scanning was stopped	Scanarea a fost oprită
+	Screen / email	Ecran / e-mail
+	Screen resolution	Rezoluția ecranului
+	Scripted submission to {u} is not supported yet.	Trimiterea prin script către {u} nu este încă acceptată.
+	Scroll speed (touchpad)	Viteza de derulare (touchpad)
+	Search all tools…	Căutare în toate instrumentele…
+	Search complete.	Căutare finalizată.
+	Search for	Căutare după
+	Search settings…	Setări de căutare…
+	Searching…	Se caută…
+	Select a word on the page to inspect it	Selectați un cuvânt de pe pagină pentru a-l inspecta
+	Select at least one other page.	Selectați cel puțin încă o pagină.
+	Select text on one page to use this action	Selectați text pe o singură pagină pentru a folosi această acțiune
+	Selected area	Zonă selectată
+	Selected link	Link selectat
+	Selected object	Obiect selectat
+	Selected objects	Obiecte selectate
+	Selected points: {n}	Puncte selectate: {n}
+	Selected unit	Unitate selectată
+	Selecting a result applies this query to the destination’s Find.	Selectarea unui rezultat aplică această interogare la Căutarea destinației.
+	Selects paper size and orientation from the printer driver. For paper tray, print quality or other driver defaults, use Properties…	Selectează dimensiunea și orientarea hârtiei din driverul imprimantei. Pentru tava de hârtie, calitatea tipăririi sau alte setări implicite ale driverului, folosiți Proprietăți…
+	Send	Trimitere
+	Sending…	Se trimite…
+	Sensitivity (screen pixels)	Sensibilitate (pixeli de ecran)
+	Separate display coordinate system	Sistem de coordonate de afișare separat
+	Separate vertical units	Unități verticale separate
+	Separation colour spaces named {} differ in their alternate space or tint transform	Spațiile de culoare Separation numite {} diferă prin spațiul alternativ sau transformarea nuanței
+	Sepia	Sepia
+	Set role mapping	Setare mapare roluri
+	Several files have the same name, so their results would overwrite each other; nothing was written: {list}	Mai multe fișiere au același nume, așa că rezultatele lor s-ar suprascrie; nu s-a scris nimic: {list}
+	Shift drags freely	Shift trage liber
+	Shift+F8: the previous word to review	Shift+F8: cuvântul anterior de revizuit
+	Shortcut	Comandă rapidă
+	Show Page Edge Shadows	Afișare umbre la marginile paginii
+	Show art, trim and bleed boxes	Afișare casete art, trim și bleed
+	Show circle	Afișare cerc
+	Show controls	Afișare comenzi
+	Show grid	Afișare grilă
+	Show guides	Afișare ghidaje
+	Show in Explorer	Afișare în Explorer
+	Show in Finder	Afișare în Finder
+	Show in folder	Afișare în dosar
+	Show or hide the Tools panel	Afișare sau ascundere panou Instrumente
+	Show or hide the side panel	Afișare sau ascundere panou lateral
+	Show tab numbers	Afișare numere de file
+	Show the formatting toolbar when editing text	Afișare bară de formatare la editarea textului
+	Show when displaying on screen	Afișare pe ecran
+	Show when printing	Afișare la tipărire
+	Show/Hide	Afișare/ascundere
+	Showing the first 2,000 results — more matches may exist.	Se afișează primele 2.000 de rezultate — pot exista mai multe potriviri.
+	Sienna	Sienna
+	Signature actions	Acțiuni semnătură
+	Signature photo	Fotografie semnătură
+	Signature preview	Previzualizare semnătură
+	Signatures and seals are not carried over or checked.	Semnăturile și sigiliile nu sunt preluate sau verificate.
+	Signatures made under a trusted certificate are shown as valid. Trust only certificates from a source you trust, and compare each fingerprint with the one its authority publishes.	Semnăturile făcute cu un certificat de încredere sunt afișate ca valide. Aveți încredere doar în certificatele dintr-o sursă de încredere și comparați fiecare amprentă cu cea publicată de autoritatea sa.
+	Signed and saved to {path}. The document changed while the signature was being approved; those changes aren't in the signed file.	Semnat și salvat în {path}. Documentul s-a modificat în timp ce semnătura era aprobată; acele modificări nu sunt în fișierul semnat.
+	Signed by {signer} on {time}; the content does not match what was signed; the signer's trust was not checked.	Semnat de {signer} la {time}; conținutul nu se potrivește cu ce a fost semnat; încrederea în semnatar nu a fost verificată.
+	Signed by {signer} on {time}; the content matches what was signed; the signer's trust was not checked.	Semnat de {signer} la {time}; conținutul se potrivește cu ce a fost semnat; încrederea în semnatar nu a fost verificată.
+	Signed by {signer}; the content does not match what was signed; the signer's trust was not checked.	Semnat de {signer}; conținutul nu se potrivește cu ce a fost semnat; încrederea în semnatar nu a fost verificată.
+	Signed by {signer}; the content matches what was signed; the signer's trust was not checked.	Semnat de {signer}; conținutul se potrivește cu ce a fost semnat; încrederea în semnatar nu a fost verificată.
+	Signers	Semnatari
+	Signing	Semnare
+	Silhouettes	Siluete
+	Skip	Omitere
+	Skip files that already have text	Omitere fișiere care au deja text
+	Skip pages that already have text	Omitere pagini care au deja text
+	Smaller files for screens and email. Images above 225 ppi are reduced to 150 ppi, JPEG quality 60; line art may lose detail.	Fișiere mai mici pentru ecran și e-mail. Imaginile peste 225 ppi sunt reduse la 150 ppi, calitate JPEG 60; desenele cu linii pot pierde detalii.
+	Smaller text	Text mai mic
+	Snap	Aliniere
+	Snap to grid	Aliniere la grilă
+	Snap to points and lines (Alt skips it)	Aliniere la puncte și linii (Alt o omite)
+	Snapshot area	Zonă instantaneu
+	Soft dark	Întunecat moale
+	Soft night	Noapte moale
+	Some content could not be read for device colour	O parte din conținut nu a putut fi citită pentru culoarea dispozitivului
+	Some soft masks or pattern paints need a visibility check before snapping.	Unele măști moi sau umpluturi cu modele au nevoie de o verificare a vizibilității înainte de aliniere.
+	Source page	Pagina sursă
+	Spacing between copies	Spațiere între copii
+	Spacing, offset, subdivisions, colour and thickness are in Preferences ▸ Units and guides.	Spațierea, decalajul, subdiviziunile, culoarea și grosimea sunt în Preferințe ▸ Unități și ghidaje.
+	Special:	Special:
+	Speed	Viteză
+	Speed:	Viteză:
+	Split by	Împărțire după
+	Split view documents	Documente în vizualizare împărțită
+	Square US survey feet	Picioare pătrate de topografie SUA
+	Square kilometres	Kilometri pătrați
+	Square metres	Metri pătrați
+	Square miles	Mile pătrate
+	Stabilizer	Stabilizator
+	Stagger rows	Rânduri decalate
+	Standard (96 ppi)	Standard (96 ppi)
+	Standard fonts; text outside Windows-1252 isn't supported yet.	Fonturi standard; textul din afara Windows-1252 nu este încă acceptat.
+	Step to add	Pas de adăugat
+	Stick to a side:	Lipire de o latură:
+	Stop reading	Oprire citire
+	Straighten a page that is curved, folded or photographed at an angle, so its lines of text run straight	Îndreptarea unei pagini curbate, pliate sau fotografiate în unghi, astfel încât rândurile de text să fie drepte
+	Straighten pages scanned sideways or upside down	Îndreptarea paginilor scanate lateral sau cu susul în jos
+	Straighten scanned page	Îndreptare pagină scanată
+	Straighten skewed text lines	Îndreptare rânduri de text înclinate
+	Straightens skewed text lines before reading	Îndreaptă rândurile de text înclinate înainte de citire
+	Strategy	Strategie
+	String length (0 turns it off)	Lungimea șirului (0 o dezactivează)
+	Submit FDF data	Trimitere date FDF
+	Submit PDF document	Trimitere document PDF
+	Submit XFDF data	Trimitere date XFDF
+	Submit a form with GET	Trimiterea unui formular cu GET
+	Subtle background	Fundal discret
+	Suggestions	Sugestii
+	Summarize with AI	Rezumare cu AI
+	Supported files	Fișiere acceptate
+	Surfaces	Suprafețe
+	Switch page theme	Schimbare temă pagină
+	Switch to List view to change the pages it takes	Treceți la vizualizarea Listă pentru a schimba paginile pe care le ia
+	System default	Implicit al sistemului
+	Tab	Filă
+	Tab Order	Ordine de tabulare
+	Table cells	Celule de tabel
+	Tag properties	Proprietăți etichetă
+	Task	Sarcină
+	Tesseract	Tesseract
+	Test voice	Testare voce
+	Text box actions	Acțiuni casetă de text
+	Text box width	Lățime casetă de text
+	Text box width in millimetres	Lățimea casetei de text în milimetri
+	Text direction	Direcția textului
+	Text height (points)	Înălțimea textului (puncte)
+	That is the source file; choose another destination	Acesta este fișierul sursă; alegeți altă destinație
+	That isn't a scanner address	Aceasta nu este adresa unui scaner
+	That length can't be right for this line: check the unit.	Această lungime nu poate fi corectă pentru această linie: verificați unitatea.
+	The API key would be sent unencrypted to this address. Use https:// unless the server is on a network you trust.	Cheia API ar fi trimisă necriptată la această adresă. Folosiți https://, cu excepția cazului în care serverul se află într-o rețea de încredere.
+	The PKCS #11 tokens' digital IDs couldn't be listed: {e}	ID-urile digitale de pe tokenurile PKCS #11 nu au putut fi listate: {e}
+	The XMP extension schema container in metadata stream {object} holds no rdf:Bag	Containerul schemei de extensie XMP din fluxul de metadate {object} nu conține niciun rdf:Bag
+	The XMP extension schema container in metadata stream {object} holds {found}, not one rdf:Bag	Containerul schemei de extensie XMP din fluxul de metadate {object} conține {found}, nu un singur rdf:Bag
+	The XMP extension schema {schema} in metadata stream {object} describes {item} with an empty {entry} entry	Schema de extensie XMP {schema} din fluxul de metadate {object} descrie {item} cu o intrare {entry} goală
+	The XMP extension schema {schema} in metadata stream {object} describes {item} without a {entry} entry	Schema de extensie XMP {schema} din fluxul de metadate {object} descrie {item} fără o intrare {entry}
+	The XMP extension schema {schema} in metadata stream {object} has an empty {entry} entry	Schema de extensie XMP {schema} din fluxul de metadate {object} are o intrare {entry} goală
+	The XMP extension schema {schema} in metadata stream {object} has no {entry} entry	Schema de extensie XMP {schema} din fluxul de metadate {object} nu are o intrare {entry}
+	The XMP property {property} in metadata stream {object} should have the value type {type}	Proprietatea XMP {property} din fluxul de metadate {object} ar trebui să aibă tipul de valoare {type}
+	The XMP property {property} in metadata stream {object}, written {written}, should have the value type {type}	Proprietatea XMP {property} din fluxul de metadate {object}, scrisă {written}, ar trebui să aibă tipul de valoare {type}
+	The answer proposes formatting changes.	Răspunsul propune modificări de formatare.
+	The answer stopped unexpectedly.	Răspunsul s-a oprit neașteptat.
+	The browser's print dialog decides copies, two-sided printing and colour.	Dialogul de tipărire al browserului decide copiile, tipărirea față-verso și culoarea.
+	The built-in engine (pure Rust)	Motorul încorporat (Rust pur)
+	The comment being edited no longer exists, so its text was not saved.	Comentariul editat nu mai există, așa că textul său nu a fost salvat.
+	The creep moves the innermost sheet's pages too far for this many pages. Reduce Creep.	Decalajul mută prea mult paginile colii interioare pentru atâtea pagini. Reduceți decalajul.
+	The date language can't be used.	Limba datei nu poate fi folosită.
+	The date pattern can't be used.	Modelul datei nu poate fi folosit.
+	The device's digital ID isn't available any more; start signing again to list it.	ID-ul digital al dispozitivului nu mai este disponibil; începeți din nou semnarea pentru a-l lista.
+	The display datum transformation is approximate.	Transformarea datumului de afișare este aproximativă.
+	The dock does not allow that change to this panel	Zona de andocare nu permite această modificare pentru acest panou
+	The document changed while its text was being recognized, so nothing was added. Run Recognize text again.	Documentul s-a modificat în timpul recunoașterii textului, așa că nu s-a adăugat nimic. Rulați din nou Recunoaștere text.
+	The document changed. Reopen Document Properties to edit the current version.	Documentul s-a modificat. Redeschideți Proprietăți document pentru a edita versiunea curentă.
+	The document refused these properties. Correct them and try again.	Documentul a refuzat aceste proprietăți. Corectați-le și încercați din nou.
+	The document was changed in another window. Check your text, then apply it again.	Documentul a fost modificat în altă fereastră. Verificați textul, apoi aplicați-l din nou.
+	The document's XMP metadata held the redacted text and was removed.	Metadatele XMP ale documentului conțineau textul redactat și au fost eliminate.
+	The draft contains PDF attachments. Open it with a mail app that supports .eml drafts; in Outlook.com, create a message and attach the saved PDFs yourself.	Ciorna conține atașamente PDF. Deschideți-o cu o aplicație de e-mail care acceptă ciorne .eml; în Outlook.com, creați un mesaj și atașați singur PDF-urile salvate.
+	The edited text is set in {font} instead of its own font.	Textul editat este scris cu {font} în locul fontului său.
+	The field table could not be added.	Tabelul de câmpuri nu a putut fi adăugat.
+	The file doesn't start with a %PDF-1.0 to %PDF-1.7 header line	Fișierul nu începe cu un rând de antet de la %PDF-1.0 la %PDF-1.7
+	The file header isn't followed by a comment of four bytes above 127	Antetul fișierului nu este urmat de un comentariu cu patru octeți peste 127
+	The file identifier (ID) in the trailer isn't two non-empty strings	Identificatorul fișierului (ID) din trailer nu este format din două șiruri nevide
+	The font must include Latin letters and numbers for interface controls.	Fontul trebuie să includă litere latine și cifre pentru comenzile interfeței.
+	The form's purpose and its fields (names, types, tab order)	Scopul formularului și câmpurile sale (nume, tipuri, ordine de tabulare)
+	The halftone for the colorant {} has no transfer function	Semitonul pentru colorantul {} nu are funcție de transfer
+	The height follows the text. Widen the box or use one line to reduce it.	Înălțimea urmează textul. Lărgiți caseta sau folosiți un singur rând pentru a o reduce.
+	The key is on the device, which may ask for its PIN itself.	Cheia se află pe dispozitiv, care poate cere singur PIN-ul.
+	The key is on the device, which signs once it has its PIN.	Cheia se află pe dispozitiv, care semnează după ce primește PIN-ul.
+	The measurement list reached its safety limit.	Lista de măsurători a atins limita de siguranță.
+	The model viewport is too narrow to display.	Suprafața de vizualizare a modelului este prea îngustă pentru afișare.
+	The module's tokens hold no digital ID ADD PDF can sign with.	Tokenurile modulului nu conțin niciun ID digital cu care ADD PDF să poată semna.
+	The objects are already aligned.	Obiectele sunt deja aliniate.
+	The output folder already holds files of these names; nothing was written: {list}	Dosarul de ieșire conține deja fișiere cu aceste nume; nu s-a scris nimic: {list}
+	The page can't be previewed	Pagina nu poate fi previzualizată
+	The page was read again; its words were replaced (undo in the panel)	Pagina a fost citită din nou; cuvintele sale au fost înlocuite (anulare în panou)
+	The page's words were applied as one undoable step ({n} words)	Cuvintele paginii au fost aplicate ca un singur pas care poate fi anulat ({n} cuvinte)
+	The page's words were cleared (undo in the panel)	Cuvintele paginii au fost șterse (anulare în panou)
+	The photo could not be read.	Fotografia nu a putut fi citită.
+	The printer's paper sizes are still being read	Dimensiunile de hârtie ale imprimantei încă se citesc
+	The raw text was truncated to what fits.	Textul brut a fost trunchiat la cât încape.
+	The re-read found no text; the existing words are unchanged	Recitirea nu a găsit text; cuvintele existente sunt neschimbate
+	The re-read was cancelled; the words are unchanged	Recitirea a fost anulată; cuvintele sunt neschimbate
+	The redaction does not fit page {page}; no pages were marked.	Redactarea nu încape pe pagina {page}; nu a fost marcată nicio pagină.
+	The region was read again; its words were replaced (undo in the panel)	Regiunea a fost citită din nou; cuvintele sale au fost înlocuite (anulare în panou)
+	The release has ambiguous packages. Choose a package on the official release page.	Versiunea are pachete ambigue. Alegeți un pachet de pe pagina oficială a versiunilor.
+	The release is not a published stable update. Try again later.	Versiunea nu este o actualizare stabilă publicată. Încercați din nou mai târziu.
+	The screen's own pixels per inch. Calibrate with a ruler so that Actual size (100%) shows pages at their real size.	Pixelii pe inch proprii ecranului. Calibrați cu o riglă, astfel încât Dimensiune reală (100%) să afișeze paginile la dimensiunea lor reală.
+	The searchable copies are written here under the source names	Copiile căutabile sunt scrise aici sub numele surselor
+	The selected redaction is unavailable or invalid.	Redactarea selectată nu este disponibilă sau nu este validă.
+	The selected scale could not be read.	Scara selectată nu a putut fi citită.
+	The selected word is gone; choose another	Cuvântul selectat nu mai există; alegeți altul
+	The shared folder:	Dosarul comun:
+	The spot colour {} of a DeviceN colour space isn't in its Colorants dictionary	Culoarea spot {} a unui spațiu de culoare DeviceN nu se află în dicționarul său Colorants
+	The standard it must meet and where the file goes	Standardul pe care trebuie să-l îndeplinească și unde ajunge fișierul
+	The tesseract program, run as an external process	Programul tesseract, rulat ca proces extern
+	The text's own font can't show {chars}, so the edited text is set in {font}.	Fontul propriu al textului nu poate afișa {chars}, așa că textul editat este scris cu {font}.
+	The token PIN is incorrect.	PIN-ul tokenului este incorect.
+	The token PIN is locked. PUK is required.	PIN-ul tokenului este blocat. Este necesar codul PUK.
+	The token has its own PIN pad or biometric reader; it will ask for the PIN itself.	Tokenul are propria tastatură PIN sau un cititor biometric; va cere singur PIN-ul.
+	The trailer has no file identifier (ID)	Trailerul nu are identificator de fișier (ID)
+	There is no document to print.	Nu există niciun document de tipărit.
+	There is no selectable text on this page. If it is a scan or a picture of text, recognize its text to select it.	Nu există text selectabil pe această pagină. Dacă este o scanare sau o imagine a unui text, recunoașteți-i textul pentru a-l selecta.
+	These measurements differ by more than 2%: check them.	Aceste măsurători diferă cu mai mult de 2%: verificați-le.
+	These objects could not be aligned.	Aceste obiecte nu au putut fi aliniate.
+	Thinking… {s}s	Se gândește… {s}s
+	This cannot be undone: applying redactions clears the undo history.	Acest lucru nu poate fi anulat: aplicarea redactărilor șterge istoricul de anulare.
+	This document does not allow adding form fields	Acest document nu permite adăugarea câmpurilor de formular
+	This document does not allow measurement edits.	Acest document nu permite editarea măsurătorilor.
+	This document has no XMP metadata.	Acest document nu are metadate XMP.
+	This document has no guides to save	Acest document nu are ghidaje de salvat
+	This document has no text to make bookmarks from.	Acest document nu are text din care să se facă marcaje.
+	This document is not inside a CAdES envelope	Acest document nu se află într-un plic CAdES
+	This document lists no layers to show.	Acest document nu listează niciun strat de afișat.
+	This font file cannot be used. Choose a readable TTF, OTF or TTC file.	Acest fișier de font nu poate fi folosit. Alegeți un fișier TTF, OTF sau TTC care poate fi citit.
+	This form's submission format or field selection is not supported yet.	Formatul de trimitere sau selecția de câmpuri a acestui formular nu este încă acceptat.
+	This installation is owned by a Debian package. Use your system software manager to update ADD PDF.	Această instalare aparține unui pachet Debian. Folosiți managerul de software al sistemului pentru a actualiza ADD PDF.
+	This installation is owned by an RPM package. Use your system software manager to update ADD PDF.	Această instalare aparține unui pachet RPM. Folosiți managerul de software al sistemului pentru a actualiza ADD PDF.
+	This is a one-time download from GitHub. Afterward, form detection works offline. Your PDFs stay on this device.	Aceasta este o descărcare unică de pe GitHub. După aceea, detectarea formularelor funcționează offline. PDF-urile dumneavoastră rămân pe acest dispozitiv.
+	This is the last try before the token's PIN locks. A wrong PIN here may lock it permanently.	Aceasta este ultima încercare înainte ca PIN-ul tokenului să se blocheze. Un PIN greșit aici îl poate bloca definitiv.
+	This machine: {ram} GB RAM, {disk} GB free	Acest calculator: {ram} GB RAM, {disk} GB liberi
+	This page has no 3D models.	Această pagină nu are modele 3D.
+	This script is too long to edit here ({kib} KiB); its start is shown. It is kept as it is.	Acest script este prea lung pentru a fi editat aici ({kib} KiB); este afișat începutul său. Este păstrat așa cum este.
+	This signature carries certification permissions, but the document does not name it as its certification, so it is checked as an approval signature.	Această semnătură are permisiuni de certificare, dar documentul nu o numește drept certificarea sa, așa că este verificată ca semnătură de aprobare.
+	This tab is already first	Această filă este deja prima
+	This tab is already last	Această filă este deja ultima
+	This token's PIN is locked. Signing will not work until it is unlocked.	PIN-ul acestui token este blocat. Semnarea nu va funcționa până când nu este deblocat.
+	This token's PIN is low on tries remaining.	PIN-ul acestui token mai are puține încercări.
+	Thousands separator	Separator de mii
+	Tint Strength	Intensitatea nuanței
+	To page	La pagina
+	Too many copies: increase the spacing or the size.	Prea multe copii: măriți spațierea sau dimensiunea.
+	Too many windows for this document	Prea multe ferestre pentru acest document
+	Toolbar	Bară de instrumente
+	Toolbar size	Dimensiunea barei de instrumente
+	Top margin	Margine sus
+	Top-left	Stânga sus
+	Touch and pen	Atingere și stilou
+	Translate with AI	Traducere cu AI
+	Translating…	Se traduce…
+	Truncated	Trunchiat
+	Trust selected ({n})	Încredere în cele selectate ({n})
+	Turn off so that only Ctrl+L (⌘L on macOS) leaves full screen, as for a kiosk display.	Dezactivați pentru ca doar Ctrl+L (⌘L pe macOS) să iasă din ecranul complet, ca la un afișaj de tip chioșc.
+	Turn off to keep the page display, such as continuous scrolling, in full screen.	Dezactivați pentru a păstra afișarea paginii, de exemplu derularea continuă, în ecranul complet.
+	Turns pages scanned sideways or upside down upright before reading	Rotește în poziție corectă paginile scanate lateral sau cu susul în jos înainte de citire
+	US Letter	US Letter
+	US survey feet	Picioare de topografie SUA
+	Undo the last review change (Ctrl+Z)	Anularea ultimei modificări de revizuire (Ctrl+Z)
+	Unit before value	Unitatea înaintea valorii
+	Unit display format	Format de afișare a unității
+	Unit prefix	Prefix unitate
+	Unit suffix	Sufix unitate
+	Unit:	Unitate:
+	Units and guides	Unități și ghidaje
+	Units per model unit	Unități pe unitate de model
+	Units run from largest to smallest. Later factors convert the remainder.	Unitățile merg de la cea mai mare la cea mai mică. Factorii următori convertesc restul.
+	Unspecified	Nespecificat
+	Unsupported measurements: {n}	Măsurători neacceptate: {n}
+	Update measurement	Actualizare măsurătoare
+	Updating 3D view…	Se actualizează vizualizarea 3D…
+	Use Column Order	Folosire ordinea coloanelor
+	Use Current Properties as New Defaults	Folosire proprietățile curente ca noi valori implicite
+	Use Document Structure	Folosire structura documentului
+	Use Row Order	Folosire ordinea rândurilor
+	Use WKT definition	Folosire definiție WKT
+	Use a signature creation device (PKCS #11 module: smart card, token, CloudSigner for mSzafir)	Folosirea unui dispozitiv de creare a semnăturii (modul PKCS #11: card inteligent, token, CloudSigner pentru mSzafir)
+	Use basic detection	Folosire detectare de bază
+	Use default font	Folosire font implicit
+	Use projected coordinate matrix	Folosire matrice de coordonate proiectate
+	Use the chosen engine's reading alone	Folosirea doar a citirii motorului ales
+	Use the default look	Folosire aspectul implicit
+	Use your system software manager to update ADD PDF.	Folosiți managerul de software al sistemului pentru a actualiza ADD PDF.
+	VERIFIED %	% VERIFICAT
+	Valid from {from} to {to}	Valabil de la {from} până la {to}
+	Validation	Validare
+	Verified	Verificat
+	Vertex snapping	Aliniere la vârfuri
+	Vertical coordinates	Coordonate verticale
+	Vertical layout	Aspect vertical
+	Vertical offset from centre	Decalaj vertical față de centru
+	Vertical to horizontal conversion	Conversie de la vertical la orizontal
+	Vertices	Vârfuri
+	View release page…	Vizualizare pagina versiunii…
+	View ▸ Grid ({grid}) draws a grid over the pages; View ▸ Snap to grid ({snap}) makes a dragged guide snap to it.	Vizualizare ▸ Grilă ({grid}) desenează o grilă peste pagini; Vizualizare ▸ Aliniere la grilă ({snap}) face ca un ghidaj tras să se alinieze la ea.
+	View ▸ Guides ({guides}) hides and shows them; View ▸ Clear guides removes this document's guides. Guides are never saved in the PDF.	Vizualizare ▸ Ghidaje ({guides}) le ascunde și le afișează; Vizualizare ▸ Ștergere ghidaje elimină ghidajele acestui document. Ghidajele nu se salvează niciodată în PDF.
+	View ▸ Rulers ({rulers}) shows a ruler above and beside the pages. Click the corner between them to step to the next unit, or right-click a ruler to choose one.	Vizualizare ▸ Rigle ({rulers}) afișează o riglă deasupra și lângă pagini. Faceți clic în colțul dintre ele pentru a trece la următoarea unitate sau clic dreapta pe o riglă pentru a alege una.
+	Viewport width and height must be positive.	Lățimea și înălțimea suprafeței de vizualizare trebuie să fie pozitive.
+	Voice	Voce
+	Voice and Speech	Voce și vorbire
+	Voice:	Voce:
+	Volume:	Volum:
+	WKT definition	Definiție WKT
+	Warm Sepia	Sepia caldă
+	What must go, and what the document is	Ce trebuie eliminat și ce este documentul
+	What you want to end up with (order, extract, split, combine)	Ce doriți să obțineți (ordonare, extragere, împărțire, combinare)
+	Where the file is going and what matters (size, quality, compatibility)	Unde ajunge fișierul și ce contează (dimensiune, calitate, compatibilitate)
+	Width between lines	Lățimea dintre rânduri
+	Windows store  ·	Magazinul Windows  ·
+	With the control channel on, ui.state lists every guide (in the set format, and where it lies on screen) and the sets with their files and errors. ui.set document-guides <set as JSON or TOML> replaces the document's guides, guide-set <name>:on|off|toggle shows a set, guide-set-file <set> saves one, and guides, grid and snap-to-grid take on or off.	Cu canalul de control activat, ui.state listează fiecare ghidaj (în formatul setului și unde se află pe ecran) și seturile cu fișierele și erorile lor. ui.set document-guides <set ca JSON sau TOML> înlocuiește ghidajele documentului, guide-set <name>:on|off|toggle afișează un set, guide-set-file <set> salvează unul, iar guides, grid și snap-to-grid primesc on sau off.
+	Word	Cuvânt
+	Working	În lucru
+	Writes a new document of visible text; the scan is not changed	Scrie un document nou cu text vizibil; scanarea nu este modificată
+	Wrote {name}	S-a scris {name}
+	X	X
+	XML source	Sursă XML
+	XMP metadata	Metadate XMP
+	Y	Y
+	bold	aldin
+	corrected	corectat
+	e.g. 192.168.1.20	de ex. 192.168.1.20
+	e.g. bigger headings, numbered pages	de ex. titluri mai mari, pagini numerotate
+	guides	ghidaje
+	italic	cursiv
+	locked field	câmp blocat
+	on page {p}	pe pagina {p}
+	pt	pt
+	removed	eliminat
+	skipped	omis
+	still checking whether the tesseract program can run; try again in a moment	încă se verifică dacă programul tesseract poate rula; încercați din nou peste un moment
+	the certificate expired on {date}	certificatul a expirat la {date}
+	the file has no content	fișierul nu are conținut
+	the new document could not be opened	documentul nou nu a putut fi deschis
+	the page flattening model is not installed (reinstall ADD PDF, or set ADD_PDF_MODELS to the folder that holds it)	modelul de aplatizare a paginii nu este instalat (reinstalați ADD PDF sau setați ADD_PDF_MODELS la dosarul care îl conține)
+	the range selects more than {limit} pages	intervalul selectează mai mult de {limit} pagini
+	the tesseract engine is not available in the web build	motorul tesseract nu este disponibil în versiunea web
+	the tesseract program was not found (install it, or add it to the PATH)	programul tesseract nu a fost găsit (instalați-l sau adăugați-l în PATH)
+	thick	gros
+	to (of {n})	la (din {n})
+	unreviewed	nerevizuit
+	verified	verificat
+	{file}: there is no such file.	{file}: nu există un astfel de fișier.
+	{first} … {last} shows and hides the set with that shortcut. Set files can be edited in any text editor and shared with others; click Reload after changing them.	{first} … {last} afișează și ascunde setul cu acea comandă rapidă. Fișierele set pot fi editate în orice editor de text și partajate cu alții; faceți clic pe Reîncărcare după ce le modificați.
+	{font}, {size} pt	{font}, {size} pt
+	{list} and {last}	{list} și {last}
+	{mib} MiB ({bytes} bytes)	{mib} MiB ({bytes} octeți)
+	{name}: {n} low-confidence word(s) on pages {pages}	{name}: {n} cuvinte cu încredere scăzută pe paginile {pages}
+	{n} lines	{n} rânduri
+	{n} pages could not be searched; results are incomplete.	{n} pagini nu au putut fi căutate; rezultatele sunt incomplete.
+	{n} pages scanned	{n} pagini scanate
+	{n} word(s) to review	{n} cuvinte de revizuit
+	{signers} signers; details of the first are shown	{signers} semnatari; se afișează detaliile primului
+	{s} actions run in the JavaScript engine (M6)	{s} acțiuni rulate în motorul JavaScript (M6)
+	· not fixable here	· nu se poate corecta aici
+	· password-protected	· protejat prin parolă
+	…or paste the raw text here; # headings, - bullets	…sau lipiți textul brut aici; # pentru titluri, - pentru marcatori
+@plural	Cleaned up the scan on {n} page.|Cleaned up the scans on {n} pages.	S-a curățat scanarea pe {n} pagină.|S-au curățat scanările pe {n} pagini.|S-au curățat scanările pe {n} de pagini.
+@plural	Delete {n} bookmark|Delete {n} bookmarks	Ștergere {n} marcaj|Ștergere {n} marcaje|Ștergere {n} de marcaje
+@plural	{n} image was left as it was (page {p}: {why}).|{n} images were left as they were (page {p}: {why}, …).	{n} imagine a fost lăsată așa cum era (pagina {p}: {why}).|{n} imagini au fost lăsate așa cum erau (pagina {p}: {why}, …).|{n} de imagini au fost lăsate așa cum erau (pagina {p}: {why}, …).
+@plural	{n} page is not a scan.|{n} pages are not scans.	{n} pagină nu este o scanare.|{n} pagini nu sunt scanări.|{n} de pagini nu sunt scanări.
+document scrollbar width	Wide	Lată

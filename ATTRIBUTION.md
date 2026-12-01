@@ -344,3 +344,11 @@ ko, nl, pl, pt-br, ru, sr-latn, tr, uk, vi, zh-hans and zh-hant (sr.tsv became s
 They were written with a coding agent from the plain meaning of the English (the tool was
 not recorded); no native-speaker review has been recorded. Other locales have no rows for
 these keys yet.
+
+## ADD PDF: completing Romanian (ADD Individual Solutions Ltd's fork)
+
+ADD Individual Solutions Ltd added the 1,161 rows `locales/ro/add-pdf.tsv` lacked for ADD PDF 0.22
+(ADD's renamed fork of PdfCraft), including its own Feedback and Help and feedback labels. Written
+with Claude (Anthropic) as an AI contributor from the plain meaning of the English, in formal address
+with ș and ț; not yet reviewed line by line by a native speaker. No other product's localisation was
+consulted. Existing rows and their credits are unchanged.
