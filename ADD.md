@@ -9,8 +9,9 @@ and so on, with the same rules as the apps), plus ADD's own rows. An ADD app pin
 such a branch in its `craft-i18n.rev`.
 
 - `add-apps-e56d262`: upstream e56d26244bbac099bfd42e23fb12f78a4be418a7, plus a complete Romanian
-  catalog for ADD Photo (`locales/ro/add-photo.tsv`) and, since 2026-12-01, for ADD PDF
-  (`locales/ro/add-pdf.tsv`, the strings of ADD PDF 0.22).
+  catalog for ADD Photo (`locales/ro/add-photo.tsv`), since 2026-12-01 for ADD PDF
+  (`locales/ro/add-pdf.tsv`, the strings of ADD PDF 0.22) and, since 2026-12-02, for ADD Ani
+  (`locales/ro/add-ani.tsv`, the strings of ADD Ani 0.3.0).
 
 The translations stay MIT OR Apache-2.0, Copyright (c) 2026 ArtCraft Team and the craft-i18n
 contributors; ADD's changes are Copyright (c) 2026 ADD Individual Solutions Ltd under the same
