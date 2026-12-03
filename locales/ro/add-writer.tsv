@@ -63,6 +63,7 @@
 	About ADD Writer	Despre ADD Writer
 	Above Chart	Deasupra graficului
 	Above the item	Deasupra elementului
+	Above/below	Deasupra/dedesubt
 	Absolute value cases	Valoare absolută pe cazuri
 	Accent	Accent
 	Accent Gradient	Gradient accent
@@ -71,6 +72,8 @@
 	Accents	Accente
 	Accept	Acceptă
 	Accept All Changes	Acceptă toate modificările
+	Accept All Changes and Stop Tracking	Acceptă toate modificările și oprește urmărirea
+	Accept and Move to Next	Acceptă și treci la următoarea
 	Accept This Change	Acceptă această modificare
 	Accessed on	Accesat la
 	Accessibility	Accesibilitate
@@ -122,6 +125,7 @@
 	Advanced	Avansat
 	Advanced Find	Căutare avansată
 	Advanced Find…	Căutare avansată…
+	Advanced Properties…	Proprietăți avansate…
 	After:	După:
 	Agents	Agenți
 	Agents connected to ADD Writer can show you messages through the Assistant. Muted, they're told you'd rather not.	Agenții conectați la ADD Writer vă pot afișa mesaje prin Asistent. Dacă le dezactivați mesajele, li se spune că preferați să nu fiți deranjat.
@@ -199,6 +203,7 @@
 	Apply Styles	Aplicare stiluri
 	Apply to:	Aplicați la:
 	Arabic	Arabă
+numerals	Arabic	Arabe
 	Arch Down	Arc în jos
 	Arch Up	Arc în sus
 	Area	Arie
@@ -226,6 +231,7 @@
 	Author	Autor
 	Auto	Automat
 	Auto ({percent}%)	Automat ({percent}%)
+	Auto orientation	Orientare automată
 	AutoCorrect	Corectare automată
 	AutoCorrect Options	Opțiuni de corectare automată
 	AutoFit	Potrivire automată
@@ -244,6 +250,8 @@
 	Automatic numbered lists	Liste numerotate automate
 	Automatic Table 1 (3 levels)	Tabel automat 1 (3 niveluri)
 	Automatic Table 2 (2 levels)	Tabel automat 2 (2 niveluri)
+	Automatically add words to list (First Letter)	Adaugă automat cuvintele în listă (Prima literă)
+	Automatically add words to list (INitial CAps)	Adaugă automat cuvintele în listă (DOuă MAjuscule inițiale)
 	Automatically hyphenate document	Silabisire automată a documentului
 	Automatically Update Document Styles	Actualizați automat stilurile documentului
 	Automatically update document styles	Actualizați automat stilurile documentului
@@ -302,6 +310,9 @@
 	Book title	Titlul cărții
 	Bookmark	Marcaj
 	Bookmark name:	Nume marcaj:
+	Bookmark text	Textul marcajului
+	Bookmarks	Marcaje
+	Border	Bordură
 	Border lines	Linii de bordură
 	Border Painter	Pensulă pentru borduri
 	Border\nPainter	Pensulă\npentru borduri
@@ -328,6 +339,8 @@
 	Break Link	Întrerupere legătură
 	Breaks	Întreruperi
 	Breve	Breve
+	Brighter +20%	Mai luminos +20%
+	Brightness, contrast and sharpness	Luminozitate, contrast și claritate
 	Bring Forward	Aducere în față
 	Browse in ADD Writer…	Răsfoire în ADD Writer…
 	Browse…	Răsfoire…
@@ -430,11 +443,14 @@
 	Check Box Content Control	Control de conținut casetă de selectare
 	Check Compatibility	Verificare compatibilitate
 	Check for Errors	Căutare erori
+	Check for Updates	Căutare actualizări
+	Check for\nUpdates…	Căutare\nactualizări…
 	Check Spelling as You Type	Verificare ortografie pe măsură ce scrieți
 	Check spelling as you type	Verificați ortografia pe măsură ce scrieți
 	Check\nAccessibility	Verificare\naccesibilitate
 	Checked styles are allowed:	Stilurile bifate sunt permise:
 	Checked symbol	Simbol bifat
+	Checking for updates…	Se caută actualizări…
 	Chevron Down	Chevron în jos
 	Chevron Up	Chevron în sus
 	Chicago	Chicago
@@ -470,6 +486,7 @@
 	Clipboard Items	Elementele clipboardului
 	Clipboard Pane	Panou clipboard
 	Close	Închidere
+	Close Document	Închidere document
 	Close Equation	Închidere ecuație
 	Close Header and Footer	Închidere antet și subsol
 	Close Outline View	Închidere vizualizare structură
@@ -543,7 +560,9 @@
 	Content Control Properties	Proprietăți control de conținut
 	Contents can't be edited	Conținutul nu poate fi editat
 	Context	Context
+numerals	Context	După context
 	Continue from previous section	Continuare din secțiunea anterioară
+	Continue without restoring	Continuați fără restaurare
 	Continuous	Continuu
 	Continuous numbering	Numerotare continuă
 	Contour Integral	Integrală pe contur
@@ -582,6 +601,7 @@
 	Couldn't download {name}: {error}	Nu s-a putut descărca {name}: {error}
 	Couldn't make ADD Writer the default: {error}	Nu s-a putut seta ADD Writer ca implicit: {error}
 	Couldn't open {path}: {error}	Nu s-a putut deschide {path}: {error}
+	Couldn't save {name}, so it is still open and nothing was lost: {error}	Nu s-a putut salva {name}, deci rămâne deschis și nimic nu s-a pierdut: {error}
 	Count by:	Numărare după:
 	Count words in text boxes and notes	Numără cuvintele din casetele de text și din note
 	Country	Țară
@@ -597,12 +617,14 @@
 	Create Source	Creare sursă
 	Croatian	Croată
 	Crop	Decupare
+	Crop on the page works on unturned pictures: set Rotation to 0° first, or use the crop boxes	Decuparea pe pagină funcționează la imaginile nerotite: setați mai întâi Rotația la 0° sau folosiți casetele de decupare
 	Cross-reference	Referință încrucișată
 	Cross-reference:	Referință încrucișată:
 	Cube Root	Rădăcină cubică
 	Current	Curent
 	Current - Linear	Curent - liniar
 	Current - Professional	Curent - profesional
+	Current Document	Documentul curent
 	Current page	Pagina curentă
 	Current Position	Poziția curentă
 	Current record	Înregistrarea curentă
@@ -634,6 +656,7 @@
 	Dark page (white text on black)	Pagină întunecată (text alb pe negru)
 	Dark Variations	Variante întunecate
 	Dark with Shadow	Întunecat cu umbră
+	Darker −20%	Mai întunecat −20%
 	Darkroom	Cameră obscură
 	Dashed	Întreruptă
 	Data	Date
@@ -710,6 +733,9 @@
 	Direction	Direcție
 	Direction:	Direcție:
 	Directory	Director
+	Discard	Elimină
+	Discard the recovery copy of {name}?	Eliminați copia de recuperare pentru {name}?
+	Discard…	Eliminare…
 	Discord	Discord
 	Discord community	Comunitatea Discord
 	Display	Afișare
@@ -728,6 +754,8 @@
 	DO NOT COPY	NU COPIA
 	Do Not Show in TOC	Nu afișa în cuprins
 	Do you want to save changes to {name}?	Vrei să salvezi modificările din {name}?
+	Dock Left	Andocare la stânga
+	Dock Right	Andocare la dreapta
 	Document	Document
 	Document End	Sfârșitul documentului
 	Document Formatting	Formatarea documentului
@@ -860,6 +888,7 @@
 	Enter formatting for number:	Introduceți formatarea pentru număr:
 	Enter in Equation	Enter în ecuație
 	Enter page number:	Introduceți numărul paginii:
+	Entire caption	Întreaga legendă
 	Entry marked.	Intrare marcată.
 	Envelope #10	Plic nr. 10
 	Envelope #10   4.12" × 9.50"	Plic nr. 10   4,12" × 9,50"
@@ -889,7 +918,7 @@
 	Even Page	Pagină pară
 	Even pages only	Doar paginile pare
 	Every change is recorded as a tracked change.	Fiecare modificare este înregistrată ca modificare urmărită.
-	Every command is available to scripts and AI agents: run `add-writer-cli mcp` for an MCP server, or start the app with `--control <port>` for the JSON control channel.	Fiecare comandă este disponibilă pentru scripturi și agenți AI: rulează `add-writer-cli mcp` pentru un server MCP sau pornește aplicația cu `--control <port>` pentru canalul de control JSON.
+	Every command is available to scripts and AI agents: run `add-writer-cli mcp` for an MCP server, or start the app with `--control <port>` for the JSON control channel.	Fiecare comandă este disponibilă pentru scripturi și agenți AI: rulați `add-writer-cli mcp` pentru un server MCP sau porniți aplicația cu `--control <port>` pentru canalul de control JSON.
 	Every field needs a name.	Fiecare câmp are nevoie de un nume.
 	Everyone	Toată lumea
 	Exactly	Exact
@@ -968,6 +997,7 @@
 	Fixed Column Width	Lățime fixă a coloanei
 	Flip Horizontal	Răsturnare orizontală
 	Flip Vertical	Răsturnare verticală
+	Float	Flotant
 	Floor	Parte întreagă inferioară
 	Focus	Focalizare
 	Follow number with:	După număr urmează:
@@ -1010,6 +1040,7 @@
 	Forward	Redirecționare
 	Fraction	Fracție
 	Fractions (1/2) as fraction characters (½)	Fracțiile (1/2) ca și caractere de fracție (½)
+	Frames and effects	Cadre și efecte
 	French (France)	Franceză (Franța)
 	From Bottom Left Corner	Din colțul din stânga jos
 	From Bottom Right Corner	Din colțul din dreapta jos
@@ -1021,6 +1052,7 @@
 	From {name}	De la {name}
 	From:	De la:
 	Full page of the same label	Pagină întreagă cu aceeași etichetă
+	Full Saturation 100%	Saturație completă 100%
 	Full Screen	Ecran complet
 	Full Screen View	Vizualizare ecran complet
 	Full\nScreen	Ecran\nîntreg
@@ -1054,6 +1086,7 @@
 	Gradient stops	Puncte de degrade
 	Graphic	Grafic
 	Grave	Accent grav
+	Gray 0%	Tonuri de gri 0%
 	Grayscale	Tonuri de gri
 	Greater than	Mai mare decât
 	Greater than or equal	Mai mare sau egal
@@ -1112,6 +1145,7 @@
 	Highlight\nMerge Fields	Evidențiere\ncâmpuri de îmbinare
 	Highlighter	Marker
 	Hindi	Hindi
+numerals	Hindi	Hindi
 	Hollow	Gol
 	Home	Pornire
 	Home folder	Folder personal
@@ -1158,6 +1192,8 @@
 	Immersive	Imersiv
 	Immersive Reader	Cititor imersiv
 	Immersive\nReader	Cititor\nimersiv
+	Imported 1 source	S-a importat 1 sursă
+	Imported {n} sources	S-au importat {n} surse
 	Import…	Import…
 	In Default apps, choose ADD Writer for the document types you want it to open.	În Aplicații implicite, alegeți ADD Writer pentru tipurile de documente pe care doriți să le deschidă.
 	In equations, typing a name after a backslash replaces it with its symbol.	În ecuații, dacă scrieți un nume după o bară oblică inversă, acesta este înlocuit cu simbolul său.
@@ -1290,6 +1326,7 @@
 	Join the ArtCraft community on Discord	Alăturați-vă comunității ArtCraft pe Discord
 	Join us on Discord: discord.gg/artcraft	Alăturați-vă nouă pe Discord: discord.gg/artcraft
 	Journal	Jurnal
+	Journal article	Articol de jurnal
 	Justification	Aliniere
 	Justification of a display equation	Alinierea unei ecuații afișate
 	Justified	Aliniat stânga-dreapta
@@ -1356,6 +1393,7 @@
 	Legal   8.50" × 14.00"	Legal   8,50" × 14,00"
 	Legal style numbering	Numerotare în stil juridic
 	Legend	Legendă
+	Less Contrast −20%	Contrast mai mic −20%
 	Less than	Mai mic decât
 	Less than or equal	Mai mic sau egal
 	Letter	Scrisoare
@@ -1442,6 +1480,7 @@ template	Letter	Scrisoare
 	Loaded {count} system fonts.	S-au încărcat {count} fonturi de sistem.
 	Local font access is not supported by your browser.	Browserul dvs. nu acceptă accesul la fonturile locale.
 	Local font access was denied.	Accesul la fonturile locale a fost refuzat.
+	Local recovery is unavailable or still loading.	Recuperarea locală nu este disponibilă sau încă se încarcă.
 	Location	Locație
 	Location: {path}	Locație: {path}
 	Lock aspect ratio	Blochează raportul de aspect
@@ -1530,6 +1569,7 @@ template	Letter	Scrisoare
 	More Colors…	Mai multe culori…
 	More Columns…	Mai multe coloane…
 	More Commands…	Mai multe comenzi…
+	More Contrast +20%	Contrast mai mare +20%
 	More Gradients…	Mai multe degradeuri…
 	More Paper Sizes…	Mai multe dimensiuni de hârtie…
 	More Symbols…	Mai multe simboluri…
@@ -1539,6 +1579,7 @@ template	Letter	Scrisoare
 	Move Down	Mutare în jos
 	Move in Equation	Mutare în ecuație
 	Move or Resize	Mutare sau redimensionare
+	Move Pane: {title}	Mutare panou: {title}
 	Move Paragraph Down	Mutare paragraf în jos
 	Move Paragraph Up	Mutare paragraf în sus
 	Move Past Citation	Mutare după citare
@@ -1557,6 +1598,7 @@ template	Letter	Scrisoare
 	Multilevel List Library	Bibliotecă de liste pe mai multe niveluri
 	Multiple Pages	Mai multe pagini
 	Mute agent messages	Dezactivare mesaje de la agenți
+	Muted 50%	Culori estompate 50%
 	My list has	Lista mea are
 	Name	Nume
 	Name (A–Z)	Nume (A–Z)
@@ -1631,10 +1673,13 @@ template	Letter	Scrisoare
 	No limit	Fără limită
 	No Markup	Fără marcaj
 	No model credits were built into this copy.	Această copie nu include mențiuni despre modele.
+	No new sources in that file	Nicio sursă nouă în acel fișier
 	No Outline	Fără contur
 	No Paragraph Space	Fără spațiu între paragrafe
 	No printers found. Configure a system printer or export a PDF.	Nu s-au găsit imprimante. Configurează o imprimantă de sistem sau exportă un PDF.
+	No recovery copies.	Nicio copie de recuperare.
 	No Reflection	Fără reflexie
+	No Scaling	Fără scalare
 	No Shadow	Fără umbră
 	No Soft Edges	Fără margini estompate
 	No sources yet.	Nicio sursă încă.
@@ -1674,6 +1719,7 @@ template	Letter	Scrisoare
 	Nothing	Nimic
 	Nothing collected yet. Items you copy or cut appear here.	Nimic colectat încă. Elementele pe care le copiezi sau le tai apar aici.
 	nothing is selected	nimic nu este selectat
+	Nothing of this type in the document.	Nimic de acest tip în document.
 	Now used by {command}	Folosit acum de {command}
 	Nudge	Deplasare fină
 	Num Occurrences	Număr de apariții
@@ -1730,6 +1776,7 @@ template	Letter	Scrisoare
 	Only form fields can be filled in.	Se pot completa doar câmpurile de formular.
 	only in Outline view	doar în vizualizarea Schiță
 	Only in this document	Doar în acest document
+	Only label and number	Doar eticheta și numărul
 	Only the allowed styles can be applied.	Se pot aplica doar stilurile permise.
 	Only web (http, https) and email (mailto) links can be followed	Se pot urma doar linkurile web (http, https) și de e-mail (mailto)
 	Open	Deschidere
@@ -1784,11 +1831,13 @@ template	Letter	Scrisoare
 	Page break before	Salt la pagină nouă înainte
 	Page Breaks	Întreruperi de pagină
 	Page Color	Culoare pagină
+	Page color	Culoarea paginii
 	Page display	Afișare pagini
 	Page Down	Pagină în jos
 	Page image (*.png)	Imagine pagină (*.png)
 	Page Movement	Deplasare pe pagini
 	Page Number	Număr de pagină
+	Page number	Număr de pagină
 	Page Number Format	Format număr de pagină
 	Page number style	Stil număr de pagină
 	Page numbering	Numerotare pagini
@@ -1808,6 +1857,7 @@ template	Letter	Scrisoare
 	Pages	Pagini
 	Pages like 1-3, 5	Pagini precum 1-3, 5
 	Pages of bookmark:	Paginile marcajului:
+	Pane Options	Opțiuni panou
 	Paper	Hârtie
 	Paper size:	Dimensiune hârtie:
 	Paragraph	Paragraf
@@ -1859,9 +1909,11 @@ template	Letter	Scrisoare
 	Pick a field from the list	Alegeți un câmp din listă
 	Picture	Imagine
 	Picture Border	Bordură imagine
+	Picture border	Bordura imaginii
 	Picture Content Control	Control de conținut imagine
 	Picture Format	Format imagine
 	Picture Styles	Stiluri de imagine
+	Picture transparency	Transparența imaginii
 	Pictures	Imagini
 	Pie	Plăcintă
 	Place in This Document	Plasare în acest document
@@ -1964,6 +2016,7 @@ template	Letter	Scrisoare
 	Reading Highlight	Evidențiere la citire
 	Reading Line Spacing	Spațierea rândurilor la citire
 	Reading Mode	Mod de citire
+	Reading Page Color	Culoarea paginii la citire
 	Reading Speed	Viteză de citire
 	Reading Text Size	Dimensiunea textului la citire
 	Reads the clipboard's rich text and keeps its formatting.	Citește textul îmbogățit din clipboard și păstrează formatarea.
@@ -1981,7 +2034,10 @@ template	Letter	Scrisoare
 	Recolor Selected Ink	Recolorare cerneală selectată
 	Record Macro	Înregistrare macrocomandă
 	Recover	Recuperare
+	Recover documents	Recuperare documente
 	Recover Unsaved Documents	Recuperare documente nesalvate
+	Recovery copy	Copie de recuperare
+	Recovery is disabled while this document has a password.	Recuperarea este dezactivată cât timp documentul are o parolă.
 	Rectangle	Dreptunghi
 	Rectangular	Dreptunghiular
 	Red:	Roșu:
@@ -1998,6 +2054,8 @@ template	Letter	Scrisoare
 	Regular expressions	Expresii regulate
 	Reject	Respingere
 	Reject All Changes	Respingere toate modificările
+	Reject All Changes and Stop Tracking	Respinge toate modificările și oprește urmărirea
+	Reject and Move to Next	Respinge și treci la următoarea
 	Reject Change	Respingere modificare
 	Relationship	Relație
 	Relative to original picture size	Relativ la dimensiunea originală a imaginii
@@ -2060,6 +2118,7 @@ template	Letter	Scrisoare
 	Reset to Normal	Resetare la Normal
 	Reset\nGraphic	Resetare\ngrafică
 	Reset…	Resetare…
+	Resize Pane	Redimensionare panou
 	Resize Table by Dragging	Redimensionare tabel prin tragere
 	Resolve	Rezolvare
 	Resolved	Rezolvat
@@ -2067,6 +2126,8 @@ template	Letter	Scrisoare
 	Restart Each Page	Repornire pe fiecare pagină
 	Restart Each Section	Repornire în fiecare secțiune
 	Restart list after:	Repornește lista după:
+	Restore	Restaurare
+	Restore opens an unsaved copy. Your original file stays unchanged.	Restaurarea deschide o copie nesalvată. Fișierul original rămâne neschimbat.
 	Restrict Editing	Restricționare editare
 	Restrict\nEditing	Restricționare\neditare
 	Result	Rezultat
@@ -2114,6 +2175,7 @@ template	Letter	Scrisoare
 	Rotate with shape	Rotire odată cu forma
 	Rotation	Rotire
 	Rotation:	Rotire:
+	Rounded	Rotunjit
 	Rounded Rectangle	Dreptunghi cu colțuri rotunjite
 	Row	Rând
 	Row:	Rând:
@@ -2126,6 +2188,7 @@ template	Letter	Scrisoare
 	Résumé	CV
 	SAMPLE	EȘANTION
 	Sat:	Sâm:
+	Saturation and recolor	Saturație și recolorare
 	Save	Salvare
 	Save a copy in another format. Printing goes through a PDF you can print from any viewer.	Salvează o copie în alt format. Imprimarea trece printr-un PDF pe care îl puteți imprima din orice vizualizator.
 	Save As	Salvare ca
@@ -2143,6 +2206,8 @@ template	Letter	Scrisoare
 	Sayings:	Replici:
 	Scale	Scară
 	Scale Drawing	Desen la scară
+	Scale Font Sizes	Scalare dimensiuni font
+	Scale to paper size	Scalare la dimensiunea hârtiei
 	Scatter	Dispersie
 	Script	Script
 	Scripts	Scripturi
@@ -2174,6 +2239,7 @@ template	Letter	Scrisoare
 	select a picture first	selectați mai întâi o imagine
 	select a picture or shape first	selectează mai întâi o imagine sau o formă
 	Select a picture, shape, chart or table to describe it.	Selectați o imagine, o formă, un grafic sau un tabel pentru a-l descrie.
+	Select a place in this document:	Selectați un loc din acest document:
 	Select a printer	Selectați o imprimantă
 	select a shape first	selectați mai întâi o formă
 	Select a shape, text box or drawing canvas to format its fill.	Selectați o formă, o casetă de text sau un canvas de desen pentru a-i formata umplerea.
@@ -2213,7 +2279,9 @@ template	Letter	Scrisoare
 	Sentence	Propoziție
 	Sentence case.	Majusculă la începutul propoziției.
 	Separate text at	Separă textul la
+	Separate text with	Separați textul cu
 	Separator:	Separator:
+	Sepia	Sepia
 	Sequence name:	Numele secvenței:
 	Serbian (Cyrillic)	Sârbă (chirilică)
 	Serbian (Latin)	Sârbă (latină)
@@ -2244,6 +2312,7 @@ template	Letter	Scrisoare
 	Shape Styles	Stiluri de formă
 	Shapes	Forme
 	Share	Partajare
+	Sharpen	Mărire claritate
 	Shift+Tab	Shift+Tab
 	Shipping labels	Etichete de expediere
 	Shortcut key:	Tastă de scurtătură:
@@ -2308,6 +2377,7 @@ template	Letter	Scrisoare
 	Side\nto Side	Dintr-o parte\nîn alta
 	Sides of a right triangle	Laturile unui triunghi dreptunghic
 	Signature Line	Linie de semnătură
+	Simple Frame	Cadru simplu
 	Sine and cosine series of f(x)	Seria sinus și cosinus a lui f(x)
 	Sine Function	Funcția sinus
 	Sine theta	Sinus theta
@@ -2348,8 +2418,10 @@ template	Letter	Scrisoare
 	SmartArt Styles	Stiluri SmartArt
 	Smooth scrolling and zooming, and menus and buttons that fade in. Off shows every change at once.	Derulare și zoom lin, cu meniuri și butoane care apar treptat. Dezactivat afișează fiecare schimbare imediat.
 	Soft	Moale
+	Soft Edge	Margine estompată
 	Soft Edges	Margini estompate
 	Soft Glow	Strălucire ușoară
+	Soften	Reducere claritate
 	Solid Accent	Accent plin
 	Solid fill	Umplere uniformă
 	Sometimes	Uneori
@@ -2373,8 +2445,10 @@ template	Letter	Scrisoare
 	Spacing	Spațiere
 	Spacing (pt):	Spațiere (pt):
 	Spacing:	Spațiere:
+	Spanish (Latin America)	Spaniolă (America Latină)
 	Spanish (Mexico)	Spaniolă (Mexic)
 	Spanish (Spain)	Spaniolă (Spania)
+	Spanish (Uruguay)	Spaniolă (Uruguay)
 	Sparse Matrices	Matrice rare
 	Special	Special
 	Special Characters	Caractere speciale
@@ -2384,6 +2458,7 @@ template	Letter	Scrisoare
 	Spelling	Ortografie
 	Spelling & Grammar	Ortografie și gramatică
 	Spelling &\nGrammar	Ortografie și\ngramatică
+	Spelling and grammar are checked in English (United States).	Ortografia și gramatica sunt verificate în engleză (Statele Unite).
 	Spelling and grammar are checked in {language}.	Limba de verificare a ortografiei și gramaticii: {language}.
 	Spelling Suggestions	Sugestii de ortografie
 	Spike	Spike
@@ -2439,6 +2514,7 @@ template	Letter	Scrisoare
 	Style: {style}	Stil: {style}
 	Styles	Stiluri
 	Styles Pane	Panou stiluri
+	Styles Pane Position	Poziția panoului Stiluri
 	Styles:	Stiluri:
 	Subentry:	Subintrare:
 	Subject	Subiect
@@ -2471,11 +2547,14 @@ template	Letter	Scrisoare
 	Swap footnotes and endnotes	Schimbă între ele notele de subsol și notele de final
 	Swedish	Suedeză
 	Switch Modes	Schimbare mod
+	Switch Windows	Schimbare ferestre
 	Switch\nModes	Schimbare\nmod
+	Switch\nWindows	Schimbare\nferestre
 	Symbol	Simbol
 	Symbols	Simboluri
 	Synonyms	Sinonime
 	System	Sistem
+numerals	System	După sistem
 	Tab	Tab
 	Tab Character	Caracter de tabulare
 	Tab character	Caracter de tabulare
@@ -2555,6 +2634,7 @@ template	Letter	Scrisoare
 	The measurement must be between {min} and {max}.	Măsura trebuie să fie între {min} și {max}.
 	The new style takes the formatting of the current paragraph.	Stilul nou preia formatarea paragrafului curent.
 	The Normal template couldn't be read, so this document uses ADD Writer's built-in formatting.	Șablonul „Normală” nu a putut fi citit, așa că acest document folosește formatarea încorporată a ADD Writer.
+	The number must be a divisor of {max}.	Numărul trebuie să fie un divizor al lui {max}.
 	The number must be between 1 and {max}.	Numărul trebuie să fie între 1 și {max}.
 	the paragraph is empty	paragraful este gol
 	the paragraph starts with a space	paragraful începe cu un spațiu
@@ -2564,6 +2644,7 @@ template	Letter	Scrisoare
 	The printer, two-sided printing and pages per sheet are chosen in that dialog.	Imprimanta, imprimarea față-verso și numărul de pagini pe foaie se aleg în acel dialog.
 	The recipient-list field that fills each part of an address block and greeting line.	Câmpul din lista de destinatari care completează fiecare parte a unui bloc de adresă și a unui rând de salut.
 	The spelling and grammar check is complete.	Verificarea ortografiei și a gramaticii s-a terminat.
+	The spelling dictionary for {language} couldn't be read, so it isn't checked. File: {file}. Reason: {reason}	Dicționarul ortografic pentru {language} nu a putut fi citit, deci limba nu este verificată. Fișier: {file}. Motiv: {reason}
 	the Spike is empty	spike-ul este gol
 	The system file dialog isn't available, so ADD Writer shows its own. To get the system dialog, install a file chooser portal (such as xdg-desktop-portal-gtk) or zenity.	Dialogul de fișiere al sistemului nu este disponibil, așa că ADD Writer îl afișează pe al lui. Pentru a obține dialogul sistemului, instalați un portal de selectare a fișierelor (cum ar fi xdg-desktop-portal-gtk) sau zenity.
 	The text at the insertion point is marked Do not check spelling or grammar.	Textul de la punctul de inserare este marcat: Nu verifica ortografia și gramatica.
@@ -2582,7 +2663,10 @@ template	Letter	Scrisoare
 	These merge fields aren't in the recipient list:	Aceste câmpuri de îmbinare nu sunt în lista de destinatari:
 	These settings will be used for new documents.	Aceste setări vor fi folosite pentru documentele noi.
 	Thick	Groasă
+	Thick Frame	Cadru gros
 	Thickness	Grosime
+	Thin	Subțire
+	This cannot be undone. Your original file stays unchanged.	Această acțiune nu poate fi anulată. Fișierul original rămâne neschimbat.
 	this chart was made in another program: ADD Writer shows it but can't edit it	această diagramă a fost creată în alt program: ADD Writer o afișează, dar nu o poate edita
 	This document	Acest document
 	This document has no bookmarks.	Acest document nu are marcaje.
@@ -2627,6 +2711,7 @@ preview	Title	Titlu
 	Top Left Cell	Celula din stânga sus
 	Top Margin	Margine sus
 	Top of Page	Începutul paginii
+	Top of the Document	Începutul documentului
 	Top Right Cell	Celula din dreapta sus
 	Top:	Sus:
 	Total	Total
@@ -2750,11 +2835,13 @@ preview	Title	Titlu
 	Vertical Dots	Puncte verticale
 	View	Vizualizare
 	View Alt Text…	Vizualizare text alternativ…
+	View and edit the document's custom properties.	Vizualizați și editați proprietățile particularizate ale documentului.
 	View Gridlines	Vizualizare linii de grilă
 	View State	Vizualizare stare
 	View › Focus hides everything but your words. I'll wait outside.	Vizualizare › Focalizare ascunde totul în afară de cuvintele dumneavoastră. Vă aștept afară.
 	Views	Vizualizări
 	Visual effects	Efecte vizuale
+	Vivid 200%	Culori vii 200%
 	Voice	Voce
 	Volume	Volum
 	Volume Integral	Integrală de volum
@@ -2809,6 +2896,7 @@ preview	Title	Titlu
 	Word Left	Cuvânt la stânga
 	Word level	Nivel cuvânt
 	Word Right	Cuvânt la dreapta
+	Word sources	Surse din Word
 	Word XML Document (*.xml)	Document XML Word (*.xml)
 	WordArt	WordArt
 	WordArt Styles	Stiluri WordArt
@@ -2856,11 +2944,13 @@ preview	Title	Titlu
 	{key} turns the selected text into a link.	{key} transformă textul selectat într-un link.
 	{key}+Click to follow link	{key}+clic pentru a urma linkul
 	{kind}, {columns} × {rows}, {size} ({paper})	{kind}, {columns} × {rows}, {size} ({paper})
+	{language} (dictionary unreadable)	{language} (dicționarul nu poate fi citit)
 	{language} (no dictionary)	{language} (fără dicționar)
 	{language} is now the document's default language.	{language} este acum limba implicită a documentului.
 	{language}: no dictionary found	{language}: nu s-a găsit niciun dicționar
 	{language}: ADD Writer doesn't check spelling or grammar in this language yet.	{language}: ADD Writer nu verifică încă ortografia și gramatica în această limbă.
 	{language}: {file}	{language}: {file}
+	{language}: {file} (unreadable: {reason})	{language}: {file} (nu poate fi citit: {reason})
 	{names} and {n} more	{names} și încă {n}
 	{name}   {height} × {width} in	{name}   {height} × {width} in
 	{name}   {height} × {width} mm	{name}   {height} × {width} mm
@@ -2871,6 +2961,7 @@ preview	Title	Titlu
 	{n} entries marked.	{n} intrări marcate.
 	{n} lines	{n} rânduri
 	{n} pt	{n} pt
+	{paper}   {width} × {height}	{paper}   {width} × {height}
 	{selected} of {words} words	{selected} din {words} cuvinte
 	{size} pt	{size} pt
 	{width} × {height} mm	{width} × {height} mm
