@@ -3111,3 +3111,577 @@ preview	Title	Titlu
 @msg	a diagram holds at most {MAX_ITEMS} items	o diagramă poate conține cel mult {MAX_ITEMS} elemente
 @msg	unknown decorative text style `{id}`	stil de text decorativ necunoscut `{id}`
 	select a shape or decorative text first	selectați mai întâi o formă sau un text decorativ
+	+Bin	+Bin
+	+LOC	+LOC
+	1.5 lines	1,5 rânduri
+	3D Models	Modele 3D
+	@{login}: {prs}, {commits}, +{added} / −{deleted} lines (Δ {delta}), +{binAdded} / −{binDeleted} binary assets, {first} – {last}	@{login}: {prs}, {commits}, linii: +{added} / −{deleted} (Δ {delta}), resurse binare: +{binAdded} / −{binDeleted}, {first} – {last}
+	A ( needs a closing )	O paranteză ( are nevoie de o paranteză de închidere )
+	A ) has no ( before it	O paranteză ) nu are o paranteză ( înaintea ei
+	A [ needs a closing ]	O paranteză [ are nevoie de o paranteză de închidere ]
+	A \\ must be followed by a character it can escape	Un \\ trebuie să fie urmat de un caracter căruia îi poate aplica escape
+	A custom-word dictionary file (.dic or plain text) used in conjunction with the main dictionary. Empty uses custom-dictionary.txt.	Un fișier de dicționar cu cuvinte personalizate (.dic sau text simplu), folosit împreună cu dicționarul principal. Dacă este gol, se folosește custom-dictionary.txt.
+	A free, open-source word processor written from scratch in Rust.\nADD Individual Solutions Ltd's version of WordCraft by the ArtCraft team.	Un procesor de text gratuit și open-source, scris de la zero în Rust.\nVersiunea ADD Individual Solutions Ltd a WordCraft, creat de echipa ArtCraft.
+	A group name must be a word, used once	Un nume de grup trebuie să fie un cuvânt, folosit o singură dată
+	A number between {low} and {high} is required. Closest value inserted.	Este necesar un număr între {low} și {high}. S-a introdus cea mai apropiată valoare.
+	A range of a [ ] class must go up, as in [a-z]	Un interval dintr-o clasă [ ] trebuie să fie crescător, ca în [a-z]
+	A repeat count is a number, a number and a comma, or two numbers with the first not above the second	Un număr de repetări este un număr, un număr și o virgulă, sau două numere cu primul nu mai mare decât al doilea
+	A value between {low} and {high} is required. Closest value inserted.	Este necesară o valoare între {low} și {high}. S-a introdus cea mai apropiată valoare.
+	About {app}	Despre {app}
+	Accessibility findings	Constatări de accesibilitate
+	Actions	Acțiuni
+	Add Blank Paragraphs Between	Adăugare paragrafe goale între paragrafe
+	Add Note	Adăugare notă
+	Add/Edit Bibliography	Adăugare/editare bibliografie
+	Add/Edit Citation	Adăugare/editare citare
+	After	După
+	After text	După text
+	All Classes	Toate clasele
+	All Scripts	Toate scrierile
+	All done. We made {n} replacements.	Gata. Înlocuiri efectuate: {n}.
+	All releases are listed at	Toate versiunile sunt listate la
+	An integer between {low} and {high} is required. Closest value inserted.	Este necesar un număr întreg între {low} și {high}. S-a introdus cea mai apropiată valoare.
+	An opening brace needs a closing brace	O acoladă de deschidere are nevoie de o acoladă de închidere
+	An opening bracket needs a closing bracket	O paranteză dreaptă de deschidere are nevoie de o paranteză dreaptă de închidere
+	Any Kind	Orice tip
+	Any Number of Characters	Orice număr de caractere
+	Any Single Character	Un singur caracter oarecare
+	Applies the next time ADD Writer starts.	Se aplică la următoarea pornire a ADD Writer.
+	Arrange All	Aranjare tot
+	At	La
+	Auto-Collapse Iconic Panels	Restrângere automată a panourilor de pictograme
+	B4 (JIS)	B4 (JIS)
+	B5 (JIS)	B5 (JIS)
+	Back	Înapoi
+	Back-references (\\1) work in Replace with, not in Find what	Referințele inverse (\\1) funcționează în „Înlocuiește cu”, nu în „Căutați”
+	Back-references and look-around are not supported	Referințele inverse și look-around nu sunt acceptate
+	Before	Înainte
+	Before text	Înainte de text
+	Blackletter	Gotică
+	Block Authors	Bloc de autori
+	Blue	Albastru
+	Bookmark:	Marcaj:
+	Borders:	Borduri:
+	Bottom left	Jos stânga
+	Bottom right	Jos dreapta
+	By	După
+	Cannot auto-update this installation type. Please download manually.	Acest tip de instalare nu se poate actualiza automat. Descărcați manual.
+	Case-sensitive	Sensibil la majuscule/minuscule
+	Centimetres	Centimetri
+	Change view	Schimbare vizualizare
+	Characters per line	Caractere pe rând
+	Chart data	Date grafic
+	Chart types	Tipuri de grafic
+	Check Again	Verificare din nou
+	Check Now	Căutare acum
+	Choose a workspace	Alegeți un spațiu de lucru
+	Choose…	Alegere…
+	Citation Provider	Furnizor de citări
+	Clear Highlighting	Ștergere evidențiere
+	Clear Similar Fonts	Renunțare la fonturile similare
+	Clear search	Golire căutare
+	Click to sort, drag to move the column. Drag its edge to resize it.	Clic pentru sortare, trageți pentru a muta coloana. Trageți de margine pentru a o redimensiona.
+	Clipped to the layer below	Tăiat la stratul de dedesubt
+	Close\nOutline View	Închidere\nvizualizare structură
+	Close (Esc)	Închidere (Esc)
+	Close panel window	Închidere fereastră de panou
+	Close {name}	Închidere {name}
+	Close {tab}	Închidere {tab}
+	Collapse (Alt-click: all groups)	Restrângere (Alt-clic: toate grupurile)
+	Collapse column to icons	Restrângere coloană la pictograme
+	Collapse the Ribbon	Restrângere panglică
+	Collapse to Icons	Restrângere la pictograme
+	Collapse {row}	Restrângere {row}
+	Content controls	Controale de conținut
+	Context Menu	Meniu contextual
+	Contributors: {contributors} · Commits: {commits}	Contribuitori: {contributors} · Commituri: {commits}
+	Convert Indents to Spaces	Conversie indenturi în spații
+	Convert Line Breaks to Paragraphs	Conversie întreruperi de rând în paragrafe
+	Convert Spaces to Indentation	Conversie spații în indentare
+	Corporate Author	Autor colectiv
+	Couldn't save preferences: {error}. Retrying…	Nu s-au putut salva preferințele: {error}. Se reîncearcă…
+	Counts go up to {max}	Numărul de repetări poate fi cel mult {max}
+	Create New Document from Current State	Creare document nou din starea curentă
+	Create New Snapshot	Creare captură nouă
+	Created	Creat
+	Cross-reference text:	Textul referinței încrucișate:
+	Decorative	Decorativă
+	Default font	Font implicit
+	Degrees	Grade
+	Delete Blank Paragraphs	Ștergere paragrafe goale
+	Delete Blank Paragraphs in the Whole Document	Ștergere paragrafe goale din întregul document
+	Delete Current State	Ștergere stare curentă
+	Delete Previous Sentence	Ștergere propoziție anterioară
+	Density:	Densitate:
+	Description	Descriere
+	Diameter:	Diametru:
+	Dictionary file:	Fișier de dicționar:
+	Dismiss	Închidere
+	Display server:	Server de afișare:
+	Document Fonts	Fonturile documentului
+	Document Preferences	Preferințe document
+	Document Setup	Configurare document
+	Document Tabs	File de documente
+	Document background	Fundalul documentului
+	Document fitted to 1 page (font: -1.0 pt, spacing: 90%).	Documentul a fost potrivit pe 1 pagină (font: -1,0 pt, spațiere: 90%).
+	Don't Replace	Nu înlocui
+	Don't show again	Nu mai afișa
+	Don't show this again	Nu mai afișa acest mesaj
+	Done	Gata
+	Download	Descărcare
+	Download the font. If it comes as a .zip file, unpack it.	Descărcați fontul. Dacă vine ca fișier .zip, dezarhivați-l.
+	E-mail Address	Adresă de e-mail
+	E-mail address:	Adresă de e-mail:
+	Edit	Editare
+	Edit Hyperlink	Editare hyperlink
+	Ellipse	Elipsă
+	Emphasis Mark	Semn de accentuare
+	Enable	Activare
+	End	End
+	Endnote Mark	Semn de notă de final
+	Enter	Enter
+	Equation frame	Cadru de ecuație
+	Error	Eroare
+	Error! Bookmark not defined.	Eroare! Marcajul nu este definit.
+	Error! Reference source not found.	Eroare! Sursa referinței nu a fost găsită.
+	Escape	Escape
+	Executive	Executive
+	Expand (Alt-click: all groups)	Extindere (Alt-clic: toate grupurile)
+	Expand Panels	Extindere panouri
+	Expand column	Extindere coloană
+	Expand {row}	Extindere {row}
+	Eyedropper	Pipetă
+	Facing Pages	Pagini față în față
+	Fast	Rapidă
+	Favorite {row}	Marcare {row} ca favorit
+	Feet	Picioare
+	Files you open show here.	Fișierele pe care le deschideți apar aici.
+	Filter by class	Filtrare după clasă
+	Find options	Opțiuni de căutare
+	Find text	Căutare text
+	Fit\nOne Page	Potrivire\npe o pagină
+	Fit One Page	Potrivire pe o pagină
+	Flat OpenDocument Text (*.fodt)	Text OpenDocument plat (*.fodt)
+	Folder unavailable	Folder indisponibil
+	Font Preview Size	Dimensiune previzualizare font
+	Font Technology	Tehnologie font
+	Font preview: {family}	Previzualizare font: {family}
+	Fonts come with licence terms. Read the publisher's terms on the download page: following them is up to you.	Fonturile vin cu termeni de licență. Citiți termenii editorului pe pagina de descărcare: respectarea lor vă revine dumneavoastră.
+	Footer Margin	Margine subsol
+	Footnote Mark	Semn de notă de subsol
+	Fuchsia	Fucsia
+	Get Add-ins	Obținere suplimente
+	Get the Missing Fonts	Obținere fonturi lipsă
+	GitHub's request limit was reached. Try again later.	S-a atins limita de solicitări a GitHub. Încercați din nou mai târziu.
+	Gray	Gri
+	Green	Verde
+	Grid	Grilă
+	Gutter	Interstițiu
+	Ha	Ha
+	Handwritten	Manuscrisă
+	Hanging	Suspendat
+	Hardness:	Duritate:
+	Header Margin	Margine antet
+	Height	Înălțime
+	Hex color	Culoare hex
+	Hide Font Classes	Ascundere clase de fonturi
+	Hide bar	Ascundere bară
+	Hide styles	Ascundere stiluri
+	Highlight All	Evidențiere totală
+	Highlight click	Evidențiere la clic
+	History	Istoric
+	History Brush Source	Sursă pensulă istoric
+	Hold {chord}	Țineți apăsat {chord}
+	Horizontal guide	Ghidaj orizontal
+	Hunspell .aff and .dic files here (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) are used before the system's.\nAn installed Language pack is used after this folder.	Fișierele Hunspell .aff și .dic de aici (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) sunt folosite înaintea celor ale sistemului.\nUn pachet de limbă instalat este folosit după acest folder.
+	Hyphens	Cratime
+	If you have the font file, add it with Add Font… at the end of this list.	Dacă aveți fișierul fontului, adăugați-l cu Adăugare font… de la sfârșitul acestei liste.
+	Ignore Once	Ignorați o dată
+	Indent Leading Spaces	Spații inițiale în indenturi
+	Indent from left	Indent de la stânga
+	Indents to Leading Spaces	Indenturi în spații inițiale
+	Indigo	Indigo
+	Ink Equation	Ecuație cu cerneală
+	Ink to Math	Cerneală în matematică
+	Insert Blank Paragraphs Between	Inserare paragrafe goale între paragrafe
+	Inside	Interior
+	Install Language Pack	Instalare pachet de limbă
+	Installed	Instalat
+	Installing…	Se instalează…
+	Inverse	Invers
+	Item Color	Culoare element
+	Join Lines	Unire rânduri
+	Justify low	Aliniere stânga-dreapta redusă
+	Language Packs	Pachete de limbă
+	Language data	Date de limbă
+	Language packs aren't available in the browser	Pachetele de limbă nu sunt disponibile în browser
+	Language packs need the font store folder, and there is none on this computer.	Pachetele de limbă au nevoie de folderul depozitului de fonturi, iar pe acest computer nu există unul.
+	Larger Thumbnails	Miniaturi mai mari
+	Last Opened	Ultima deschidere
+	Later	Mai târziu
+	Latin	Latin
+	Legal	Legal
+	Legal - Half	Legal - jumătate
+	Letter - Half	Letter - jumătate
+	Lines per page	Rânduri pe pagină
+	Lines/Centimetre	Rânduri/centimetru
+	Lines/Inch	Rânduri/inch
+	Link Text Box	Legare casetă de text
+	Linux display server	Server de afișare Linux
+	Loading fonts…	Se încarcă fonturile…
+	Lock {row}	Blocare {row}
+	Looking for files…	Se caută fișiere…
+	MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team and the WordCraft contributors.	MIT OR Apache-2.0. Copyright (c) 2026 ArtCraft Team și contribuitorii WordCraft.
+	Macro name:	Nume macrocomandă:
+	Magenta	Magenta
+	Markdown	Markdown
+	Markdown Source	Sursă Markdown
+	Markdown Source Text	Text sursă Markdown
+	Maximize	Maximizare
+	Menu	Menu
+	Menu bar	Bară de meniu
+	Merge to New Document	Îmbinare în document nou
+	Merge to Printer	Îmbinare la imprimantă
+	Metres	Metri
+	Millimetres	Milimetri
+	Minimize	Minimizare
+	Minutes	Minute
+	Missing	Lipsă
+	Missing Fonts	Fonturi lipsă
+	Missing fonts	Fonturi lipsă
+	Mixed	Mixt
+	Monospace	Monospațiată
+	More	Mai multe
+	More ({row})	Mai multe ({row})
+	More actions	Mai multe acțiuni
+	More options	Mai multe opțiuni
+	Mouse wheel scroll speed:	Viteza de derulare cu rotița mouse-ului:
+	Move Panel To	Mutare panou în
+	Move bar	Mutare bară
+	Move panel column	Mutare coloană de panouri
+	Move panel window	Mutare fereastră de panou
+	Move tab group	Mutare grup de file
+	Multiple	Multiplă
+	Navigation views	Vizualizări de navigare
+	Next Screen	Ecranul următor
+	Next row	Rândul următor
+	No errors	Fără erori
+	No favorite fonts yet: click the star beside a font to add it.	Niciun font favorit încă: faceți clic pe steaua de lângă un font pentru a-l adăuga.
+	No files	Niciun fișier
+	No findings	Nicio constatare
+	No fonts match	Niciun font nu se potrivește
+	No fonts match these filters.	Niciun font nu se potrivește cu aceste filtre.
+	No history	Fără istoric
+	No matches	Nicio potrivire
+	No matching commands	Nicio comandă potrivită
+	No matching settings	Nicio setare potrivită
+	No properties	Fără proprietăți
+	No similar fonts: the current font doesn't say what it looks like.	Niciun font similar: fontul curent nu spune cum arată.
+	Not in Dictionary	Nu este în dicționar
+	Not installed	Neinstalat
+	Note	Notă
+	Nothing before the repeat (*, +, ? or a count)	Nimic înainte de repetiție (*, +, ? sau un număr de repetări)
+	Number of Pages	Număr de pagini
+	Number of columns	Număr de coloane
+	Number of rows	Număr de rânduri
+	Object frame	Cadru de obiect
+	Offline	Offline
+	On X11, the touchpad follows the mouse wheel speed.	Pe X11, touchpadul urmează viteza rotiței mouse-ului.
+	Online Pictures	Imagini online
+	Online Video	Videoclip online
+	Opacity:	Opacitate:
+	Open path	Traseu deschis
+	OpenDocument Text Template (*.ott)	Șablon de text OpenDocument (*.ott)
+	OpenType	OpenType
+	Opening {name}…	Se deschide {name}…
+	Open…	Deschidere…
+	Or install it for every app: copy the font files to the .local/share/fonts folder in your home folder, then restart ADD Writer.	Sau instalați-l pentru toate aplicațiile: copiați fișierele fontului în folderul .local/share/fonts din folderul dvs. personal, apoi reporniți ADD Writer.
+	Orange	Portocaliu
+	Order	Ordine
+	Outline edges	Conturare margini
+	Outside	Exterior
+	Own name and code	Nume nativ și cod
+	Page text	Textul paginii
+	Page {page} of {count}	Pagina {page} din {count}
+	Pane options	Opțiuni panou
+	Panel Menu	Meniu panou
+	Panels	Panouri
+	Paper size	Dimensiune hârtie
+	Paragraph\nTools	Instrumente\nparagraf
+	Paragraph Tools	Instrumente paragraf
+	Part of	Parte din
+	Paste as Nested Table	Lipire ca tabel imbricat
+	Pasteboard	Zonă de lucru
+	Percent	Procent
+	Pick a date	Alegeți o dată
+	Pick a template on the desktop app	Alegeți un șablon în aplicația desktop
+	Pick by	Alegere după
+	Pick the font files:	Alegeți fișierele de font:
+	Pin Folder…	Fixare folder…
+	Pin bar position	Fixare poziție bară
+	Pin the folders you open often.	Fixați folderele pe care le deschideți des.
+	Pinned Folders	Foldere fixate
+	Pinned folder	Folder fixat
+	Pixels	Pixeli
+	Pixels/Centimetre	Pixeli/centimetru
+	Pixels/Inch	Pixeli/inch
+	Polygon	Poligon
+	Preferences	Preferințe
+	Preferences can't be saved	Preferințele nu se pot salva
+	Preferences saved	Preferințe salvate
+	Preferences were reset; the unreadable file was kept as {path}.	Preferințele au fost resetate; fișierul care nu a putut fi citit a fost păstrat ca {path}.
+	Preferences won't be saved: {reason}	Preferințele nu vor fi salvate: {reason}
+	Preferred width	Lățime preferată
+	Preset	Presetare
+	Preview failed	Previzualizarea a eșuat
+	Previous Screen	Ecranul anterior
+	Previous row	Rândul anterior
+	Provider	Furnizor
+	Random	Aleatoriu
+	Rating of {name}	Evaluarea pentru {name}
+	Recent file	Fișier recent
+	Record	Înregistrare
+	Records	Înregistrări
+	Record…	Înregistrare…
+	Red	Roșu
+	Release Notes	Note de lansare
+	Remove Extra Spaces	Eliminare spații suplimentare
+	Remove Extra Spaces in the Whole Document	Eliminare spații suplimentare în tot documentul
+	Remove Language Pack	Eliminare pachet de limbă
+	Remove Leading Spaces	Eliminare spații de la început
+	Remove Leading Spaces in the Whole Document	Eliminare spații de la început în tot documentul
+	Remove Line Breaks	Eliminare întreruperi de rând
+	Remove Link	Eliminare link
+	Remove {name} from Recent	Eliminare {name} din Recente
+	Rendering…	Se randează…
+	Replace & Find	Înlocuire și căutare
+	Replace Fonts	Înlocuire fonturi
+	Replace With	Înlocuire cu
+	Replace…	Înlocuire…
+	Report a problem	Raportați o problemă
+	Reset Interface Size	Resetare dimensiune interfață
+	Reset Section	Resetare secțiune
+	Reset bar position	Resetare poziție bară
+	Reset to default	Resetare la valoarea implicită
+	Reset to default: {value}	Resetare la valoarea implicită: {value}
+	Resize panel window	Redimensionare fereastră de panou
+	Resize panels	Redimensionare panouri
+	Restart to Update	Repornire pentru actualizare
+	Ribbon menu	Meniu panglică
+	Row height is	Înălțimea rândului este
+	Rulers	Rigle
+	Run	Rulare
+	Sample	Eșantion
+	Sample Text	Text eșantion
+	Sans Serif	Sans serif
+	Save and Update	Salvare și actualizare
+	Saving your work…	Se salvează munca dumneavoastră…
+	Screen Mode	Mod ecran
+	Screen Paper Color	Culoare hârtie pe ecran
+	Screen only. Document backgrounds, printing and exports keep their colours. Dark page and explicit Read Mode colours take precedence.	Doar pe ecran. Fundalurile documentului, imprimarea și exporturile își păstrează culorile. Pagina întunecată și culorile explicite din Modul de citire au prioritate.
+	Screen paper color:	Culoarea hârtiei pe ecran:
+	ScreenTip:	Indicație pe ecran:
+	Screenshot	Captură de ecran
+	Scroll bars	Bare de derulare
+	Scroll left	Derulare la stânga
+	Scroll right	Derulare la dreapta
+	Scrolling	Derulare
+	Seafoam	Spumă de mare
+	Search commands	Căutați comenzi
+	Search commands, tools and panels…	Căutați comenzi, instrumente și panouri…
+	Search fonts	Căutați fonturi
+	Search menus	Căutați meniuri
+	Search settings	Căutați setări
+	Searching… {s}/{p}	Se caută… {s}/{p}
+	Section direction	Direcția secțiunii
+	Select Canvas Member	Selectare membru al canvasului
+	Select a shape, text box or drawing canvas to format it.	Selectați o formă, o casetă de text sau un canvas de desen pentru a-l formata.
+	Select {name}	Selectare {name}
+	Separate Paragraphs	Separare paragrafe
+	Serif	Serif
+	Set the colors in the Text Pane to use custom colors.	Setați culorile în panoul Text pentru a folosi culori personalizate.
+	Set {row} as History Brush Source	Stabilire {row} ca sursă pentru Pensula istoric
+	Settings	Settings
+	Shape color	Culoare formă
+	Show Font Classes	Afișare clase de fonturi
+	Show favorite fonts	Afișare fonturi favorite
+	Show fonts similar to {row}	Afișare fonturi similare cu {row}
+	Show in one column	Afișare pe o coloană
+	Show in two columns	Afișare pe două coloane
+	Show less	Afișare mai puține
+	Show more	Afișare mai multe
+	Show replace	Afișare înlocuire
+	Show similar fonts	Afișare fonturi similare
+	Show styles	Afișare stiluri
+	Show variable fonts	Afișare fonturi variabile
+	Shown as {fonts} · {publisher}	Se afișează ca {fonts} · {publisher}
+	Shown in substitute fonts. Click for details.	Se afișează cu fonturi substituente. Faceți clic pentru detalii.
+	Skip Tour	Omitere tur
+	Slab Serif	Serif egipteană
+	Slider	Glisor
+	Slow	Lentă
+	Small	Mic
+	Smaller Thumbnails	Miniaturi mai mici
+	Soft gray	Gri pal
+	Soft green	Verde pal
+	Some preferences were reset	Unele preferințe au fost resetate
+	Source code: https://github.com/DanielPierre2023/add-writer	Cod sursă: https://github.com/DanielPierre2023/add-writer
+	Spacing after	Spațiere după
+	Spacing before	Spațiere înainte
+	Specify height	Specifică înălțimea
+	Split Lines into Paragraphs	Împărțire rânduri în paragrafe
+	Statement	Statement
+	Status	Stare
+	Status bar	Bară de stare
+	Status bar count:	Numărătoare în bara de stare:
+	Status count	Numărătoare în bara de stare
+	Still rendering…	Încă se randează…
+	Strict Export Report	Raport de export strict
+	Style Color	Culoare stil
+	Style Sets	Seturi de stiluri
+	Subject:	Subiect:
+	Success	Succes
+	Suggestions	Sugestii
+	Synchronous Scrolling	Derulare sincronizată
+	Table Row Border	Bordură rând de tabel
+	Table direction	Direcție tabel
+	Table style preview	Previzualizare stil tabel
+	Tabloid	Tabloid
+	Task Panes	Panouri de activități
+	Tell me when a document's missing fonts can be downloaded	Anunță-mă când fonturile lipsă dintr-un document pot fi descărcate
+	Text Size	Dimensiune text
+	Text box frame	Cadru casetă de text
+	Text cursor	Cursor de text
+	Text in a missing font is shown in another font, so it may not look as it was written. The downloads are free of charge.	Textul scris cu un font lipsă se afișează cu alt font, așa că este posibil să nu arate așa cum a fost scris. Descărcările sunt gratuite.
+	The Find what text is longer than {max} characters	Textul de căutat depășește numărul maxim de caractere ({max})
+	The app	Aplicația
+	The expression is too big	Expresia este prea mare
+	The file is missing	Fișierul lipsește
+	The newest {shown} of {total}	Cele mai noi {shown} din {total}
+	The picture could not be made	Imaginea nu a putut fi creată
+	The picture could not be read	Imaginea nu a putut fi citită
+	The preferences file held values {app} can't read for {paths}. Those settings are back to their defaults; the rest of your preferences loaded.	Fișierul de preferințe conținea valori pe care {app} nu le poate citi pentru {paths}. Acele setări au revenit la valorile implicite; restul preferințelor s-au încărcat.
+	The spelling and hyphenation data ADD Writer uses, and their licences.	Datele de ortografie și silabisire pe care le folosește ADD Writer și licențele lor.
+	The thumbnail could not be made	Miniatura nu a putut fi creată
+	The update check failed.	Căutarea actualizărilor a eșuat.
+	The update could not be installed: {reason}	Actualizarea nu a putut fi instalată: {reason}
+	The update is installed. Close {app} to finish; it restarts by itself.	Actualizarea este instalată. Închideți {app} pentru a finaliza; aplicația repornește singură.
+	Then add it to ADD Writer	Apoi adăugați-l în ADD Writer
+	There are no macros yet. Record one to add it here.	Nu există încă macrocomenzi. Înregistrați una pentru a o adăuga aici.
+	These settings aren't available yet.	Aceste setări nu sunt încă disponibile.
+	These settings can't be applied yet.	Aceste setări nu pot fi încă aplicate.
+	This flag is not supported	Acest indicator nu este acceptat
+	This is not a valid regular expression	Aceasta nu este o expresie regulată validă
+	This wildcard pattern can't be searched for	Acest model cu metacaractere nu poate fi căutat
+	Times	Times
+	Top left	Sus la stânga
+	Top right	Sus la dreapta
+	Touchpad scroll speed:	Viteza de derulare cu touchpadul:
+	TrueType	TrueType
+	US Business Card	Carte de vizită SUA
+	Unit	Unitate
+	Unlink Citations	Deconectare citări
+	Unpin	Anulare fixare
+	Unpin {name}	Anulare fixare {name}
+	Unreadable	Ilizibil
+	Unsaved changes	Modificări nesalvate
+	Update and Restart	Actualizare și repornire
+	Update automatically	Actualizare automată
+	Update available	Actualizare disponibilă
+	Update ready. Close {app} to install it.	Actualizarea este gata. Închideți {app} pentru a o instala.
+	Updates have not been checked yet.	Actualizările nu au fost încă căutate.
+	Variable	Variabilă
+	Version {version}	Versiunea {version}
+	Vertical alignment	Aliniere verticală
+	Vertical guide	Ghidaj vertical
+	View Side by Side	Vizualizare alăturată
+	Violet	Violet
+	Visibility {row}	Vizibilitate {row}
+	Warm cream	Crem cald
+	Warning	Avertisment
+	What's New	Noutăți
+	Whole words only	Doar cuvinte întregi
+	Width	Lățime
+	Workspace	Spațiu de lucru
+	Yards	Iarzi
+	Yellow	Galben
+	You can also right-click the count in the status bar to change it.	De asemenea, puteți face clic dreapta pe contorul din bara de stare pentru a-l schimba.
+	Zoom to	Zoom la
+	[ ] needs at least one character	[ ] are nevoie de cel puțin un caracter
+	[{from}-{to}] is not in ascending order	[{from}-{to}] nu este în ordine crescătoare
+	a shape inside a drawing canvas is placed by the canvas	o formă dintr-un panou de desen este plasată de panou
+	artboard, canvas	canvas, planșă
+	background, bg	fundal
+	by {developer}	de {developer}
+	center, centre	centru, centrare
+	color, colour	culoare
+	duplicate, clone	duplicare, clonare, dublare
+	eyedropper, dropper	pipetă
+	font '{family}' is not installed; text may render using a fallback face	fontul „{family}” nu este instalat; textul poate fi afișat cu un font de rezervă
+	font, typeface	font
+	gray, grey	gri
+	grayscale, greyscale	monocrom
+	image, picture, photo, img, bitmap	imagine, poză, fotografie, bitmap
+	not in Read Mode	nu în Modul de citire
+	not in a protected document	nu într-un document protejat
+	not with tracked changes	nu cu modificări urmărite
+	only floating connectors in the body text can be glued	doar conectorii flotanți din corpul de text pot fi atașați
+	only for Markdown (.md) files	doar pentru fișiere Markdown (.md)
+	only in Markdown Source	doar în Sursa Markdown
+	only the desktop app has several windows	doar aplicația desktop are mai multe ferestre
+	opacity, transparency	opacitate, transparență
+	picked	ales
+	preferences, settings, prefs	preferințe, setări, opțiuni
+	reflect, flip	răsturnare, oglindire, reflectare
+	rejected	respins
+	remove, delete, erase, clear	eliminare, ștergere, golire
+	rotate, turn, spin	rotire, rotație, întoarcere
+	scale, resize	scalare, redimensionare, scară
+	set your name in File › Options	setați-vă numele în Fișier › Opțiuni
+	swatch, palette	paletă, eșantion
+	text, type	text
+	trace, vectorize	vectorizare, trasare
+	turn on View Side by Side first	activați mai întâi Vizualizarea alăturată
+	unite, combine	unire, combinare
+	zoom, magnify	zoom, mărire, lupă
+	{app} can't find “{text}”.	{app} nu poate găsi „{text}”.
+	{app} keeps retrying; until a save succeeds, preference changes are lost when it closes.	{app} reîncearcă în continuare; până când o salvare reușește, modificările preferințelor se pierd la închidere.
+	{app} updated to {version}.	{app} s-a actualizat la {version}.
+	{app} {running} follows the version chosen in the launcher, so it does not update itself.	{app} {running} urmează versiunea aleasă în lansator, așa că nu se actualizează singur.
+	{app} {running} is the newest version.	{app} {running} este cea mai nouă versiune.
+	{app} {version} is available. You have {running}.	{app} {version} este disponibil. Aveți {running}.
+	{count} is not a valid count	{count} nu este un număr de repetări valid
+	{c} of {n}{more}	{c} din {n}{more}
+	{family} isn't installed on this computer, so its text is shown in {face}. Line breaks and page count can differ from where the document was made.	{family} nu este instalat pe acest computer, așa că textul lui este afișat cu {face}. Întreruperile de rând și numărul de pagini pot diferi față de locul unde a fost creat documentul.
+	{field} must be from {min} to {max}	{field} trebuie să fie între {min} și {max}
+	{label} label	etichetă {label}
+	{name}  {size} all	{name}  {size} pe toate laturile
+	{name} in degrees	{name} în grade
+	{name} margins	Margini {name}
+	{name} vertical	{name} verticală
+	{n} cm	{n} cm
+	{n} col	{n} col
+	{n} ft	{n} ft
+	{n} hyphens	cratime: {n}
+	{n} in	{n} in
+	{n} letters	litere: {n}
+	{n} lpcm	{n} lpcm
+	{n} lpi	{n} lpi
+	{n} match	{n} potrivire
+	{n} matches	potriviri: {n}
+	{n} min	{n} min
+	{n} mm	{n} mm
+	{n} of {total}	{n} din {total}
+	{n} pica	{n} pica
+	{n} ppcm	{n} ppcm
+	{n} ppi	{n} ppi
+	{n} px	{n} px
+	{n} yd	{n} yd
+	{shown} of {n} results. Keep typing to narrow them.	{shown} din {n} rezultate. Continuați să tastați pentru a le restrânge.
+	{tab}, modified	{tab}, modificat
+	{title} settings	Setări {title}
+	{width} × {height} at {x}, {y}	{width} × {height} la {x}, {y}
+	ΔLOC	ΔLOC
+	…and {n} more	…și încă {n}
+	−Bin	−Bin
+	−LOC	−LOC
