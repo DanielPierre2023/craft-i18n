@@ -256,7 +256,7 @@ add-film	Video editing, color and sound	ভিডিও সম্পাদনা
 	What's new	নতুন কী
 	When on, opening the launcher from the menu bar brings its window to the desktop you're on. When off, macOS switches you to the desktop the window was on.	চালু থাকলে, মেনু বার থেকে লঞ্চার খুললে তা বর্তমান ডেস্কটপে উইন্ডো আনবে। বন্ধ থাকলে macOS উইন্ডো যেখানে ছিল সেই ডেস্কটপে নিয়ে যাবে।
 	Windows will remove it like any installed program. Your documents and settings stay.	অন্যান্য প্রোগ্রামের মতো উইন্ডোজ এটি সরিয়ে ফেলবে। আপনার নথি ও সেটিংস অক্ষুণ্ন থাকবে।
-add-word	Writing and document design	লেখালেখি ও নথি নকশা
+add-writer	Writing and document design	লেখালেখি ও নথি নকশা
 	Your system's package manager will remove it, and may ask for your password. Your documents and settings stay.	আপনার সিস্টেমের প্যাকেজ ম্যানেজার এটি সরিয়ে ফেলবে, এবং পাসওয়ার্ড চাইতে পারে। আপনার নথি ও সেটিংস অক্ষুণ্ন থাকবে।
 	{a} and {b}	{a} এবং {b}
 	{count} updates are available	{count}টি আপডেট উপলব্ধ

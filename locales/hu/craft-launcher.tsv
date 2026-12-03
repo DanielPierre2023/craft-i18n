@@ -261,7 +261,7 @@ add-film	Video editing, color and sound	Videószerkesztés, színkorrekció és 
 	What's new	Újdonságok
 	When on, opening the launcher from the menu bar brings its window to the desktop you're on. When off, macOS switches you to the desktop the window was on.	Ha be van kapcsolva, a menüsorból megnyitott ADD Launcher ablaka az aktuális asztalon jelenik meg. Ha ki van kapcsolva, a macOS arra az asztalra vált, ahol az ablak található.
 	Windows will remove it like any installed program. Your documents and settings stay.	A Windows úgy távolítja el az alkalmazást, mint bármely más telepített programot. A dokumentumaid és beállításaid megmaradnak.
-add-word	Writing and document design	Írás és dokumentumtervezés
+add-writer	Writing and document design	Írás és dokumentumtervezés
 	Your system's package manager will remove it, and may ask for your password. Your documents and settings stay.	Az alkalmazást a rendszer csomagkezelője távolítja el. Ehhez szükség lehet a jelszavadra. A dokumentumaid és beállításaid megmaradnak.
 	{a} and {b}	{a} és {b}
 	{count} updates are available	{count} frissítés elérhető

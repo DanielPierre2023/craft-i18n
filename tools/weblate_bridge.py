@@ -37,7 +37,7 @@ from sync_app import parse, render
 
 ROOT = Path(__file__).resolve().parent.parent
 # An app joins at its cutover (docs/integration.md); the value is its name in catalog headers.
-COMPONENTS = {"common": "every Crafting App", "add-word": "ADD Word", "add-pdf": "ADD PDF"}
+COMPONENTS = {"common": "every Crafting App", "add-writer": "ADD Writer", "add-pdf": "ADD PDF"}
 PLURAL = "@plural"
 ID = "@id"
 MSG_NOTE = "{name} placeholders are filled in when the app runs: keep each one, in any order."

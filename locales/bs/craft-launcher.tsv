@@ -256,7 +256,7 @@ add-film	Video editing, color and sound	Uređivanje videa, boja i zvuka
 	What's new	Šta je novo
 	When on, opening the launcher from the menu bar brings its window to the desktop you're on. When off, macOS switches you to the desktop the window was on.	Kad je uključeno, otvaranje pokretača iz trake menija dovodi njegov prozor na radnu površinu na kojoj se nalazite. Kad je isključeno, macOS vas prebacuje na radnu površinu na kojoj je bio prozor.
 	Windows will remove it like any installed program. Your documents and settings stay.	Windows će je ukloniti kao svaki instalirani program. Vaši dokumenti i postavke ostaju.
-add-word	Writing and document design	Pisanje i dizajn dokumenata
+add-writer	Writing and document design	Pisanje i dizajn dokumenata
 	Your system's package manager will remove it, and may ask for your password. Your documents and settings stay.	Upravitelj paketa vašeg sistema će je ukloniti i možda zatražiti lozinku. Vaši dokumenti i postavke ostaju.
 	{a} and {b}	{a} i {b}
 	{count} updates are available	Dostupno je ažuriranja: {count}

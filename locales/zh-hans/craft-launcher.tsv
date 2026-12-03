@@ -259,7 +259,7 @@ add-film	Video editing, color and sound	视频剪辑、调色和声音处理
 	What's new	更新内容
 	When on, opening the launcher from the menu bar brings its window to the desktop you're on. When off, macOS switches you to the desktop the window was on.	开启后，从菜单栏打开启动器时，窗口会显示在当前桌面。关闭后，macOS 会切换到窗口原来所在的桌面。
 	Windows will remove it like any installed program. Your documents and settings stay.	Windows 将按常规方式卸载此应用。你的文档和设置会保留。
-add-word	Writing and document design	写作与文档设计
+add-writer	Writing and document design	写作与文档设计
 	Your system's package manager will remove it, and may ask for your password. Your documents and settings stay.	系统软件包管理器将卸载此应用，可能需要输入密码。你的文档和设置会保留。
 	{a} and {b}	{a} 和 {b}
 	{count} updates are available	有 {count} 个可用更新

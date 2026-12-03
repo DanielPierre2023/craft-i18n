@@ -255,7 +255,7 @@ add-film	Video editing, color and sound	Videoschnitt, Farbe und Ton
 	What's new	Neuigkeiten
 	When on, opening the launcher from the menu bar brings its window to the desktop you're on. When off, macOS switches you to the desktop the window was on.	Wenn aktiv, holt das Öffnen des Launchers aus der Menüleiste sein Fenster auf den Schreibtisch, auf dem du gerade bist. Wenn nicht, wechselt macOS zu dem Schreibtisch, auf dem das Fenster war.
 	Windows will remove it like any installed program. Your documents and settings stay.	Windows entfernt sie wie jedes installierte Programm. Deine Dokumente und Einstellungen bleiben erhalten.
-add-word	Writing and document design	Schreiben und Dokumentgestaltung
+add-writer	Writing and document design	Schreiben und Dokumentgestaltung
 	Your system's package manager will remove it, and may ask for your password. Your documents and settings stay.	Die Paketverwaltung deines Systems entfernt sie und fragt eventuell nach deinem Passwort. Deine Dokumente und Einstellungen bleiben erhalten.
 	{a} and {b}	{a} und {b}
 	{count} updates are available	{count} Updates sind verfügbar

@@ -266,7 +266,7 @@ add-film	Video editing, color and sound	動画編集、カラー、サウンド
 	What's new	新着情報
 	When on, opening the launcher from the menu bar brings its window to the desktop you're on. When off, macOS switches you to the desktop the window was on.	オンにすると、メニューバーからランチャーを開いたときにウィンドウが現在のデスクトップに表示されます。オフにすると、macOS はウィンドウがあったデスクトップに切り替えます。
 	Windows will remove it like any installed program. Your documents and settings stay.	Windows は他のインストール済みプログラムと同様にアンインストールします。ドキュメントと設定はそのまま残ります。
-add-word	Writing and document design	文書作成とデザイン
+add-writer	Writing and document design	文書作成とデザイン
 	Your system's package manager will remove it, and may ask for your password. Your documents and settings stay.	システムのパッケージマネージャーがアンインストールします。パスワードの入力を求められる場合があります。ドキュメントと設定はそのまま残ります。
 	{a} and {b}	{a} と {b}
 	{count} updates are available	{count} 件の更新があります

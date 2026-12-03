@@ -55,7 +55,7 @@ fn clean_tree_passes() {
         "clean",
         &[
             ("locales/fr/common.tsv", &common),
-            ("locales/fr/add-word.tsv", &app),
+            ("locales/fr/add-writer.tsv", &app),
             ("locales/fr/.DS_Store", ""),
         ],
         &[],
@@ -127,9 +127,9 @@ fn redundant_override() {
         "redundant",
         &[
             ("locales/fr/common.tsv", &common),
-            ("locales/fr/add-word.tsv", &same),
+            ("locales/fr/add-writer.tsv", &same),
         ],
-        &["locales/fr/add-word.tsv: line 2:"],
+        &["locales/fr/add-writer.tsv: line 2:"],
     );
 }
 
@@ -177,7 +177,7 @@ fn redundant_regional_row() {
 fn regional_app_row_compares_with_base_app_then_shared() {
     let common = format!("{H}{NAME}\tSave\tGuardar\n");
     let es_app = format!("{H}\tSave\tSalvar\n");
-    // In add-word the base's app row wins: this row, equal to the shared one, is not redundant.
+    // In add-writer the base's app row wins: this row, equal to the shared one, is not redundant.
     let mx_differs = format!("{H}\tSave\tGuardar\n");
     // In add-pdf the base has no app row, so the shared one decides: redundant.
     let mx_same = format!("{H}\tSave\tGuardar\n");
@@ -186,9 +186,9 @@ fn regional_app_row_compares_with_base_app_then_shared() {
         "regional-app",
         &[
             ("locales/es/common.tsv", &common),
-            ("locales/es/add-word.tsv", &es_app),
+            ("locales/es/add-writer.tsv", &es_app),
             ("locales/es-mx/common.tsv", &mx_common),
-            ("locales/es-mx/add-word.tsv", &mx_differs),
+            ("locales/es-mx/add-writer.tsv", &mx_differs),
             ("locales/es-mx/add-pdf.tsv", &mx_same),
         ],
         &["locales/es-mx/add-pdf.tsv: \"\" \"Save\": same translation as es"],
@@ -220,7 +220,7 @@ fn missing_language_name() {
         &[
             ("locales/fr/common.tsv", &named),
             ("locales/de/common.tsv", &unnamed),
-            ("locales/it/add-word.tsv", &app_named),
+            ("locales/it/add-writer.tsv", &app_named),
         ],
         &["locales/de:"],
     );

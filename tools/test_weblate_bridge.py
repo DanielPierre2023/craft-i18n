@@ -27,7 +27,7 @@ class Bridge(unittest.TestCase):
         self.write("de", "common", ("@id", "language.name", "Deutsch"), ("", "Open", "Öffnen"),
                    ("@plural", "{n} page|{n} pages", "{n} Seite|{n} Seiten"),
                    ("", 'Say "hi"\\nnow', 'Sag "hallo"\\njetzt'))
-        self.write("de", "add-word", ("", "Open", "Aufmachen"), ("", "Bold", "Fett"),
+        self.write("de", "add-writer", ("", "Open", "Aufmachen"), ("", "Bold", "Fett"),
                    ("@msg", "Couldn't open {name}: {e}", "{name} ließ sich nicht öffnen: {e}"))
         self.write("ru", "common", ("@id", "language.name", "Русский"), ("", "Open", "Открыть"))
         self.po = self.tmp / "po"
@@ -65,12 +65,12 @@ class Bridge(unittest.TestCase):
                       'msgstr[0] "{n} Seite"\nmsgstr[1] "{n} Seiten"\n', common)
         self.assertIn('msgid "Say \\"hi\\"\\nnow"\nmsgstr "Sag \\"hallo\\"\\njetzt"\n', common)
         self.assertIn("Plural-Forms: nplurals=2; plural=(n != 1);", common)
-        app = self.po_file("add-word", "de")
+        app = self.po_file("add-writer", "de")
         self.assertNotIn("Aufmachen", app, "an override stays out of the app component")
         self.assertIn('msgid "Bold"\nmsgstr "Fett"\n', app)
         self.assertIn(f"#. {wb.MSG_NOTE}\nmsgctxt \"@msg\"\n", app)
-        # ru has no add-word.tsv: offered, untranslated, with ru's three plural forms in common.
-        self.assertIn('msgid "Bold"\nmsgstr ""\n', self.po_file("add-word", "ru"))
+        # ru has no add-writer.tsv: offered, untranslated, with ru's three plural forms in common.
+        self.assertIn('msgid "Bold"\nmsgstr ""\n', self.po_file("add-writer", "ru"))
         self.assertIn('msgstr[2] ""\n', self.po_file("common", "ru"))
         self.assertTrue((self.po / "common" / "common.pot").exists())
 
@@ -93,13 +93,13 @@ class Bridge(unittest.TestCase):
 
     def test_import_adds_a_new_row_and_a_new_file(self):
         self.export()
-        self.set_po("add-word", "ru", 'msgid "Bold"\nmsgstr ""', 'msgid "Bold"\nmsgstr "Жирный"')
+        self.set_po("add-writer", "ru", 'msgid "Bold"\nmsgstr ""', 'msgid "Bold"\nmsgstr "Жирный"')
         problems, listed = wb.import_(self.po, self.base, self.root)
         self.assertEqual(problems, [])
         self.assertEqual([c["new"] for c in listed], ["Жирный"])
-        rows = sync_app.parse(self.tsv("ru", "add-word"))[0]
+        rows = sync_app.parse(self.tsv("ru", "add-writer"))[0]
         self.assertEqual(rows, {("", "Bold"): "Жирный"})
-        self.assertIn("# Русский (ru) interface catalog for ADD Word.", self.tsv("ru", "add-word"))
+        self.assertIn("# Русский (ru) interface catalog for ADD Writer.", self.tsv("ru", "add-writer"))
 
     def test_plural_and_escapes_import(self):
         self.export()
@@ -114,38 +114,38 @@ class Bridge(unittest.TestCase):
 
     def test_a_stale_weblate_copy_never_reverts_main(self):
         self.export()
-        self.write("de", "add-word", ("", "Open", "Aufmachen"), ("", "Bold", "Halbfett"),
+        self.write("de", "add-writer", ("", "Open", "Aufmachen"), ("", "Bold", "Halbfett"),
                    ("@msg", "Couldn't open {name}: {e}", "{name} ließ sich nicht öffnen: {e}"))
         problems, listed = wb.import_(self.po, self.base, self.root)
         self.assertEqual((problems, listed), ([], []))
         self.export()
-        self.assertIn('msgstr "Halbfett"', self.po_file("add-word", "de"))
+        self.assertIn('msgstr "Halbfett"', self.po_file("add-writer", "de"))
 
     def test_a_row_changed_on_both_sides_keeps_main(self):
         self.export()
-        self.set_po("add-word", "de", 'msgstr "Fett"', 'msgstr "Dick"')
-        self.write("de", "add-word", ("", "Open", "Aufmachen"), ("", "Bold", "Halbfett"))
+        self.set_po("add-writer", "de", 'msgstr "Fett"', 'msgstr "Dick"')
+        self.write("de", "add-writer", ("", "Open", "Aufmachen"), ("", "Bold", "Halbfett"))
         problems, listed = wb.import_(self.po, self.base, self.root)
         self.assertEqual(problems, [])
         self.assertEqual([(c["new"], c.get("conflict")) for c in listed], [("Dick", True)])
-        self.assertIn("\tHalbfett\n", self.tsv("de", "add-word"))
+        self.assertIn("\tHalbfett\n", self.tsv("de", "add-writer"))
         self.assertIn("Not imported", wb.pr_body(listed))
         self.assertNotIn("No translation changes", wb.pr_body(listed))
         self.assertEqual(wb.export(self.po, self.base, self.root), [])
-        self.assertIn('msgstr "Halbfett"', self.po_file("add-word", "de"))
+        self.assertIn('msgstr "Halbfett"', self.po_file("add-writer", "de"))
 
     def test_export_keeps_weblate_changes_not_yet_merged(self):
         self.export()
         self.set_po("common", "de", 'msgstr "Öffnen"', 'msgstr "Öffne"')
-        self.write("de", "add-word", ("", "Open", "Aufmachen"), ("", "Bold", "Halbfett"))
+        self.write("de", "add-writer", ("", "Open", "Aufmachen"), ("", "Bold", "Halbfett"))
         self.assertEqual(wb.export(self.po, self.base, self.root), [])
         self.assertIn('msgstr "Öffne"', self.po_file("common", "de"))
-        self.assertIn('msgstr "Halbfett"', self.po_file("add-word", "de"))
+        self.assertIn('msgstr "Halbfett"', self.po_file("add-writer", "de"))
 
     def test_a_pending_translation_survives_unrelated_exports(self):
         self.export()
         self.set_po("common", "de", 'msgstr "Öffnen"', 'msgstr "Öffne"')
-        self.write("de", "add-word", ("", "Open", "Aufmachen"), ("", "Bold", "Halbfett"))
+        self.write("de", "add-writer", ("", "Open", "Aufmachen"), ("", "Bold", "Halbfett"))
         self.export()
         self.export()
         self.assertIn('msgstr "Öffne"', self.po_file("common", "de"))
@@ -167,19 +167,19 @@ class Bridge(unittest.TestCase):
 
     def test_shared_strings_never_land_in_an_app_catalog(self):
         self.export()
-        path = self.po / "add-word" / "de.po"
+        path = self.po / "add-writer" / "de.po"
         path.write_text(path.read_text(encoding="utf-8") + '\nmsgid "Open"\nmsgstr "Los"\n', encoding="utf-8")
         problems, listed = wb.import_(self.po, self.base, self.root)
         self.assertEqual((problems, listed), ([], []))
 
     def test_pr_body_lists_corrections_first(self):
         body = wb.pr_body([
-            {"component": "add-word", "locale": "de", "context": "", "source": "Bold", "old": None, "new": "Fett"},
+            {"component": "add-writer", "locale": "de", "context": "", "source": "Bold", "old": None, "new": "Fett"},
             {"component": "common", "locale": "de", "context": "", "source": "Open", "old": "Öffen", "new": "Öffnen"},
         ])
         self.assertLess(body.index("Corrections"), body.index("## `de`"))
         self.assertIn("`de/common.tsv`: `Open`: `Öffen` → `Öffnen`", body)
-        self.assertIn("`de/add-word.tsv`: `Bold`: new `Fett`", body)
+        self.assertIn("`de/add-writer.tsv`: `Bold`: new `Fett`", body)
 
 
 class RealCatalogs(unittest.TestCase):

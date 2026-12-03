@@ -258,7 +258,7 @@ add-film	Video editing, color and sound	Edición de video, color y sonido
 	What's new	Novedades
 	When on, opening the launcher from the menu bar brings its window to the desktop you're on. When off, macOS switches you to the desktop the window was on.	Si está activado, abrir ADD Launcher desde la barra de menús lleva su ventana al escritorio en el que estás. Si está desactivado, macOS te cambia al escritorio en el que estaba la ventana.
 	Windows will remove it like any installed program. Your documents and settings stay.	Windows la quitará como cualquier programa instalado. Tus documentos y ajustes se conservan.
-add-word	Writing and document design	Escritura y diseño de documentos
+add-writer	Writing and document design	Escritura y diseño de documentos
 	Your system's package manager will remove it, and may ask for your password. Your documents and settings stay.	El gestor de paquetes del sistema la quitará y puede pedirte la contraseña. Tus documentos y ajustes se conservan.
 	{a} and {b}	{a} y {b}
 	{count} updates are available	Hay {count} actualizaciones disponibles

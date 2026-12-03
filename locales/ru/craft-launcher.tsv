@@ -255,7 +255,7 @@ add-film	Video editing, color and sound	Монтаж видео, цветоко�
 	What's new	Что нового
 	When on, opening the launcher from the menu bar brings its window to the desktop you're on. When off, macOS switches you to the desktop the window was on.	Когда включено, открытие лаунчера из строки меню переносит его окно на текущий рабочий стол. Когда выключено, macOS переключает вас на рабочий стол, где находилось окно.
 	Windows will remove it like any installed program. Your documents and settings stay.	Windows удалит его как любую установленную программу. Ваши документы и настройки сохранятся.
-add-word	Writing and document design	Тексты и оформление документов
+add-writer	Writing and document design	Тексты и оформление документов
 	Your system's package manager will remove it, and may ask for your password. Your documents and settings stay.	Ваш системный менеджер пакетов удалит его и может запросить пароль. Ваши документы и настройки сохранятся.
 	{a} and {b}	{a} и {b}
 	{count} updates are available	Доступны обновления ({count})
