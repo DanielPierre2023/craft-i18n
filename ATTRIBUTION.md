@@ -360,3 +360,11 @@ interface string of ADD Ani 0.3.0 not already in `common.tsv`; ADD Ani is ADD's 
 AniCraft). Written with Claude (Anthropic) as an AI contributor from the plain meaning of the
 English, in formal address with ș and ț and Romanian's three plural forms; not yet reviewed line by
 line by a native speaker. No other product's localisation was consulted.
+
+## ADD Texture: Romanian (ADD Individual Solutions Ltd's fork)
+
+ADD Individual Solutions Ltd wrote `locales/ro/add-texture.tsv`, ADD Texture's first Romanian catalog
+(2,249 rows: every interface string of ADD Texture 0.6.1 not already in `common.tsv`; ADD Texture is
+ADD's renamed fork of TextureCraft). Written with Claude (Anthropic) as an AI contributor from the
+plain meaning of the English, in formal address with ș and ț; not yet reviewed line by line by a
+native speaker. No other product's localisation was consulted.
